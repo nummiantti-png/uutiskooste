@@ -63,6 +63,27 @@ def when(el):
             return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
     return datetime.now(timezone.utc)
 
+def image(it):
+    M = "{http://search.yahoo.com/mrss/}"
+    best = ""
+    for tag in (M + "content", M + "thumbnail"):
+        for e in it.iter(tag):
+            u = e.get("url") or ""
+            if u and not u.lower().split("?")[0].endswith((".mp4", ".mp3")) and e.get("medium") in (None, "image"):
+                try: w = int(e.get("width") or 0)
+                except ValueError: w = 0
+                if not best or w >= 400: best = u
+                if w >= 400: break
+        if best: break
+    if not best:
+        e = it.find("enclosure")
+        if e is not None and (e.get("type") or "").startswith("image"): best = e.get("url") or ""
+    if not best:
+        raw = (it.findtext("description") or "") + (it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or "")
+        m = re.search(r"<img[^>]+src=[\"']([^\"']+)", raw)
+        best = m.group(1) if m else ""
+    return best.replace("http://", "https://", 1) if best.startswith("http://") else best
+
 def fetch(topic, source, url):
     out = []
     raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read()
@@ -82,7 +103,7 @@ def fetch(topic, source, url):
             summ = ""
         d = when(it)
         out.append({"topic": topic, "source": source, "title": title, "summary": summ,
-                    "url": link.strip(), "time": d.isoformat()})
+                    "url": link.strip(), "time": d.isoformat(), "image": image(it)})
     out.sort(key=lambda x: x["time"], reverse=True)
     return out[:PER_FEED]
 
