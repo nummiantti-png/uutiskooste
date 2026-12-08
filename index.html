@@ -58,7 +58,9 @@ var s=document.getElementById("s");
 s.onchange=function(){src=s.value;render()};
 document.getElementById("q").oninput=function(e){q=e.target.value.toLowerCase();render()};
 fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){
- D=j.items;var seen={},o='<option value="all">Kaikki lähteet</option>';
+ var g={};j.items.forEach(function(x){(g[x.source]=g[x.source]||[]).push(x)});
+ D=[];for(var i=0;i<100;i++){Object.keys(g).forEach(function(k){if(g[k][i])D.push(g[k][i])})}
+ var seen={},o='<option value="all">Kaikki lähteet</option>';
  D.forEach(function(d){if(!seen[d.source]){seen[d.source]=1;o+='<option>'+esc(d.source)+'</option>'}});
  s.innerHTML=o;
  document.getElementById("upd").textContent="Päivitetty "+new Date(j.updated).toLocaleString("fi-FI",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"});
