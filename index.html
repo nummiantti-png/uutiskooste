@@ -3,87 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14213d">
+<meta name="theme-color" content="#1c2530">
 <title>Uutiskooste</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2f8;--card:#fff;--ink:#14213d;--mut:#5b6784;--line:#dbe2ef;--hd:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1320;--card:#182036;--ink:#eaf0ff;--mut:#9fb0d3;--line:#27324f}}
+:root{--bg:#f1f3f5;--card:#fff;--ink:#1c2530;--mut:#64707d;--line:#dde2e7;--ph:#e4e8ec;--acc:#1f3a5f;--up:#2f7d57;--dn:#b04a4a;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#12171d;--card:#1a2129;--ink:#e6eaee;--mut:#8f9ba8;--line:#28313b;--ph:#252d37;--acc:#8fb3e0;--up:#6fc296;--dn:#e28c8c}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.mast{background:linear-gradient(120deg,#14213d,#2b3f8f 60%,#7a4ce0);color:#fff;padding:18px 16px 14px}
-.mast div{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
-h1{margin:0;font:800 2.2rem/1 var(--hd);letter-spacing:-.03em}
-.date{font-size:.85rem;opacity:.85}
+.mast{background:#1c2530;color:#fff;padding:16px}
+.mast div{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:1.7rem;font-weight:700;letter-spacing:-.02em}
+.date{font-size:.82rem;opacity:.75}
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
 .bar>*{max-width:1100px;margin:0 auto;padding:0 16px}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-button.chip{flex:none;border:2px solid var(--c,#14213d);background:transparent;color:var(--ink);padding:6px 13px;border-radius:999px;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer}
-button.chip[aria-pressed="true"]{background:var(--c,#14213d);color:#fff}
+button.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:8px;font:inherit;font-size:.88rem;cursor:pointer}
+button.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .tools{display:flex;gap:8px;margin-top:10px}
-select,input{font:inherit;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+select,input{font:inherit;font-size:.9rem;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 input{flex:1;min-width:0}
 main{max-width:1100px;margin:0 auto;padding:16px 16px 40px}
-.hero{position:relative;display:block;min-height:300px;border-radius:20px;overflow:hidden;color:#fff;text-decoration:none;background:linear-gradient(135deg,var(--c),#14213d)}
+.sh{display:flex;align-items:center;gap:8px;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.sh b{font-size:1.05rem;font-weight:700;flex:1}
+.sh button{background:none;border:0;color:var(--acc);font:inherit;font-size:.85rem;cursor:pointer}
+.sh:first-child{margin-top:0}
+.md{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:inherit;text-decoration:none}
+.tile:hover{border-color:var(--acc)}
+.tile .l{font-size:.75rem;color:var(--mut)}
+.tile .v{font-size:1.35rem;font-weight:700;margin:2px 0;letter-spacing:-.01em}
+.tile .s{font-size:.75rem;color:var(--mut)}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.hero{position:relative;display:block;border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;background:#2a3744;margin-top:20px}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero .ov{position:relative;min-height:300px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;background:linear-gradient(to top,rgba(10,16,35,.92),rgba(10,16,35,.1) 70%)}
-.hero h2{margin:0;font:800 1.65rem/1.15 var(--hd);letter-spacing:-.02em;max-width:34ch}
-.hero p{margin:0;opacity:.9;font-size:.95rem;max-width:60ch}
-.tag{align-self:flex-start;background:var(--c);color:#fff;font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:999px}
-.sh{display:flex;align-items:center;gap:10px;margin:28px 0 10px;padding-bottom:8px;border-bottom:4px solid var(--c)}
-.sh b{font:800 1.35rem var(--hd);letter-spacing:-.02em;flex:1}
-.sh .ic{width:38px;height:38px;border-radius:12px;background:var(--c);display:grid;place-items:center;font-size:1.25rem}
-.sh button{background:none;border:0;color:var(--c);font:inherit;font-weight:700;cursor:pointer}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
-.card{display:grid;grid-template-columns:1fr 104px;gap:12px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:14px;padding:12px;color:inherit;text-decoration:none}
+.hero .ov{position:relative;min-height:280px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:linear-gradient(to top,rgba(14,19,25,.92),rgba(14,19,25,.15) 75%)}
+.hero h2{margin:0;font-size:1.5rem;line-height:1.2;letter-spacing:-.01em;max-width:36ch}
+.hero p{margin:0;opacity:.88;font-size:.92rem;max-width:62ch}
+.tag{font-size:.75rem;opacity:.85;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+.card{display:grid;grid-template-columns:1fr 96px;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;color:inherit;text-decoration:none}
 .card:hover h3{text-decoration:underline}
-.card h3{margin:4px 0 0;font:700 1.02rem/1.28 var(--hd)}
-.card p{margin:6px 0 0;color:var(--mut);font-size:.86rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.m{font-size:.76rem;color:var(--mut)}.m b{color:var(--c)}
-.th{position:relative;border-radius:10px;overflow:hidden;min-height:84px;background:linear-gradient(135deg,var(--c),#14213d);display:grid;place-items:center;font-size:1.8rem}
+.card h3{margin:3px 0 0;font-size:1rem;line-height:1.3;font-weight:650}
+.card p{margin:5px 0 0;color:var(--mut);font-size:.85rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.m{font-size:.75rem;color:var(--mut)}.m b{color:var(--ink)}
+.th{position:relative;border-radius:8px;overflow:hidden;min-height:76px;background:var(--ph)}
 .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .empty{text-align:center;color:var(--mut);padding:40px 0}
-@media (min-width:760px){.hero,.hero .ov{min-height:400px}.hero h2{font-size:2.3rem}.hero .ov{padding:28px}}
+@media (min-width:760px){.hero .ov{min-height:360px;padding:26px}.hero h2{font-size:2rem}}
 </style>
 </head>
 <body>
 <header class="mast"><div><h1>Uutiskooste</h1><span class="date" id="upd">Ladataan…</span></div></header>
 <nav class="bar"><div class="chips" id="topics"></div><div class="tools"><select id="s" aria-label="Lähde"></select><input id="q" type="search" placeholder="Hae otsikoista"></div></nav>
-<main id="list"></main>
+<main><div id="mkt"></div><div id="list"></div></main>
 <script>
-var T={kotimaa:["Kotimaa","🇫🇮","#1f5fd6"],talous:["Maailmantalous","🌍","#0a8f6a"],sijoitus:["Sijoittaminen","📈","#c77700"],politiikka:["Maailmanpolitiikka","🏛️","#d6334a"],tekoaly:["Teknologia ja AI","🤖","#7a4ce0"],energia:["Energia ja ympäristö","🌱","#2e9e3a"],kulttuuri:["Urheilu ja kulttuuri","⚽","#e0489a"]};
-var D=[],topic="all",src="all",q="";
+var T={politiikka:["Maailmanpolitiikka","🌐"],kotimaa:["Kotimaa","🇫🇮"],talous:["Talous ja sijoittaminen","📈"],tekoaly:["Teknologia ja AI","💻"],energia:["Energia ja ympäristö","🌱"],kulttuuri:["Kulttuuri","🎭"],urheilu:["Urheilu","⚽"]};
+var D=[],M={},topic="all",src="all",q="";
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function ago(i){var m=Math.round((Date.now()-new Date(i))/6e4);if(m<60)return Math.max(m,1)+" min";var h=Math.round(m/60);return h<24?h+" h":Math.round(h/24)+" pv"}
+function n(x,d){return x.toLocaleString("fi-FI",{minimumFractionDigits:d,maximumFractionDigits:d})}
 function img(d){return d.image?'<img src="'+esc(d.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':""}
-function sty(d){return 'style="--c:'+T[d.topic][2]+'"'}
-function card(d){return'<a class="card" '+sty(d)+' href="'+esc(d.url)+'" target="_blank" rel="noopener"><div><div class="m"><b>'+esc(d.source)+'</b> · '+ago(d.time)+'</div><h3>'+esc(d.title)+'</h3>'+(d.summary?'<p>'+esc(d.summary)+'</p>':'')+'</div><div class="th">'+T[d.topic][1]+img(d)+'</div></a>'}
-function hero(d){return'<a class="hero" '+sty(d)+' href="'+esc(d.url)+'" target="_blank" rel="noopener">'+img(d)+'<div class="ov"><span class="tag">'+T[d.topic][1]+' '+T[d.topic][0]+'</span><h2>'+esc(d.title)+'</h2>'+(d.summary?'<p>'+esc(d.summary)+'</p>':'')+'<div class="m" style="color:#dbe2ef"><b style="color:#fff">'+esc(d.source)+'</b> · '+ago(d.time)+'</div></div></a>'}
+function card(d){return'<a class="card" href="'+esc(d.url)+'" target="_blank" rel="noopener"><div><div class="m"><b>'+esc(d.source)+'</b> · '+T[d.topic][0]+' · '+ago(d.time)+'</div><h3>'+esc(d.title)+'</h3>'+(d.summary?'<p>'+esc(d.summary)+'</p>':'')+'</div><div class="th">'+img(d)+'</div></a>'}
+function hero(d){return'<a class="hero" href="'+esc(d.url)+'" target="_blank" rel="noopener">'+img(d)+'<div class="ov"><span class="tag">'+T[d.topic][0]+'</span><h2>'+esc(d.title)+'</h2>'+(d.summary?'<p>'+esc(d.summary)+'</p>':'')+'<div class="m" style="color:#cfd6de"><b style="color:#fff">'+esc(d.source)+'</b> · '+ago(d.time)+'</div></div></a>'}
 function pick(a){for(var i=0;i<Math.min(a.length,15);i++)if(a[i].image)return a.splice(i,1)[0];return a.shift()}
+function chg(v,p,pct,d){if(p==null)return"";var x=pct?(v/p-1)*100:v-p;return'<span class="'+(x>=0?"up":"dn")+'">'+(x>=0?"▲ ":"▼ ")+n(Math.abs(x),d)+(pct?" %":" p.y.")+'</span>'}
+var WC=[[0,"Selkeää","☀️"],[2,"Puolipilvistä","⛅"],[3,"Pilvistä","☁️"],[48,"Sumua","🌫️"],[57,"Tihkua","🌦️"],[67,"Sadetta","🌧️"],[77,"Lumisadetta","🌨️"],[82,"Sadekuuroja","🌦️"],[86,"Lumikuuroja","🌨️"],[99,"Ukkosta","⛈️"]];
+function wc(c){for(var i=0;i<WC.length;i++)if(c<=WC[i][0])return WC[i];return WC[0]}
+function tile(l,url,v,s){return'<a class="tile" href="'+url+'" target="_blank" rel="noopener"><div class="l">'+l+'</div><div class="v">'+(v||"–")+'</div><div class="s">'+(s||(v?"":"Ei saatavilla, avaa lähde"))+'</div></a>'}
+function market(){
+ var e=M.eurusd,u=M.euribor,b=M.brent,d=M.diesel,p=M.power,w=M.weather,h="";
+ h+=tile("EUR/USD","https://finance.yahoo.com/quote/EURUSD=X/",e&&n(e.v,4),e&&chg(e.v,e.prev,1,2));
+ h+=tile("Euribor 12 kk","https://www.suomenpankki.fi/fi/Tilastot/korot/",u&&n(u.v,3)+" %",u&&(chg(u.v,u.prev,0,3)||u.note));
+ h+=tile("Brent-öljy","https://finance.yahoo.com/quote/BZ=F/",b&&"$"+n(b.v,2),b&&chg(b.v,b.prev,1,2));
+ h+=tile("Diesel, Espoo","https://www.polttoaine.net/Espoo",d&&n(d.min,3)+" €/l",d&&"halvin · keskihinta "+n(d.avg,3));
+ h+=tile("Pörssisähkö, Suomi","https://sahko.tk/",p&&n(p.v,2)+" c/kWh",p&&(p.min!=null?"tänään "+n(p.min,1)+" – "+n(p.max,1):"alv 25,5 % mukana"));
+ var c=w&&wc(w.code);
+ h+=tile("Sää, Espoo","https://www.ilmatieteenlaitos.fi/saa/espoo",w&&c[2]+" "+n(w.t,0)+" °C",w&&c[1]+" · tuntuu "+n(w.feels,0)+" ° · tänään "+n(w.min,0)+"…"+n(w.max,0)+" °");
+ document.getElementById("mkt").innerHTML='<div class="sh"><b>Market Desk</b></div><div class="md">'+h+'</div>';
+}
 function render(){
  var F=D.filter(function(d){return(topic=="all"||d.topic==topic)&&(src=="all"||d.source==src)&&(!q||(d.title+" "+d.summary).toLowerCase().indexOf(q)>-1)}),h="";
  if(!F.length){document.getElementById("list").innerHTML='<div class="empty">Ei uutisia tällä valinnalla.</div>';return}
- var f=F.slice(),top=pick(f);h=hero(top);
+ var f=F.slice();h=hero(pick(f));
  if(topic=="all"&&src=="all"&&!q){
-  h+='<div class="sh" style="--c:#14213d"><span class="ic">⚡</span><b>Tuoreimmat</b></div><div class="grid">'+f.splice(0,6).map(card).join("")+'</div>';
-  Object.keys(T).forEach(function(k){var a=f.filter(function(d){return d.topic==k}).slice(0,4);if(a.length)h+='<div class="sh" style="--c:'+T[k][2]+'"><span class="ic">'+T[k][1]+'</span><b>'+T[k][0]+'</b><button onclick="go(\''+k+'\')">Kaikki jutut</button></div><div class="grid">'+a.map(card).join("")+'</div>'});
+  h+='<div class="sh"><b>Tuoreimmat</b></div><div class="grid">'+f.splice(0,6).map(card).join("")+'</div>';
+  Object.keys(T).forEach(function(k){var a=f.filter(function(d){return d.topic==k}).slice(0,4);if(a.length)h+='<div class="sh"><span>'+T[k][1]+'</span><b>'+T[k][0]+'</b><button onclick="go(\''+k+'\')">Kaikki jutut</button></div><div class="grid">'+a.map(card).join("")+'</div>'});
  }else h+='<div class="grid" style="margin-top:14px">'+f.slice(0,60).map(card).join("")+'</div>';
  document.getElementById("list").innerHTML=h;
 }
 function go(k){topic=k;chips();render();scrollTo(0,0)}
 function chips(){var c=document.getElementById("topics");c.innerHTML="";
- [["all","Kaikki","📰","#14213d"]].concat(Object.keys(T).map(function(k){return[k,T[k][0],T[k][1],T[k][2]]})).forEach(function(t){var b=document.createElement("button");b.className="chip";b.style.setProperty("--c",t[3]);b.textContent=t[2]+" "+t[1];b.setAttribute("aria-pressed",String(topic==t[0]));b.onclick=function(){go(t[0])};c.appendChild(b)})}
+ [["all","Kaikki","📰"]].concat(Object.keys(T).map(function(k){return[k,T[k][0],T[k][1]]})).forEach(function(t){var b=document.createElement("button");b.className="chip";b.textContent=t[2]+" "+t[1];b.setAttribute("aria-pressed",String(topic==t[0]));b.onclick=function(){go(t[0])};c.appendChild(b)})}
 var s=document.getElementById("s");
 s.onchange=function(){src=s.value;render()};
 document.getElementById("q").oninput=function(e){q=e.target.value.toLowerCase();render()};
 fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){
- var g={};j.items.forEach(function(x){if(T[x.topic])(g[x.source]=g[x.source]||[]).push(x)});
+ M=j.market||{};var g={};j.items.forEach(function(x){if(T[x.topic])(g[x.source]=g[x.source]||[]).push(x)});
  D=[];for(var i=0;i<100;i++)Object.keys(g).forEach(function(k){if(g[k][i])D.push(g[k][i])});
  var o='<option value="all">Kaikki lähteet</option>';Object.keys(g).forEach(function(k){o+='<option>'+esc(k)+'</option>'});s.innerHTML=o;
  document.getElementById("upd").textContent=new Date().toLocaleDateString("fi-FI",{weekday:"long",day:"numeric",month:"long"})+" · päivitetty "+new Date(j.updated).toLocaleTimeString("fi-FI",{hour:"2-digit",minute:"2-digit"});
- chips();render();
+ market();chips();render();
 }).catch(function(){document.getElementById("upd").textContent="Uutisia ei saatu ladattua";document.getElementById("list").innerHTML='<div class="empty">data.json puuttuu. Aja päivitys GitHubin Actions-välilehdeltä.</div>'});
 </script>
 </body>
