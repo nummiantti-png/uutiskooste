@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T07:54:47.252758+00:00",
+ "updated": "2026-12-09T07:57:57.307373+00:00",
  "failed": [
-  "market/diesel: polttoaine.net: dieselhintoja ei tunnistettu"
+  "Reuters/talous: HTTP Error 429: Too Many Requests"
  ],
  "market": {
   "eurusd": {
-   "v": 1.0867,
+   "v": 1.0868,
    "prev": 1.0871455669403076
   },
   "euribor": {
@@ -13,8 +13,14 @@
    "prev": null
   },
   "brent": {
-   "v": 88.79,
+   "v": 88.81,
    "prev": 90.75
+  },
+  "diesel": {
+   "min": 2.24,
+   "avg": 2.39,
+   "n": 23,
+   "src": "Polttoaine.net"
   },
   "power": {
    "v": 31.58,
@@ -31,6 +37,15 @@
   }
  },
  "items": [
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Poland’s national museum displays a chimpanzee’s painting",
+   "summary": "Move over, Picasso! Lucy, a 23-year-old chimp raised by humans, now has her abstract paintings showcased in a national museum.",
+   "url": "https://www.straitstimes.com/world/europe/polands-national-museum-displays-a-chimpanzees-painting",
+   "time": "2026-12-09T15:55:00+08:00",
+   "image": ""
+  },
   {
    "topic": "politiikka",
    "source": "Straits Times",
@@ -74,15 +89,6 @@
    "summary": "He reiterated his oft-expressed complaint that the central bank should be lowering rates to accelerate growth.",
    "url": "https://www.straitstimes.com/world/united-states/trump-demands-rate-cut-in-reported-e-mail-appeal-to-fed-governors",
    "time": "2026-12-09T13:21:00+08:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Deadly attacks on journalists fall worldwide although protest-related violence surges in France",
-   "summary": "Violence against journalists covering demonstrations remained a concern.",
-   "url": "https://www.straitstimes.com/world/europe/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france",
-   "time": "2026-12-09T13:06:48+08:00",
    "image": ""
   },
   {
@@ -149,6 +155,42 @@
    "image": ""
   },
   {
+   "topic": "politiikka",
+   "source": "BBC",
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-09T07:55:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66f3/live/d7f4f4a0-f389-11f1-b1cc-9feef72b348a.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "BBC",
+   "title": "Living wage campaign sets higher rate for 2027",
+   "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+   "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-09T07:55:27+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee8/live/90665f80-f31f-11f1-b94d-ad6c8e568ee6.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Suomen Pankki: Yritysten tukia syytä siivota, osinkoveroon kiristys – Talousaamun suora lähetys käynnissä",
+   "summary": "Talousaamussa keskustellaan keskiviikkona osakemarkkinoiden tunnelmista, Suomen talouden kasvusta sekä hotellimarkkinoista. Vieraina ovat OP:n Lippo Suominen, Suomen Pankin Essi Eerola sekä Scandicin Tuomo Laaksonen.",
+   "url": "https://www.kauppalehti.fi/uutiset/a/16ac83ce-9f6c-4c1e-be26-1dfd59c09ed4?utm_source=rss",
+   "time": "2026-12-09T07:55:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Trumpin käytös on muuttunut – maailman­johtajilta hätkähdyttävä viesti",
+   "summary": "Trumpin terveydentila on heikentynyt vuoden takaisesta, yhdysvaltalais­asiantuntija Ian Bremmer arvioi.",
+   "url": "https://www.is.fi/ulkomaat/art-2000012466852.html",
+   "time": "2026-12-09T07:53:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/8417387ef7599d8f70c0a4a5a4966cb1/normal/1440.jpg"
+  },
+  {
    "topic": "kotimaa",
    "source": "Ilta-Sanomat",
    "title": "Pysäyttävä tieto lukemista Zelenskyin aktiivisuusrannekkeessa – heitti koko vehkeen menemään",
@@ -158,24 +200,6 @@
    "image": "https://images.sanoma-sndp.fi/2ca8937d4cfaf7e522fd1267859f6f36/normal/1440.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Australia v New Zealand: first men’s Test, day one – live",
-   "summary": "Updates from opening match of series at Optus Stadium Get The Spin newsletter | Get in touch with an email Australia: Matthew Renshaw, Travis Head, Jack Clayton, Steve Smith, Cameron Green, Josh Inglis, Alex Carey (wk), …",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
-   "time": "2026-12-09T07:50:49+00:00",
-   "image": "https://i.guim.co.uk/img/media/6c253675583ffa6c40651b9174f1d6902754e482/475_0_4347_3478/master/4347.jpg?width=460&quality=85&auto=format&fit=max&s=1a9953a8bd2b9b72fb67928e0d319d06"
-  },
-  {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Suomen Pankki: Yritysten tukia syytä siivota, osinkoveroon kiristys – Talousaamun suora lähetys käynnissä",
-   "summary": "Talousaamussa keskustellaan keskiviikkona osakemarkkinoiden tunnelmista, Suomen talouden kasvusta sekä hotellimarkkinoista. Vieraina ovat OP:n Lippo Suominen, Suomen Pankin Essi Eerola sekä Scandicin Tuomo Laaksonen.",
-   "url": "https://www.kauppalehti.fi/uutiset/a/16ac83ce-9f6c-4c1e-be26-1dfd59c09ed4?utm_source=rss",
-   "time": "2026-12-09T07:50:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "kotimaa",
    "source": "Ilta-Sanomat",
    "title": "Syöpään kuolleen näyttelijätähden muistoksi esitetään elokuva",
@@ -183,6 +207,15 @@
    "url": "https://www.is.fi/tv-ja-elokuvat/art-2000012466991.html",
    "time": "2026-12-09T07:47:00+00:00",
    "image": "https://images.sanoma-sndp.fi/c2956e239766e684702e4d9c16b8298c/normal/1440.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "Australia v New Zealand: first men’s Test, day one – live",
+   "summary": "Updates from opening match of series at Optus Stadium Get The Spin newsletter | Get in touch with an email Australia: Matthew Renshaw, Travis Head, Jack Clayton, Steve Smith, Cameron Green, Josh Inglis, Alex Carey (wk), …",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates",
+   "time": "2026-12-09T07:44:22+00:00",
+   "image": "https://i.guim.co.uk/img/media/6c253675583ffa6c40651b9174f1d6902754e482/475_0_4347_3478/master/4347.jpg?width=460&quality=85&auto=format&fit=max&s=1a9953a8bd2b9b72fb67928e0d319d06"
   },
   {
    "topic": "urheilu",
@@ -200,6 +233,24 @@
    "summary": "",
    "url": "https://yle.fi/a/74-20261388?origin=rss",
    "time": "2026-12-09T07:39:26+02:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+   "summary": "Roads in Beirut paralysed as the group protests against judicial scrutiny, prompting fears of wider unrest in Lebanon.",
+   "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+   "time": "2026-12-09T07:37:51+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Mamdani unveils plan to tax the super rich",
+   "summary": "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+   "time": "2026-12-09T07:36:09+00:00",
    "image": ""
   },
   {
@@ -230,7 +281,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg"
   },
   {
-   "topic": "talous",
+   "topic": "energia",
    "source": "Reuters",
    "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
    "summary": "",
@@ -246,6 +297,15 @@
    "url": "https://www.is.fi/ulkomaat/art-2000012466993.html",
    "time": "2026-12-09T07:32:00+00:00",
    "image": "https://images.sanoma-sndp.fi/37caf4648ddfc64b2b214451fdde514c/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Deaf Pakistani squash player aiming to be world number one",
+   "summary": "Sana Bahadar, who has been entirely deaf and speech-impaired since birth, reached a career-high world ranking of 151.",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
+   "time": "2026-12-09T07:30:38+00:00",
+   "image": ""
   },
   {
    "topic": "urheilu",
@@ -273,6 +333,15 @@
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-09T07:27:48+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Eisenkot vows to establish October 7 inquiry commission",
+   "summary": "Gadi Eisenkot, Israel’s likely next prime minister, says he will establish an inquiry into the October 7 attacks next we",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
+   "time": "2026-12-09T07:24:14+00:00",
+   "image": ""
   },
   {
    "topic": "politiikka",
@@ -311,7 +380,7 @@
    "image": "https://i.guim.co.uk/img/media/cf2a24814d5ec6035271f96f4be6776a24344938/451_0_6416_5133/master/6416.jpg?width=460&quality=85&auto=format&fit=max&s=df6c1cc71f90e468a2c3b73c3d59529a"
   },
   {
-   "topic": "talous",
+   "topic": "energia",
    "source": "Reuters",
    "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
    "summary": "",
@@ -347,16 +416,7 @@
    "image": "https://i.guim.co.uk/img/media/c45fedef9edcea3cbc6500f54f724382871782e5/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=54a657e29ff06762a60d9481939f9973"
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Ylen uudenvuoden juhlan artistit julki",
-   "summary": "Vuosi vaihtuu Kansalaistorilla suosikkiartistien seurassa.",
-   "url": "https://www.is.fi/viihde/art-2000012467150.html",
-   "time": "2026-12-09T07:13:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/8a66e7e9e5d48d7368b9bd98f1415746/normal/1440.jpg"
-  },
-  {
-   "topic": "talous",
+   "topic": "tekoaly",
    "source": "Reuters",
    "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
    "summary": "",
@@ -464,15 +524,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Spanish commentator apologises after racist remarks allegation about Gukesh",
-   "summary": "Chess.com’s Spanish commentator accused of racism after using an exaggerated Indian accent while making remarks.",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss",
-   "time": "2026-12-09T06:49:20+00:00",
-   "image": ""
-  },
-  {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
    "title": "Kuvataide | Banksy tarvitsi Michael Cainen muotokuvaan kaksi viivaa ja kaksi valvontakameraa",
@@ -480,15 +531,6 @@
    "url": "https://www.hs.fi/popkulttuuri/art-2000012465466.html",
    "time": "2026-12-09T06:49:00+00:00",
    "image": "https://images.sanoma-sndp.fi/1ac1c0bcccb9ae537773d97ff1d3643a/normal/1440.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "South Korea’s governing party files motion to impeach chief justice",
-   "summary": "Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.",
-   "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
-   "time": "2026-12-09T06:46:52+00:00",
-   "image": ""
   },
   {
    "topic": "tekoaly",
@@ -500,7 +542,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
   },
   {
-   "topic": "talous",
+   "topic": "politiikka",
    "source": "Reuters",
    "title": "Without Ocasio-Cortez, US progressives scramble to find a 2028 presidential candidate",
    "summary": "",
@@ -509,12 +551,12 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Ex-footballer Robinho granted day release from prison during rape sentence",
-   "summary": "The former AC Milan, Real Madrid and Manchester City striker has been serving a nine-year sentence since 2024.",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss",
-   "time": "2026-12-09T06:41:09+00:00",
+   "topic": "talous",
+   "source": "AP",
+   "title": "Grieving Broncos return to practice and vow to honor D-line coach Jamar Cain, who died at age 47",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3lzWlpxSU8tQXJtMlFTZVlsQ2NQaEF1T04zWEpnbFFjR2hKUF8zSFZSUWtWSmhQUld4WTZEdmw3YjBQWDlxOVg1UmhpaEpDTTZQajBod2ZiOG5UUVdvR1hyVEMwenRQbHc4T1lRNmZrMVc5RElLeE9oUmROZ1psTnpIa3dJQmNfbExlQUd3?oc=5",
+   "time": "2026-12-09T06:40:38+00:00",
    "image": ""
   },
   {
@@ -572,15 +614,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca28/live/392319f0-efca-11f1-99b6-a35a62fa4264.jpg"
   },
   {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "Yen's quiet unraveling set to test Tokyo's nerve",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUw3cUdyZk9UOF9DakwtVjhNdDdKMnozdVZHc0VSNFllblRydk1pc3VQSERxdGpoNWRtbXkzd1VUekRseVJVTjZfS2Z4U1ZYTkdhSU01RTFxZnQyOFFvZXI1TjJBbDcxeHR6ZWwzZ0RoZHk0S05yb093QlBwUGR1YWtyLXNycFpHLWUzUXRxSU9Ddw?oc=5",
-   "time": "2026-12-09T06:31:08+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "Ilta-Sanomat",
    "title": "Lauri Markkasesta tipahti uutta tietoa – fanit älähtivät: ”Samaa paskaa joka vuosi”",
@@ -612,7 +645,7 @@
    "source": "Reuters",
    "title": "沼にはまったバイソン9頭を救出、ポーランドの消防隊",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RWHQzbUdPWUNQZV9DUnlkVE5RSUlpNzloSERDSDJHaDZjaWpiMTAzOF81TVNULUMta1dqNGRPWjBxRE8zeGNoTVN1UThMOUxuSWwxVVplc29fWTlKVldsWlBZOUpSRkcxbXBzR2o2bXRObHdKY29fNw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSUhSVTAzd2ZGTk1wT2JVM0x3Qm5oNHVSXzlxSWttWmJDNUFaU3dYYmxhWkxJYlpwOEhVM0VNVkRQSG9ub1pYTlhMYldtem9Mc2NaRi1laXJBeGdnMUFzZnlxMS16cEtBdDdNQ25hSDlIMTc1NkROZjcxN2ZsVndUVlVPQk5BN01tT0FvYmlZellraFk?oc=5",
    "time": "2026-12-09T06:27:23+00:00",
    "image": ""
   },
@@ -671,16 +704,7 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
-   "summary": "Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
-   "time": "2026-12-09T06:20:25+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
+   "topic": "tekoaly",
    "source": "Reuters",
    "title": "Claude helped find dwarf planet candidate, Anthropic says",
    "summary": "",
@@ -705,15 +729,6 @@
    "url": "https://www.is.fi/nhl/art-2000012466946.html",
    "time": "2026-12-09T06:09:00+00:00",
    "image": "https://images.sanoma-sndp.fi/f147d273bc315598d6c5d7c916a2ff16/normal/1440.jpg"
-  },
-  {
-   "topic": "talous",
-   "source": "BBC",
-   "title": "'Sikh temple helped my mum at Christmas'",
-   "summary": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-09T06:08:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329a/live/72ff9bf0-ea55-11f1-b220-b9f21129b546.jpg"
   },
   {
    "topic": "talous",
@@ -772,15 +787,6 @@
   {
    "topic": "tekoaly",
    "source": "Reuters",
-   "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
-   "time": "2026-12-09T05:58:32+00:00",
-   "image": ""
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Reuters",
    "title": "Australia's social media ban turns one, but most teens are still online",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaTY0WWMtYm5MNlYxUDhjSEdsRmNtVlkxS2ZmMmhLRFk1WFA3aklwUWxnVC14TzRLZjZEdGtGZUJBdHBmekdjMmZLVjhROXRVOTluM3lxcjhQbWVidlVvZmtSVFNQSGp2VEdvcVFLbXNJbXpFcXBEdXNWOWZoczBJcnRTeEF0M24yZm1MZlpXbVV2TDRXNVlmYzNLYjI2ZlJDUEJYZm5haWdzbVV5OFZUSjRPei1TYUxoZEV3WA?oc=5",
@@ -822,6 +828,15 @@
    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-09T05:46:52+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "time": "2026-12-09T05:46:03+00:00",
+   "image": ""
   },
   {
    "topic": "politiikka",
@@ -869,15 +884,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "BBC",
-   "title": "Iran declares public shutdown over flu outbreak and gas shortages",
-   "summary": "Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.",
-   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-09T05:21:32+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66f3/live/d7f4f4a0-f389-11f1-b1cc-9feef72b348a.jpg"
-  },
-  {
    "topic": "talous",
    "source": "AP",
    "title": "Supreme Court to hear arguments in orthodox Jewish prayer group stopped by zoning case",
@@ -889,7 +895,7 @@
   {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
-   "title": "Jääkiekko | Aleksander Barkov teki historiaa NHL:ssä",
+   "title": "Jääkiekko | Aleksander Barkov teki seurahistoriaa NHL:ssä",
    "summary": "Tähtiveljekset hurjastelivat. Samoin Aleksander Barkov.",
    "url": "https://www.hs.fi/urheilu/art-2000012466917.html",
    "time": "2026-12-09T05:07:00+00:00",
@@ -914,7 +920,7 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "politiikka",
    "source": "AP",
    "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
    "summary": "",
@@ -1031,15 +1037,6 @@
    "image": "https://images.sanoma-sndp.fi/345a0592c64d09db622f86f83fe796a1/normal/1440.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "Golf",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9RUlJ6amlDc3NsdWNwM2ZpeU1OQnBiMWxWbGhWMUVHWmZSY0taVTZsRnNyWC00ZTQxd3RjcS15SzQ?oc=5",
-   "time": "2026-12-09T04:42:48+00:00",
-   "image": ""
-  },
-  {
    "topic": "energia",
    "source": "Guardian",
    "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
@@ -1082,6 +1079,15 @@
    "summary": "Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light.",
    "url": "https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html",
    "time": "2026-12-09T03:20:18+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFowTUJndV9wb1NDOGkzYVZueHNCR2d5cEY5enlYWVoybm9MSmM5d3VKV0FYTEVIaUxOUTZCSm1XU0haNm9OR1BLN3NEaGpqZGhrNTV1dmxzcm9wNk5oM0NZU05NV0pBTk9KbEU3MV9jUHJxNGNwLVJpdkQzbldjX0ZpUFZLcTM3djhGd25BUTQzVVh3RnVHQmlWQkR5SHlGWEl3?oc=5",
+   "time": "2026-12-09T03:19:00+00:00",
    "image": ""
   },
   {
