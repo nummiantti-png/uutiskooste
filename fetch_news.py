@@ -159,18 +159,41 @@ class Tables(HTMLParser):
         if t in ("td", "th") and s.cell is not None and s.row is not None: s.row.append(s.cell.strip()); s.cell = None
         elif t == "tr" and s.row is not None and s.tables: s.tables[-1].append(s.row); s.row = None
 
-def diesel():
+def _stats(vals, src):
+    vals = [v for v in vals if 1 < v < 4]
+    if len(vals) < 3: raise ValueError(f"{src}: liian vähän dieselhintoja ({len(vals)})")
+    return {"min": min(vals), "avg": round(statistics.mean(vals), 3), "n": len(vals), "src": src}
+
+def diesel_tankille():
+    page = get("https://www.tankille.fi/espoo/")
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<(script|style).*?</\1>|<[^>]+>", " ", page)))
+    found = re.findall(r"(?i)diesel[^0-9]{0,40}?(\d[.,]\d{2,3})", text)
+    try:
+        r = _stats([float(x.replace(",", ".")) for x in found], "Tankille")
+        print("DIESEL Tankille OK, esimerkki:", re.search(r"(?i).{0,40}diesel.{0,60}", text).group(0), file=sys.stderr)
+        return r
+    except ValueError:
+        print("DIESEL Tankille: sivun alku:", text[:600], file=sys.stderr)
+        i = text.lower().find("diesel")
+        print("DIESEL Tankille: kohta 'diesel':", text[max(i - 150, 0):i + 250] if i >= 0 else "ei sanaa diesel", file=sys.stderr)
+        raise
+
+def diesel_polttoaine():
     p = Tables(); p.feed(get("https://www.polttoaine.net/Espoo"))
     for rows in p.tables:
         idx = next((i for r in rows[:3] for i, c in enumerate(r) if re.match(r"(?i)^diesel", c)), None)
         if idx is None: continue
         vals = []
         for r in rows:
-            if len(r) > idx:
-                m = re.search(r"\d[.,]\d{2,3}", r[idx])
-                if m and 1 < float(m.group().replace(",", ".")) < 4: vals.append(float(m.group().replace(",", ".")))
-        if len(vals) >= 3: return {"min": min(vals), "avg": round(statistics.mean(vals), 3), "n": len(vals)}
-    raise ValueError("dieselin hintataulukkoa ei tunnistettu")
+            m = len(r) > idx and re.search(r"\d[.,]\d{2,3}", r[idx])
+            if m: vals.append(float(m.group().replace(",", ".")))
+        return _stats(vals, "Polttoaine.net")
+    raise ValueError("polttoaine.net: taulukkoa ei tunnistettu")
+
+def diesel():
+    try: return diesel_tankille()
+    except Exception as e: print("VIRHE diesel/Tankille:", e, file=sys.stderr)
+    return diesel_polttoaine()
 
 def power():
     now = datetime.now(ZoneInfo("Europe/Helsinki")).strftime("%Y-%m-%d")

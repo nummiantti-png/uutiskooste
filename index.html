@@ -76,7 +76,7 @@ function market(){
  h+=tile("EUR/USD","https://finance.yahoo.com/quote/EURUSD=X/",e&&n(e.v,4),e&&chg(e.v,e.prev,1,2));
  h+=tile("Euribor 12 kk","https://www.suomenpankki.fi/fi/Tilastot/korot/",u&&n(u.v,3)+" %",u&&(chg(u.v,u.prev,0,3)||u.note));
  h+=tile("Brent-öljy","https://finance.yahoo.com/quote/BZ=F/",b&&"$"+n(b.v,2),b&&chg(b.v,b.prev,1,2));
- h+=tile("Diesel, Espoo","https://www.polttoaine.net/Espoo",d&&n(d.min,3)+" €/l",d&&"halvin · keskihinta "+n(d.avg,3));
+ h+=tile("Diesel, Espoo","https://www.tankille.fi/espoo/",d&&n(d.min,3)+" €/l",d&&"halvin · keskihinta "+n(d.avg,3));
  h+=tile("Pörssisähkö, Suomi","https://sahko.tk/",p&&n(p.v,2)+" c/kWh",p&&(p.min!=null?"tänään "+n(p.min,1)+" – "+n(p.max,1):"alv 25,5 % mukana"));
  var c=w&&wc(w.code);
  h+=tile("Sää, Espoo","https://www.ilmatieteenlaitos.fi/saa/espoo",w&&c[2]+" "+n(w.t,0)+" °C",w&&c[1]+" · tuntuu "+n(w.feels,0)+" ° · tänään "+n(w.min,0)+"…"+n(w.max,0)+" °");
