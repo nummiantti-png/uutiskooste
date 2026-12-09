@@ -179,7 +179,8 @@ def diesel_tankille():
         raise
 
 def diesel_polttoaine():
-    p = Tables(); p.feed(get("https://www.polttoaine.net/Espoo"))
+    page = get("https://www.polttoaine.net/Espoo")
+    p = Tables(); p.feed(page)
     for rows in p.tables:
         idx = next((i for r in rows[:3] for i, c in enumerate(r) if re.match(r"(?i)^diesel", c)), None)
         if idx is None: continue
@@ -188,7 +189,15 @@ def diesel_polttoaine():
             m = len(r) > idx and re.search(r"\d[.,]\d{2,3}", r[idx])
             if m: vals.append(float(m.group().replace(",", ".")))
         return _stats(vals, "Polttoaine.net")
-    raise ValueError("polttoaine.net: taulukkoa ei tunnistettu")
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<(script|style).*?</\1>|<[^>]+>", " ", page)))
+    try: return _stats([float(x.replace(",", ".")) for x in re.findall(r"(?i)diesel[^0-9]{0,40}?(\d[.,]\d{2,3})", text)], "Polttoaine.net")
+    except ValueError: pass
+    print(f"DIESEL polttoaine.net: sivun koko {len(page)}, taulukoita {len(p.tables)}", file=sys.stderr)
+    for t in p.tables[:3]: print("DIESEL polttoaine.net taulukon alku:", t[:3], file=sys.stderr)
+    print("DIESEL polttoaine.net teksti:", text[:500], file=sys.stderr)
+    i = text.lower().find("diesel")
+    print("DIESEL polttoaine.net kohta 'diesel':", text[max(i - 200, 0):i + 400] if i >= 0 else "sanaa diesel ei löytynyt", file=sys.stderr)
+    raise ValueError("polttoaine.net: dieselhintoja ei tunnistettu")
 
 def diesel():
     try: return diesel_tankille()
