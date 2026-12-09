@@ -181,14 +181,27 @@ def diesel_tankille():
 def diesel_polttoaine():
     page = get("https://www.polttoaine.net/Espoo")
     p = Tables(); p.feed(page)
+    today = datetime.now(ZoneInfo("Europe/Helsinki")).date()
     for rows in p.tables:
-        idx = next((i for r in rows[:3] for i, c in enumerate(r) if re.match(r"(?i)^diesel", c)), None)
+        idx = next((i for r in rows[:3] for i, c in enumerate(r) if re.match(r"(?i)^di(esel)?$", c.strip())), None)
         if idx is None: continue
-        vals = []
+        site_avg, fresh, allv = None, [], []
         for r in rows:
             m = len(r) > idx and re.search(r"\d[.,]\d{2,3}", r[idx])
-            if m: vals.append(float(m.group().replace(",", ".")))
-        return _stats(vals, "Polttoaine.net")
+            if not m: continue
+            v = float(m.group().replace(",", "."))
+            if r[0].lower().startswith("keskihinn"): site_avg = v; continue
+            allv.append(v)
+            d = re.match(r"(\d{1,2})\.(\d{1,2})\.", r[1].strip()) if len(r) > 1 else None
+            if d:
+                try:
+                    dt = datetime(today.year, int(d.group(2)), int(d.group(1))).date()
+                    if dt > today: dt = dt.replace(year=today.year - 1)
+                    if (today - dt).days <= 3: fresh.append(v)
+                except ValueError: pass
+        res = _stats(fresh if len(fresh) >= 3 else allv, "Polttoaine.net")
+        if site_avg: res["avg"] = site_avg
+        return res
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<(script|style).*?</\1>|<[^>]+>", " ", page)))
     try: return _stats([float(x.replace(",", ".")) for x in re.findall(r"(?i)diesel[^0-9]{0,40}?(\d[.,]\d{2,3})", text)], "Polttoaine.net")
     except ValueError: pass
@@ -200,8 +213,6 @@ def diesel_polttoaine():
     raise ValueError("polttoaine.net: dieselhintoja ei tunnistettu")
 
 def diesel():
-    try: return diesel_tankille()
-    except Exception as e: print("VIRHE diesel/Tankille:", e, file=sys.stderr)
     return diesel_polttoaine()
 
 def power():
