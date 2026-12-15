@@ -44,12 +44,12 @@ FEEDS = [
  ("urheilu", "BBC", "https://feeds.bbci.co.uk/sport/rss.xml"),
  ("urheilu", "Guardian", "https://www.theguardian.com/sport/rss"),
  ("urheilu", "AP", G + "site:apnews.com+sports+when:1d"),
- ("politiikka", "Independent", "https://www.independent.co.uk/news/world/rss"),
- ("talous", "Independent", "https://www.independent.co.uk/news/business/rss"),
- ("tekoaly", "Independent", "https://www.independent.co.uk/tech/rss"),
- ("energia", "Independent", "https://www.independent.co.uk/climate-change/rss"),
- ("kulttuuri", "Independent", "https://www.independent.co.uk/arts-entertainment/rss"),
- ("urheilu", "Independent", "https://www.independent.co.uk/sport/rss"),
+ ("politiikka", "Independent", G + "site:independent.co.uk+world+politics+when:1d"),
+ ("talous", "Independent", G + "site:independent.co.uk+business+economy+when:1d"),
+ ("tekoaly", "Independent", G + "site:independent.co.uk+technology+AI+when:1d"),
+ ("energia", "Independent", G + "site:independent.co.uk+climate+energy+when:1d"),
+ ("kulttuuri", "Independent", G + "site:independent.co.uk+culture+film+music+when:1d"),
+ ("urheilu", "Independent", G + "site:independent.co.uk+sport+when:1d"),
 ]
 PER_FEED = 6
 UA = {"User-Agent": "Mozilla/5.0 (uutiskooste; +github.com)"}
@@ -104,12 +104,12 @@ def fetch(topic, source, url):
         if not link:
             a = it.find("{http://www.w3.org/2005/Atom}link")
             link = a.get("href") if a is not None else ""
-        if source in ("Reuters", "AP"):  # Google News lisää lähteen otsikon perään
-            title = re.sub(r"\s+-\s+(Reuters|AP News|The Associated Press)$", "", title)
+        if source in ("Reuters", "AP", "Independent"):  # Google News lisää lähteen otsikon perään
+            title = re.sub(r"\s+-\s+(Reuters|AP News|The Associated Press|The Independent|Independent)$", "", title)
         if not title or not link:
             continue
         summ = clean(it.findtext("description") or it.findtext("{http://www.w3.org/2005/Atom}summary"))
-        if source in ("Reuters", "AP") or summ.startswith(title[:30]):
+        if source in ("Reuters", "AP", "Independent") or summ.startswith(title[:30]):
             summ = ""
         d = when(it)
         out.append({"topic": topic, "source": source, "title": title, "summary": summ,
