@@ -44,6 +44,12 @@ FEEDS = [
  ("urheilu", "BBC", "https://feeds.bbci.co.uk/sport/rss.xml"),
  ("urheilu", "Guardian", "https://www.theguardian.com/sport/rss"),
  ("urheilu", "AP", G + "site:apnews.com+sports+when:1d"),
+ ("politiikka", "Independent", "https://www.independent.co.uk/news/world/rss"),
+ ("talous", "Independent", "https://www.independent.co.uk/news/business/rss"),
+ ("tekoaly", "Independent", "https://www.independent.co.uk/tech/rss"),
+ ("energia", "Independent", "https://www.independent.co.uk/climate-change/rss"),
+ ("kulttuuri", "Independent", "https://www.independent.co.uk/arts-entertainment/rss"),
+ ("urheilu", "Independent", "https://www.independent.co.uk/sport/rss"),
 ]
 PER_FEED = 6
 UA = {"User-Agent": "Mozilla/5.0 (uutiskooste; +github.com)"}
