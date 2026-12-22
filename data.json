@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-22T03:55:28.443856+00:00",
+ "updated": "2026-12-22T04:56:24.518555+00:00",
  "failed": [],
  "market": {
   "eurusd": {
-   "v": 1.0689,
+   "v": 1.0687,
    "prev": 1.068056583404541
   },
   "euribor": {
-   "v": 3.3139048,
-   "prev": 3.2385909,
-   "note": "kuukauden keskiarvo"
+   "v": 3.348,
+   "prev": null
   },
   "brent": {
-   "v": 88.15,
+   "v": 88.4,
    "prev": 90.61000061035156
   },
   "diesel": {
@@ -22,20 +21,29 @@
    "src": "Polttoaine.net"
   },
   "power": {
-   "v": 13.33,
+   "v": 12.67,
    "min": 7.99,
    "max": 20.59
   },
   "weather": {
    "t": 3.6,
-   "feels": 0.9,
+   "feels": 0.7,
    "code": 3,
-   "wind": 7.6,
-   "min": 1.9,
+   "wind": 8.6,
+   "min": 1.8,
    "max": 5.3
   }
  },
  "items": [
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.69 billion",
+   "summary": "The approval covers the helicopters as well as engines, machine guns, missile and radar warning systems.",
+   "url": "https://www.straitstimes.com/world/united-states/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-1-69-billion",
+   "time": "2026-12-22T12:27:00+08:00",
+   "image": ""
+  },
   {
    "topic": "politiikka",
    "source": "Straits Times",
@@ -82,12 +90,39 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "US government deal would sell Red Cross HQ to Trump foundation: Media",
-   "summary": "The humanitarian organisation called the transaction “terribly disappointing.”",
-   "url": "https://www.straitstimes.com/world/united-states/us-government-deal-would-sell-red-cross-hq-to-trump-foundation-media",
-   "time": "2026-12-22T09:45:00+08:00",
+   "topic": "urheilu",
+   "source": "Yle",
+   "title": "Aleksander Barkov kahdeksan ottelun pisteputkessa – Carolinalla hankalaa",
+   "summary": "Torontossa leiskui tähtihyökkääjä William Nylanderin ja päävalmentajan välillä.",
+   "url": "https://yle.fi/a/74-20263582?origin=rss",
+   "time": "2026-12-22T06:38:08+02:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Yle",
+   "title": "Kuuden seuran irtiotto kuohuttaa suomalaisessa jääkiekossa – tämän tiedämme asiasta nyt",
+   "summary": "Tässä artikkelissa kerromme SM-liigaa ja suomalaista jääkiekkoa ravisuttaneesta suunnitelmasta.",
+   "url": "https://yle.fi/a/74-20263500?origin=rss",
+   "time": "2026-12-22T06:14:43+02:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Yle",
+   "title": "Eva: Keskituloisen kokonaisveroprosentti alenee hitusen",
+   "summary": "",
+   "url": "https://yle.fi/a/74-20263553?origin=rss",
+   "time": "2026-12-22T06:01:35+02:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Yle",
+   "title": "Ylen selvitys: Rinnekotien vammaistyössä vakavia epäkohtia – lapsia rajoitettiin laittomasti, poliisi tutkii kavallusta",
+   "summary": "Yhtiön omistaja vaatii korjaavia toimia.",
+   "url": "https://yle.fi/a/74-20263234?origin=rss",
+   "time": "2026-12-22T06:00:35+02:00",
    "image": ""
   },
   {
@@ -100,12 +135,210 @@
    "image": ""
   },
   {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "A new Covid variant is spreading. Here’s what we know about ‘perijove’",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMmEzejZXanhIbTZfckhSamx1Tmt6WFl3S0pPR1hJVG5ERHRxNVFEWlI5eWtacUhJZ05pbTU4NDZGS0lPc1VFaTJ1MVl4RUNERlc3NWZkU3VSbDkwVGp1R09OWU1tazlGMUdvTDE3SXRMOXNvM2xjdThZTXBPa1ZINUE5bmJPeDVzalByalhvRkEzTEpabjRFQ1hoRUV0QQ?oc=5",
+   "time": "2026-12-22T04:45:15+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "Australia's central bank says policy needs to stay restrictive for a time",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5",
+   "time": "2026-12-22T04:38:18+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+   "summary": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "time": "2026-12-22T04:31:34+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg"
+  },
+  {
    "topic": "kotimaa",
-   "source": "Yle",
-   "title": "Lehti: Trumpin hallinto hyväksyi USA:n Punaisen Ristin päämajan myynnin Trumpin kirjastosäätiölle",
-   "summary": "Yhdysvaltain kongressi myönsi viime vuosisadan alussa Amerikan Punaiselle Ristille luvan käyttää tonttia pysyvästi järjestön päämajan paikkana.",
-   "url": "https://yle.fi/a/74-20263580?origin=rss",
-   "time": "2026-12-22T05:16:40+02:00",
+   "source": "Ilta-Sanomat",
+   "title": "Sara Chafak saapuu todistajaksi Makwan Amirkhanin seksuaalirikosjutussa – IS seuraa hetki hetkeltä",
+   "summary": "Vapaaottelija Makwan Amirkhanin ja laulaja Mira Luodin välinen oikeudenkäynti jatkuu. IS on paikalla Espoon oikeustalolla.",
+   "url": "https://www.is.fi/urheilu/art-2000012488329.html",
+   "time": "2026-12-22T04:30:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/85c83c4efae2cc9af459edf368783427/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Legendaarinen Ruskeasuon Teboil on nyt maan tasalla",
+   "summary": "Rusan Teboil palveli helsinkiläisiä autoilijoita 1960-luvulta lähtien.",
+   "url": "https://www.is.fi/taloussanomat/art-2000012488147.html",
+   "time": "2026-12-22T04:30:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/b666201325af0bcfbdc8c85b12b85d10/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
+   "time": "2026-12-22T04:24:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+   "summary": "The Minns government’s tough approach isn’t working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email , free app or daily news podcast There is no evidence the Minns governmen…",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+   "time": "2026-12-22T04:20:53+00:00",
+   "image": "https://i.guim.co.uk/img/media/1eec1f96d20ff06e4f7657520924191fd55094ad/786_0_7857_6286/master/7857.jpg?width=460&quality=85&auto=format&fit=max&s=578bd30b9a2c18c9292aa172aeaaee5f"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Asian shares mostly fall after US approves chip exports controls on China",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5",
+   "time": "2026-12-22T04:18:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Independent",
+   "title": "Asian shares mostly fall after US approves chip exports controls on China",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSDU4QjRtQXVDdjdOc2lFMTNvdFhMLXloVjZaSzZ6MmZ6dkJEQ1FhQWlnZEpoOXRoWnRacWxwX3NjWVdWekNyTzhhT19GTWxOdTRxdExsb1UyRWJpN1VpRXFwS1FoV2k2VFhjY3huNGMxRHRSdklqODdqY05LVkxjc2JITl9XM2wySXpLVVZNdw?oc=5",
+   "time": "2026-12-22T04:18:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Vietnam targets 90 days of oil reserves by 2030 under new energy security strategy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGhmMExMRzNnV0tSMkZzcnZfSFZwckx4M1JfY213XzFTVkNvY3ozTVBtQXZjWC1iSHVqRExzS0tCSUxOdmx5bjdLMTJpWm9EOFVmTnZMZFc4ZW13UktmSnJOaFdoeEY5ZWpidlBUU1plWEtfcXVMVmhvN1BRcHpXOXhPc2lRckotZG44NjM2VjJlQlZ2T25ad2l2anZuNUNkMkNGR3QtT0xiV0pqUGJhLUZlNHlaOTVoaDlTVWVacThvcTQ3RlNGWHhOMA?oc=5",
+   "time": "2026-12-22T04:17:35+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+   "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+   "time": "2026-12-22T04:15:33+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Kannatko mukanasi melkoista bakteeri­pesää? Tätä moni ei huomaa putsata niin kuin pitäisi",
+   "summary": "Ilmiö tuli esiin suomalaisessa laboratoriotestissä.",
+   "url": "https://www.is.fi/terveys/art-2000012486167.html",
+   "time": "2026-12-22T04:15:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/a25bb1090cc1e457da50993f4435103c/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlZvdldZcUVsMXNVTl9ycWNzNEJOc3BVRW9RV2RhaURqcXJBa2FwZUtoSldlTXk0em1rQUExZGxzWUtGaVQ2YTAzNk9hUHlISmREUXpHZGY1b2lsV0NqUzR5NVl3NXpZZ1hWNGxGZHg3V1BiR1JCcGd0cUQzQXBETUxZWEZyZ1hIa1ZXTXlLM0h5ZHpOLVNSaWZoaVdwSld2Z0VpeXdGenVDWWNucXFMVGZDTk5PUmk1M1B1X2dLcFZvdjA?oc=5",
+   "time": "2026-12-22T04:06:07+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Huonot uutiset kasautuvat Putinille – Ukrainalla menee sodassa paremmin kuin vuosiin",
+   "summary": "Ilmari Käihkö kertoo, millainen sodan nykytilanne on Venäjälle.",
+   "url": "https://www.is.fi/ulkomaat/art-2000012493191.html",
+   "time": "2026-12-22T04:05:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/5995544ca267be9d9b4161e8da536bf0/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Reuters",
+   "title": "Demonstrators protest against ICE operations at San Francisco airport",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMajRidHMxWG9EWnlnZ0M0dTNCRXRUVHRlWlJzWEZpUUVoX3l4eHgzZTFxTVNmdmE0a3FxTXVRQWNuRGp1MEdPVGx4dXRKLUhoSzRjUkhIR1JxWnZmLXFuRjQyaUtIX1E?oc=5",
+   "time": "2026-12-22T04:02:51+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+   "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email , free app or daily news podcast A man who was Taser…",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+   "time": "2026-12-22T04:02:50+00:00",
+   "image": "https://i.guim.co.uk/img/media/15a5b2f8d6362a73e83f0328d113827a626c1d87/11_97_1900_1521/master/1900.jpg?width=460&quality=85&auto=format&fit=max&s=2ada28dda197789ee07e85b620194fbe"
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Eva: Keskituloisen verotus kevenee ensi vuonna",
+   "summary": "Keskituloisen palkansaajan kokonaisveroprosentti alenee hieman ensi vuonna, arvioi Eva. Keskituloisen verotus on kuitenkin muuttunut vain vähän hallituspohjasta riippumatta.",
+   "url": "https://www.kauppalehti.fi/uutiset/a/a1bb1a92-5bdf-4128-a0b4-56d55675f150?utm_source=rss",
+   "time": "2026-12-22T04:01:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Indian shares open lower as consolidation continues with oil above $90",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5",
+   "time": "2026-12-22T04:00:24+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Tienaatko paremmin kuin muut? Tarkista laskurista",
+   "summary": "Sama vuositulo voi tehdä kolmekymppisestä suurituloisen, mutta viisikymppisestä varsin keskituloisen. IS:n laskuri paljastaa, kuinka suuri osa samanikäisistä suomalaisista tienaa sinua enemmän tai vähemmän.",
+   "url": "https://www.is.fi/taloussanomat/art-2000012477955.html",
+   "time": "2026-12-22T04:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/319717fe5ff1ebc868011bf3ff948acb/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Musiikki | Kiistat on sovittu: HS seurasi, kuinka Samuli Edelmann kiertää kirkkoja tyttärensä ja äitinsä kanssa",
+   "summary": "Samuli Edelmann, Venla Edelmann ja Marja-Leena Kouki lähtivät yhteiselle joulukiertueelle ensimmäistä kertaa. HS seurasi valmistautumista Turun Mikaelinkirkossa.",
+   "url": "https://www.hs.fi/popkulttuuri/art-2000012463479.html",
+   "time": "2026-12-22T04:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/84606b3bc08873e99d2a811137ba31cb/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Kemijärven sahahanke toisi Lappiin mojovan potin – Toimitusjohtaja varoittaa ”kylmästä suihkusta”",
+   "summary": "Suomen suurimpiin sahayrityksiin kuuluva Keitele Group valmistelee investointia, joka toisi Pohjois-Suomeen lisää työtä. Toimitusjohtaja Matti Kylävainio kertoo, että merkittävä hanke voi vielä peruuntua, mikäli yhtiön h…",
+   "url": "https://www.kauppalehti.fi/uutiset/a/56c19ddb-3195-452a-ae94-7feac7600bf7?utm_source=rss",
+   "time": "2026-12-22T04:00:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Palestinian man saves puppy after Israeli demolition",
+   "summary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+   "time": "2026-12-22T03:58:42+00:00",
+   "image": ""
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+   "time": "2026-12-22T03:51:53+00:00",
    "image": ""
   },
   {
@@ -127,6 +360,24 @@
    "image": "https://static01.nyt.com/images/2026/06/01/multimedia/00Valli-ADV-zhml/00Valli-ADV-zhml-mediumSquareAt3X.jpg"
   },
   {
+   "topic": "talous",
+   "source": "AP",
+   "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
+   "time": "2026-12-22T03:39:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+   "time": "2026-12-22T03:36:17+00:00",
+   "image": ""
+  },
+  {
    "topic": "politiikka",
    "source": "BBC",
    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -136,12 +387,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg"
   },
   {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+   "topic": "talous",
+   "source": "AP",
+   "title": "Latest news",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-   "time": "2026-12-22T03:34:31+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+   "time": "2026-12-22T03:34:27+00:00",
    "image": ""
   },
   {
@@ -152,6 +403,15 @@
    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
    "time": "2026-12-22T03:33:19+00:00",
    "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
+   "time": "2026-12-22T03:33:00+00:00",
+   "image": ""
   },
   {
    "topic": "politiikka",
@@ -192,11 +452,20 @@
   {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
-   "title": "Ukrainan sota | Politico: Yhdysvallat haluaa Euroopan ja Venäjän sopivan turvallisuus­järjestelyistä ennen Ukrainan turvatakuita",
+   "title": "Ukraina | Politico: USA haluaa Euroopan ja Venäjän sopivan turvallisuus­järjestelyistä ennen turva­takuita",
    "summary": "Erityislähettiläs Jared Kushner on edustanut Yhdysvaltoja sekä Venäjän että Ukrainan kanssa käydyissä rauhanneuvotteluissa.",
    "url": "https://www.hs.fi/maailma/art-2000012496064.html",
    "time": "2026-12-22T03:29:00+00:00",
    "image": "https://images.sanoma-sndp.fi/8dba728d5364af79f158c47b0a0ac0d6/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5",
+   "time": "2026-12-22T03:28:00+00:00",
+   "image": ""
   },
   {
    "topic": "tekoaly",
@@ -217,21 +486,21 @@
    "image": ""
   },
   {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Tartunta­taudit | Kiinassa todettu kolme mers-tartuntaa, yksi sairastuneista kuollut",
-   "summary": "Jatkotartuntoja ei ole toistaiseksi havaittu.",
-   "url": "https://www.hs.fi/maailma/art-2000012496061.html",
-   "time": "2026-12-22T03:18:00+00:00",
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "US House of Representatives approves chips export-control legislation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54eC1NU1I4TElkRFZfTkU0ZTVpZWNTajZxNWNPbmV6aG9nVlJLTy1iMm9wUlZ3MEhiUnBjVk80RElPSVl1VVoxdEFmNXRxN1BEZDVqNGxacW5VSks3bktVU3d2d2pXeEU?oc=5",
+   "time": "2026-12-22T03:18:56+00:00",
    "image": ""
   },
   {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-   "time": "2026-12-22T03:05:51+00:00",
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Korona­virukset | Kiinassa todettu kolme mers-tartuntaa, yksi sairastuneista kuollut",
+   "summary": "Kyseessä ovat Kiinan ensimmäiset vahvistetut mers-koronavirustartunnat sitten vuoden 2015.",
+   "url": "https://www.hs.fi/maailma/art-2000012496061.html",
+   "time": "2026-12-22T03:18:00+00:00",
    "image": ""
   },
   {
@@ -307,7 +576,7 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "politiikka",
    "source": "AP",
    "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
    "summary": "",
@@ -316,7 +585,16 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "politiikka",
+   "source": "Reuters",
+   "title": "クリスマス衣装のパグ約30匹が駆け回る、30メートル走に撮影会も",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ueFNkSWQ5S2pWTFhVTzgteU8tcl95eWlpV2JyWDNjSGxLWnp0QzNIWTlIVDhjOExFbnhYclprRDN1dk5xcjc2S1FCU0lJZ21xR3p6bTJqaGNaSE53c2V1WE9aS3VHLTg1T25melMyTkFkWU9rdlFya2NB?oc=5",
+   "time": "2026-12-22T02:48:45+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
    "source": "Reuters",
    "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right",
    "summary": "",
@@ -325,21 +603,12 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "urheilu",
    "source": "AP",
    "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHZDUGs3ZXptaG1PT0NPNmpiYnE2WFVaWXdmaFNVcjE5ckIxR0d5bzI2WjAtbDRqNWU4ZnFsZWxYOEZ5b3ljV3ZNTEJYdzczTzJfejJYcVlnaVQ1T0ltYkxmZ3NNOTFRbl83ektyLWk5bmRwclB0WXZnaWJhM1FMdy1hMFhUbHBFM1E?oc=5",
    "time": "2026-12-22T02:42:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "College sports",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSTVmVF9lbm9YLWNlRWlMU3hCTEYtNGg5X2xxZm5JLTlMSkkwS2JweXFTdDRzRnRLaVhtaG12OHhjR3hwdGVpTno2RzIwQQ?oc=5",
-   "time": "2026-12-22T02:36:50+00:00",
    "image": ""
   },
   {
@@ -352,16 +621,7 @@
    "image": "https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=460&quality=85&auto=format&fit=max&s=1c4f565a8d987b99ce94a164fe849a25"
   },
   {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5",
-   "time": "2026-12-22T02:35:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
+   "topic": "tekoaly",
    "source": "Reuters",
    "title": "Oil holds steady as Middle East risks offset rising supply",
    "summary": "",
@@ -379,33 +639,6 @@
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "A new Covid variant is spreading. Here’s what we know about ‘perijove’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMmEzejZXanhIbTZfckhSamx1Tmt6WFl3S0pPR1hJVG5ERHRxNVFEWlI5eWtacUhJZ05pbTU4NDZGS0lPc1VFaTJ1MVl4RUNERlc3NWZkU3VSbDkwVGp1R09OWU1tazlGMUdvTDE3SXRMOXNvM2xjdThZTXBPa1ZINUE5bmJPeDVzalByalhvRkEzTEpabjRFQ1hoRUV0QQ?oc=5",
-   "time": "2026-12-22T02:31:42+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "EXCLUSIVE GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlZvdldZcUVsMXNVTl9ycWNzNEJOc3BVRW9RV2RhaURqcXJBa2FwZUtoSldlTXk0em1rQUExZGxzWUtGaVQ2YTAzNk9hUHlISmREUXpHZGY1b2lsV0NqUzR5NVl3NXpZZ1hWNGxGZHg3V1BiR1JCcGd0cUQzQXBETUxZWEZyZ1hIa1ZXTXlLM0h5ZHpOLVNSaWZoaVdwSld2Z0VpeXdGenVDWWNucXFMVGZDTk5PUmk1M1B1X2dLcFZvdjA?oc=5",
-   "time": "2026-12-22T02:30:55+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-   "summary": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-   "time": "2026-12-22T02:28:12+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg"
-  },
-  {
    "topic": "politiikka",
    "source": "NYT",
    "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
@@ -415,21 +648,21 @@
    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Eisenkot leaves for first meeting with President Trump",
-   "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-   "time": "2026-12-22T02:26:20+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "AP",
    "title": "Sports Betting Line",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOEp1NUhvdlNpMDZ3T1ItLU8wQXQzaDhwMlQ4ZnJhU0xnWmt2VHVrUGxRNW5HaTZpa0xnc00xdjVCdVo1eExfYkJJNWJiekxkLVNRRTZxWVlkUzd2dTdZU21HcTU5R3RpVzN5d2VIenZqaTRQcFVla2lPemVkZURfWEpKTkhIZw?oc=5",
    "time": "2026-12-22T02:26:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Reuters",
+   "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5",
+   "time": "2026-12-22T02:23:59+00:00",
    "image": ""
   },
   {
@@ -443,15 +676,6 @@
   },
   {
    "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-   "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-   "time": "2026-12-22T02:17:27+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
    "source": "Reuters",
    "title": "Trump administration agrees to sell Red Cross HQ to Trump's library foundation, Washington Post reports",
    "summary": "",
@@ -460,49 +684,22 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "urheilu",
    "source": "AP",
-   "title": "Terrance Arceneaux leads George Washington past No. 17 Utah State 78-66 at Texas Legends Classic",
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3J6TXRvci01OEZUeEY3OVpRSUNwVlROYWljNmdFSV9ndlNFdDl4Yy1YSWY1dE4tRXItMFM0b1pwb1R4NFloRDFseXJHUmVzN0N4Yk1jQjJ5cTFCUGdqQUoxMUI5WWVLMVlMV1Q2TkhWVlJoT1B0SkoyV2lzd3dDSWs3RkpjZ2ZDWnhSTmNGTW0ydnRvTzBSQlAyZHlyVWdOeGxXdVJvMjE?oc=5",
-   "time": "2026-12-22T02:09:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5",
+   "time": "2026-12-22T02:07:00+00:00",
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "AP",
-   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "time": "2026-12-22T02:05:10+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
+   "topic": "tekoaly",
    "source": "Reuters",
-   "title": "中国で「デューン」第3作の先行上映中止、「ダライ・ラマから着想」との衣装デザイナー発言が波紋 興行への影響不可避と専門家",
+   "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGpfZURlSU9pRHJ3YmtBcVZzNUUzZWNQMlh0WlNOVWJRVXk1YzNPQ0JWWEJnN0lUQ0pVYmVQeDNQNkIzbVlfU0RnbV9YSE1UbTlpYnFtWVh0MzZfcGEtYXBMVkx4alM1dGpPQ1NoM3MxbkhCVURhQmtzMFp0SV9OWGtpM2wwYnZIS3k2dA?oc=5",
-   "time": "2026-12-22T02:03:45+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+   "time": "2026-12-22T02:05:22+00:00",
    "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Päivän horoskooppi tiistaina 22.12.",
-   "summary": "Me Naisten päivän horoskooppi kurkistaa tähtiin ja kertoo, mitä niissä näkyy kullekin merkille.",
-   "url": "https://www.is.fi/menaiset/horoskooppi/art-2000012483745.html",
-   "time": "2026-12-22T02:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/7bbddb4f413b8e70d289746526f83832/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Politico: Yhdysvallat vaatii Euroopalta sopua Venäjän kanssa",
-   "summary": "Yhdysvallat harkitsee turvatakuiden antamista Ukrainalle vasta sen jälkeen, kun Eurooppa ja Venäjä ovat päässeet sopuun Euroopan tulevista turvallisuusjärjestelyistä, Jared Kushner sanoo.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012496044.html",
-   "time": "2026-12-22T01:57:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/fe17dabf44799a2b3461cc9d54b8598c/normal/1440.jpg"
   },
   {
    "topic": "politiikka",
@@ -524,15 +721,6 @@
   },
   {
    "topic": "talous",
-   "source": "AP",
-   "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWNvV2w0RGFra3B6bWhjNlg1SldsTklHYVBScmFFTGdZQ3ZQaEIyaXhpdkc2Ym5CbTBxNEhoYW9WMFpPN2pOQ3RsQUQ3bnFTRFJTcFNBUlJWRVJXeENqcGdkUlBqaDFhZDkyZEpuRlV4di1fbUFiY0N3YkdxV1hfaEFjclVrNFlBdjVIT0hma1U5bU4yVVRjQ0ZsWHFqWk5tYmluX016WGNhLWdjVnNvMnJn?oc=5",
-   "time": "2026-12-22T01:42:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
    "source": "FT",
    "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
    "summary": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
@@ -550,48 +738,21 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "ウクライナ北東部ハルキウでドローン攻撃増加 バスや乗用車にも突入、住民に恐怖広がる",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UY3BnNHZJbzdfN0ItczNCaXpoNklaSWlIWlVIU2lBRjBKeV9ycFRfbUpkZzUzQVc3bEJkdVlxdGowSzdkcHBqTXgzYUs5b2loVDJTUDEtN3FCMHlUNzM4RzJHWEx4TkFBZXVYWjZZbnRJYzA5Z3FDZQ?oc=5",
-   "time": "2026-12-22T01:36:59+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "BBC",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-22T01:35:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
   },
   {
    "topic": "kotimaa",
    "source": "Yle",
-   "title": "USA:n kongressilta vihreää valoa siruteknologian vientirajoituksille – vaikutuksia myös Euroopan arvokkaimmalle yritykselle",
+   "title": "USA:n kongressi hyväksyi siruteknologian vientiä rajoittavan lakiesityksen",
    "summary": "Ilman vastaääniä hyväksytyllä esityksellä pyritään estämään yhdysvaltalaisyritysten kehittyneimpien sirujen päätyminen Kiinaan.",
    "url": "https://yle.fi/a/74-20263578?origin=rss",
    "time": "2026-12-22T01:28:47+02:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Judge orders release of woman arrested on the jet bridge at Seattle’s airport",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
-   "time": "2026-12-22T01:25:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
-   "time": "2026-12-22T01:24:05+00:00",
    "image": ""
   },
   {
@@ -613,15 +774,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"
   },
   {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Insight: Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5",
-   "time": "2026-12-22T00:59:56+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "Guardian",
    "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
@@ -640,13 +792,13 @@
    "image": ""
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Kiinassa on todettu kolme mers-tartuntaa – yksi kuollut, tartuntojen alkuperä on mysteeri",
-   "summary": "Jatkotartuntoja ei ole toistaiseksi havaittu.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012496037.html",
-   "time": "2026-12-22T00:56:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/ac114c6231c4f4705021a63fc49db17d/normal/1440.jpg"
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "FTC sues Roblox, CEO over child safety and privacy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+   "time": "2026-12-22T00:57:39+00:00",
+   "image": ""
   },
   {
    "topic": "talous",
@@ -741,7 +893,7 @@
   {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
-   "title": "HS-gallup | Kokoomus romahtanut Helsingissä, vasemmisto­liitolla huima loikka",
+   "title": "HS-gallup | Helsingissä muhii järistys: Kokoomus romahtanut, vasemmisto­liitolla huima loikka",
    "summary": "Sdp on noussut Helsingissä suosituimmaksi puolueeksi ohi kokoomuksen, jonka valta näyttää murenevan pääkaupungissa historiallisella tavalla.",
    "url": "https://www.hs.fi/politiikka/art-2000012494122.html",
    "time": "2026-12-22T00:00:00+00:00",
@@ -755,15 +907,6 @@
    "url": "https://www.hs.fi/kirjeenvaihtajat/art-2000012489012.html",
    "time": "2026-12-22T00:00:00+00:00",
    "image": "https://images.sanoma-sndp.fi/a6bb8468e8f6eb95cbedd10cfc9f782e/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Ura | Mikael Aalto oli armeijan jälkeen ”rapakunnossa”, kunnes teki täydellisen elämän­­muutoksen",
-   "summary": "Mikael Aalto meinasi lopettaa koripallon pelaamisen neljä ja puoli vuotta sitten. Nyt 32-vuotias jätti hurmaa Mestarien liigassa.",
-   "url": "https://www.hs.fi/urheilu/art-2000012488305.html",
-   "time": "2026-12-22T00:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/348bca0e40a65f4225adff5622b993fd/normal/1440.jpg"
   },
   {
    "topic": "urheilu",
@@ -813,28 +956,19 @@
   {
    "topic": "urheilu",
    "source": "Independent",
+   "title": "Two dead after multi-vehicle crash on M5 in Somerset",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnpyczFrRHJzYmkzTTdlNXpKdUVtZHQwam5yOF9rZXBtdG0xdEJlckxwbDFtY3llcXV2TWJKZXVKc3ZQakdqOExYYzZlNGZUTGxCajRXODJHVFN5N0xIcU1vT1o2NDJxenR4V09rUGNkVTB4Q3pMNTBNYV9WVlJab1JGdXFXVjVQRURWeVlkbGVIVFBINm1wZExPNWtIOEVj?oc=5",
+   "time": "2026-12-21T23:43:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
    "title": "Here is how Costco is passing on Trump’s tariff refunds to customers",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHZnTlp1MXM0ZVozb3M4aDFVNWhFcTM2TG1fdlFpTDFqUXU4NU1aeEZBNHZ6YjdGX2twdmxBT0hIZ2VuZEZmSEtfT2FoM3BDTkRvRVlpcFZLQ1pIN1p0MU9iMEczNmFmenpteDR5cFdQWmJ1cm1vdFRKbzhHajBCb0ltUlZRUURsVE9oZFY4em1ZZmFfNE5tQg?oc=5",
    "time": "2026-12-21T23:36:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-   "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scri…",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-   "time": "2026-12-21T23:33:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=460&quality=85&auto=format&fit=max&s=11e016182b8fa810eec36f6f0bea5366"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Yle",
-   "title": "Turvallisuusneuvosto: YK:n väliaikaiseksi pääsihteeriksi guyanalainen Catherine Pollard",
-   "summary": "Neuvosto ei ole päässyt yhteisymmärrykseen siitä, kuka valitaan väistyvän pääsihteerin António Guterresin pysyväksi seuraajaksi.",
-   "url": "https://yle.fi/a/74-20263574?origin=rss",
-   "time": "2026-12-21T23:25:15+02:00",
    "image": ""
   },
   {
@@ -845,15 +979,6 @@
    "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
    "time": "2026-12-21T23:22:31+00:00",
    "image": "https://i.guim.co.uk/img/media/ffad55a99159d796a329de814b0230a555bd9c89/358_0_2655_2124/master/2655.jpg?width=460&quality=85&auto=format&fit=max&s=ea3f5d6b80e2b32c28092bb1727b76eb"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Taten veljekset siirretty – asianajaja vaikenee yksityiskohdista",
-   "summary": "Veljekset ovat yhä vangittuina.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012496024.html",
-   "time": "2026-12-21T23:20:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/0c666e92f70a3fd3f2e80d390f491964/normal/1440.jpg"
   },
   {
    "topic": "urheilu",
@@ -955,15 +1080,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "California sues DraftKings for allegedly running illegal sports betting platform",
-   "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online platform’s daily…",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
-   "time": "2026-12-21T22:34:24+00:00",
-   "image": "https://i.guim.co.uk/img/media/5b6a784a3da974c75873c9feaa4f2b660cc43613/503_0_2699_2160/master/2699.jpg?width=460&quality=85&auto=format&fit=max&s=39c2d5a3845210eede9dfea80a0fff21"
-  },
-  {
    "topic": "kulttuuri",
    "source": "NYT",
    "title": "Read These Books Before They Hit Screens in 2027",
@@ -971,15 +1087,6 @@
    "url": "https://www.nytimes.com/video/books/100000011268533/read-these-books-before-they-hit-screens-in-2027.html",
    "time": "2026-12-21T22:32:31+00:00",
    "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "SpaceX laukaisi raketin – historiallisen tempun ensimmäinen osa onnistui",
-   "summary": "Kantoraketti laukaistiin onnistuneesti ja otettiin kiinni.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012495960.html",
-   "time": "2026-12-21T22:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/4af1e4bd95fd2d3999dc98ec083f757b/normal/1440.jpg"
   },
   {
    "topic": "politiikka",
@@ -1144,15 +1251,6 @@
    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/21cul-jersey-boys-valli-vgkj/21cul-jersey-boys-valli-vgkj-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "NHL:ssä kuohuu – seura pöyristyi tuomarien toiminnasta: ”En löydä sanoja”",
-   "summary": "New York Rangers pettyi paikalliskamppailun tuomaritoimintaan.",
-   "url": "https://www.is.fi/nhl/art-2000012495895.html",
-   "time": "2026-12-21T20:08:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/f8459fd0c6fa3c2bb7d2b7e1f9026741/normal/1440.jpg"
-  },
-  {
    "topic": "energia",
    "source": "Independent",
    "title": "Joanne Young’s case must be a wake-up call",
@@ -1297,15 +1395,6 @@
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "Yle",
-   "title": "Tällaiset miljonäärit näkivät kriisin Suomessa – yksi heistä pitää kritiikkiä superkauden lässähtämisestä turhana",
-   "summary": "Yle pyrki avaamaan rautalangasta, mistä Suomeen puuhatussa uudessa jääkiekkosarjassa on kyse. Kiekko-Espoon omistaja vastaa SM-liigan ja fanien kritiikkiin.",
-   "url": "https://yle.fi/a/74-20263519?origin=rss",
-   "time": "2026-12-21T17:55:07+02:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "Independent",
    "title": "‘Only You’: Yorkshire school’s heartwarming dinner lady send-off goes viral",
@@ -1333,15 +1422,6 @@
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Tekoälykupla ei ole enää markkinoiden suurin pelko",
-   "summary": "Tekoälyosakkeiden mahdollinen kupla pelottaa edelleen markkinoilla, mutta sen rinnalle tekoäly loi uuden uhkan, Yhdysvaltain kirjeenvaihtaja Jukka Lehtinen kirjoittaa.",
-   "url": "https://www.kauppalehti.fi/uutiset/a/9dc4ebaf-2f23-42fe-9299-7ade31c0d822?utm_source=rss",
-   "time": "2026-12-21T17:30:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "kulttuuri",
    "source": "Independent",
    "title": "‘I’m going to make it’: John Lithgow, 81, on playing Dumbledore until 90",
@@ -1366,15 +1446,6 @@
    "summary": "Economy minister says $17bn bond repayments are covered after prolonged sell-off",
    "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
    "time": "2026-12-21T17:23:49+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Salkut täyttyvät tekoälyosakkeista – Asiantuntija varoittaa FT:ssä: Haavoittuvaista",
-   "summary": "Tekoälyosakkeet valtaavat yhä enemmän tilaa amerikkalaisten sijoittajien salkuissa. Salkunhoitaja varoittaa, että asetelmaan liittyy merkittävä riski. ”Ei ole mitään paikkaa, minne piiloutua.”",
-   "url": "https://www.kauppalehti.fi/uutiset/a/9967e36e-0fb0-40e7-bebb-40fe92eef21e?utm_source=rss",
-   "time": "2026-12-21T17:15:00+00:00",
    "image": ""
   },
   {
@@ -1423,15 +1494,6 @@
    "image": "https://i.guim.co.uk/img/media/9ff28e862e7f15c671e698bde291ee390c76bc52/419_0_3336_2670/master/3336.jpg?width=460&quality=85&auto=format&fit=max&s=c03aca9f6b7304992b0bb9ea17a54d35"
   },
   {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "OpenAI offers early access to powerful AI after rogue agents stage virtual wedding",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBObkgwU3N0eFlMaEQ5LWRvUXNFNjNQdC0yOEFqMFh4OW5aVHZnQ3NGOHMxUFNrMzYzb2xOX1UwbEpPMkQ2ei05dnhjU21SZFEwd1c5THZ5NUxBLWQ3d3VfTHJzRGczV09icUFkcVFIZmpxMGdzQjBCTkdEUzY?oc=5",
-   "time": "2026-12-21T16:19:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "Independent",
    "title": "Bodycam captures deputy rescuing 84-year-old woman in wheelchair from house fire",
@@ -1466,15 +1528,6 @@
    "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
    "time": "2026-12-21T16:00:39+00:00",
    "image": "https://i.guim.co.uk/img/media/7d18e8ed1d33206f79d8334a88a146511d026398/577_0_2923_2339/master/2923.jpg?width=460&quality=85&auto=format&fit=max&s=d5ac018141a23836c4ef00893abb5493"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Yle",
-   "title": "Mitä tapahtuu SM-liigalle? Talousasiantuntija arvioi kapinaseurojen ulostuloa ja uuden jääkiekkosarjan edellytyksiä",
-   "summary": "Yritysjärjestelyiden ja taloushallinnon asiantuntija Joonas Juvonen arvioi kuuden SM-liigaseuran hanketta uuden kiekkosarjan perustamisesta.",
-   "url": "https://yle.fi/a/74-20263462?origin=rss",
-   "time": "2026-12-21T15:59:35+02:00",
-   "image": ""
   },
   {
    "topic": "tekoaly",
@@ -1691,15 +1744,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-21T10:50:14+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg"
-  },
-  {
-   "topic": "talous",
-   "source": "Independent",
-   "title": "King Charles faces difficult Christmas dilemma over Prince Harry",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHVHZnhaaE1EM1BLVFNSNGlrX3F1ZU12ZkJidlF4emVFOE9mT2xGX3dua0FmNzZOZFFScG93U2NqT2JRUHRSekV0bm4tR2NCTFJFeVdONEdwTTZtZ0dLcS0tdFZERzFQelFVdDRKd1B4UGtIWmdwSXZ4TnFrMmE1LXhrejYyLUl2NG15UDhGMEp3TUtFRUx4cGctRnFxMjZwQXJTcDlpNWcyZw?oc=5",
-   "time": "2026-12-21T10:47:00+00:00",
-   "image": ""
   },
   {
    "topic": "tekoaly",
