@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-25T22:43:44.947932+00:00",
- "failed": [
-  "AP/talous: HTTP Error 429: Too Many Requests"
- ],
+ "updated": "2026-12-25T23:39:12.910428+00:00",
+ "failed": [],
  "market": {
   "eurusd": {
    "v": 1.0704,
    "prev": 1.067463755607605
   },
   "euribor": {
-   "v": 3.369,
-   "prev": null
+   "v": 3.3139048,
+   "prev": 3.2385909,
+   "note": "kuukauden keskiarvo"
   },
   "brent": {
    "v": 88.22,
@@ -23,20 +22,29 @@
    "src": "Polttoaine.net"
   },
   "power": {
-   "v": 2.16,
+   "v": 2.24,
    "min": 0.61,
    "max": 2.76
   },
   "weather": {
    "t": 4.0,
-   "feels": -0.5,
+   "feels": -0.9,
    "code": 53,
-   "wind": 20.2,
+   "wind": 23.4,
    "min": 4.0,
    "max": 5.7
   }
  },
  "items": [
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "summary": "At least two explosions were heard in the Ukrainian capital about an hour after the 48-hour truce had ended.",
+   "url": "https://www.straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends",
+   "time": "2026-12-26T07:14:00+08:00",
+   "image": ""
+  },
   {
    "topic": "politiikka",
    "source": "Straits Times",
@@ -83,12 +91,111 @@
    "image": ""
   },
   {
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+   "summary": "Updates from the Boxing Day Test at the MCG Get our newsletter The Spin | Get in touch on email New Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve…",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+   "time": "2026-12-25T23:35:18+00:00",
+   "image": "https://i.guim.co.uk/img/media/ec379eda3548728736d6908cf1b36af066c99bc4/604_130_3925_3140/master/3925.jpg?width=460&quality=85&auto=format&fit=max&s=2e7a734acda60e8f4b529bc64eb76483"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbE9KV1B1aXpkNF81ZkVEUUptOVRVVV9hRDAyMWZFam9PVzN2RU1PbDZnQTc4OEZIYVNWQks2VE4teUlIZWFUZjNHbUFFVlp2MnpDOFRMY3EwelBBN3BTYmFSSkdONUotQXRGa0t0cTRSUG5ubnF6U1pseTVXbF92VHMyRGR3UV91dFo5VEw4b0MwZW54RUpKUw?oc=5",
+   "time": "2026-12-25T23:31:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5",
+   "time": "2026-12-25T23:24:54+00:00",
+   "image": ""
+  },
+  {
    "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-   "summary": "BELGRADE, Dec 25 - Radomir Saicic, the Serbian chemistry professor widely favoured to be elected his country's president in two days, said on Friday the cause of a deadly blast at an explosives factory was still unknown …",
-   "url": "https://www.straitstimes.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia",
-   "time": "2026-12-26T03:12:19+08:00",
+   "source": "BBC",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-25T23:21:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "time": "2026-12-25T23:08:46+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWlVZXFoazBSRmpmQXpXeG5jU0RRVzRfaHhYZmtKMjlnamxvcm9DdFNPaHJ4U3hqUTd4VzRMVzRnNkZxWi1BaEVDejRlNXE3dDE2dC1QYUViVF8yR1doclhxNkdyZU9NdkZ5cDJqYmFPRFhfSk1OaU9naHlUd1JLVWo3cU5sWUpIYkUtU09n?oc=5",
+   "time": "2026-12-25T22:57:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "NYT",
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "time": "2026-12-25T22:56:26+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Tulitauko päättyi: Venäjä iski heti voimalla Kiovaan",
+   "summary": "IS seuraa tässä artikkelissa tilannetta Ukrainan sodassa sekä siihen liittyviä tapahtumia.",
+   "url": "https://www.is.fi/ulkomaat/art-2000012476127.html",
+   "time": "2026-12-25T22:56:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/a217284941520a2ac96b88549cea880a/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace …",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "time": "2026-12-25T22:54:57+00:00",
+   "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=460&quality=85&auto=format&fit=max&s=8b42a2fe462a22bdc86db7b4a29b7ea7"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+   "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "time": "2026-12-25T22:45:40+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Latest news",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+   "time": "2026-12-25T22:42:09+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+   "time": "2026-12-25T22:40:16+00:00",
    "image": ""
   },
   {
@@ -121,11 +228,29 @@
   {
    "topic": "urheilu",
    "source": "Guardian",
-   "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
-   "summary": "Updates from the Boxing Day Test at the MCG Play starts at 10.30am local/12.30pm NZDT Get our newsletter The Spin | Get in touch on email Merry happy holidaymas to all, wherever you are in the world. If you are in Austra…",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+   "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager o…",
+   "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+   "time": "2026-12-25T22:30:05+00:00",
+   "image": "https://i.guim.co.uk/img/media/75dbfed541a841a93580e2f466e870ce06b931a9/291_0_2920_2336/master/2920.jpg?width=460&quality=85&auto=format&fit=max&s=af3c048088ce50c611448078cb7275a2"
+  },
+  {
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+   "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausan…",
+   "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
    "time": "2026-12-25T22:30:04+00:00",
-   "image": "https://i.guim.co.uk/img/media/df937dbe2d7541b7db3e229eb2a3fac077445f21/185_649_4034_3228/master/4034.jpg?width=460&quality=85&auto=format&fit=max&s=7f47327a5d35517f12164670b7160b72"
+   "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=460&quality=85&auto=format&fit=max&s=b4fa114b7505ca962600116b035e5de5"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "SnoCountry Mountain Reports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vai03aEM1N1VYTUYtekdHOWg4Nk1fbFhFd1VoeGRkS1BpcGpNdVpHcmVDOEt0a1VGWEl3MU1JNUJ6ZXpQeC02dklfVWhRSkhuNUNTZHJ1Q2tnMm9UN1NhVFEyRm1kdE9LUHNQalZ1VjN5dko4Q3J2WU5iczY?oc=5",
+   "time": "2026-12-25T22:26:00+00:00",
+   "image": ""
   },
   {
    "topic": "kotimaa",
@@ -137,13 +262,31 @@
    "image": ""
   },
   {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnJIZEJnWGVyZ1RJWXpYY0dqWi1teUtzaFctV0VpS1hMWkxBbHIwM0RoemNPdEtPcUswaDRTd1k5QmNfcTBLLWN2WEo4VVllQUNiQXY3WHlRbmwxZnBZZHBHNmtaS0RyQ01kcHlVdHhaYTZocHAtTjVVQVlfdTc3R2Jwc2Y?oc=5",
+   "time": "2026-12-25T22:21:00+00:00",
+   "image": ""
+  },
+  {
    "topic": "politiikka",
-   "source": "BBC",
-   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-25T22:23:34+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+   "source": "AP",
+   "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
+   "time": "2026-12-25T22:18:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnNEa3g4T2NSenVBbmNoQXFqdnEzbUE2OGhpM0dsM2VmOGhQV3RjTXBDZjlqTWNNaG5DdXI0RzRfdkpEZEtYREt0cEotWTVHaWRhekNueE05OHp4S25tTTE4b3V4bXh6V1BVZEplbkN1M3FHc3hSc3B2NTNycmRONVliek1vN0lqTVpKbXhUOVBQMHVhSThNMzcwQzRpaGwtcG5IemVJUkdhTlZxOHExQzNfbkE1d0k?oc=5",
+   "time": "2026-12-25T22:15:55+00:00",
+   "image": ""
   },
   {
    "topic": "politiikka",
@@ -164,6 +307,60 @@
    "image": ""
   },
   {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "- The Independent",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWlMZjBfYXFGbkRpUWRlaXhmRjJocjB5RUdJMHlEdWFKMFFuOG5OSU9SSTF4ck5UX3VLemhicFBFYmZhRkFUZDRaZjdFSFY4ZlJnNUdreG5jdHVGTVFKZ1FrRmNXZ3diMTNidUpqZlE2UmlrM3MwZzZ1QV9hcHpyTVNIeXRxMFhzdGIyNElSSWVPUWhUQm0wN0REZE5HbjNHZ3VCdDNGWEZBeHE4TmJrNHU5OVlUUmxyY1BJVDdidDFoUFFweHc?oc=5",
+   "time": "2026-12-25T22:10:22+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "- The Independent",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTdscllfSE1BZFlkaFJCUU9hQzdWOThzQW9rMVc2aGk0bEFrUVdySjB2RmU4dzY0M2o5b25zTGFnYVE2eUZMQ3hUbjlOZkd0VEZ5T1phME41aE1OM3B5RFVxZEg5NXpqUDAza1BOUElxYmhiRmJOa19qSkY2UWQ0NGRoQmdVdlZSSjVnUW40UW91Q0NobWRDWkRxRUdjMjM0UkE2RlBYZGpnZ3NwVTQ2N0FmRHRwTVJ5R2RvbA?oc=5",
+   "time": "2026-12-25T22:10:22+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "- The Independent",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUjFlQkhCek1LTmlWdzVYb05YbGhJS3lHN0hnOXNVMHFEcG94V3Y3MmQtWkp1VjZlVkZWTmtZZmFZQk5UUTBIWElldDFiY0lvVFl3cFMwSVZTUU5Wa0lXZnQ2UXFTWXFxWW9nY19CVjczWlFwZUNyM2dPcVRZNXhoMGJ6bHlzS29aNnhlQVRoTVRTSG1oNnktT2pjbGRTSmxGcy0wTGkzRElhSm10VGxUTEpub1RDcmNBX0lETA?oc=5",
+   "time": "2026-12-25T22:10:22+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "- The Independent",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGx2TG9sSndMYlJqcnFkdFd2Z2ZfVmJleWhxSTlVc2o3andrcmtOMEltSGRZS21PUlp5ODRsNUJVYkl6VF9kNGM3Nmt6YjdMb1NWNGZGTTczSEtwRlBXSVFWbEVxaEtnMUpOSFQxWU91RFNiZko4bnd0alFYem5Zdzc2X0M1UXZFZU81VVk4a2lNM3B3SVNjajZoeEcxSmRCMVhGR3ZlZzZtTlR5OG0wV0lfd19oOV9JeGc3MUlSUnJJN041cGc?oc=5",
+   "time": "2026-12-25T22:10:22+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "The Amandaland special is a Christmas gift for tired grown-ups – review",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDhpMUpOcVBMenVJc2FFcGlUcWFNV2pSbEZMN3Q0MEdORU96M1NIX244OW1XUGFMVTdJZW1NUHlodWRqWmxMRmctTWVIdG9BVE5idlJBdUV1NEo3aDNrSFpNLTVtNUJxSWx6bEdfaWN5U0hyekRBMnpTZ21aemh2U2I3ZG1sRXhGdFJmSVI2WTlwcG8za1Y1RVZESXg5bGtLeElITHNNWnBwUEw3VmVud1hXNA?oc=5",
+   "time": "2026-12-25T22:10:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Kansas City Chiefs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wZmxqQm9WQUJIZG90d2M0dVJtMWU5UDc4cnFZckVDWWEwMEstSFdSNndrVGUwcE9wa0pNMFZoYjlrLUR6OF9YQkNHWmVGbU9Qc05N?oc=5",
+   "time": "2026-12-25T22:07:45+00:00",
+   "image": ""
+  },
+  {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
    "title": "Rajavalvonta | Venäläisen sotilas­koneen epäillään loukanneen Suomen ilma­tilaa, Lindberg: Ei välttämättä yhteyttä ohjus­tapaukseen",
@@ -173,21 +370,12 @@
    "image": ""
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Ukrainan ja Venäjän tulitauko päättyi",
-   "summary": "IS seuraa tässä artikkelissa tilannetta Ukrainan sodassa sekä siihen liittyviä tapahtumia.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012476127.html",
-   "time": "2026-12-25T22:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/a217284941520a2ac96b88549cea880a/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Trader Joe’s is opening new stores in 2027. Here are the locations",
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Chicago Bears",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzFxOWdQelRfdmxsbzZ2NEtfSk5oZkRlVGEzcUJLdlN3eHBveDUxd2FWMFhLZ2RKOVBKam13S2hkTmtybnB3RFNKUmN2OU4ybHZPUjliV3hSUVlNZGpIUWg2VVUyckJYR1UzS1FxYTdkTkh1MWc2cHZjUVRJM2RWMXVPTWVHQmdNUGZ4cjdFdVM5QQ?oc=5",
-   "time": "2026-12-25T21:58:22+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TQXJ4TXBndldXTnVpTmdqWmpING5za3hxNEZkMWZ0RDZ5QVF0cko4djRUaEhvRmlYQzRkSl9CUVo2djNPMDQ5a0RPSjc?oc=5",
+   "time": "2026-12-25T22:00:24+00:00",
    "image": ""
   },
   {
@@ -201,48 +389,12 @@
   },
   {
    "topic": "politiikka",
-   "source": "AP",
-   "title": "Karl-Anthony Towns says he was surprised to get extension from Knicks after they had delayed talks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQkFlUlhoQW10SmJZeEg1alVpVVlYUlIxZGU2QmVHanZxMzN2cHo0aUpxbzZteDZ0SUprRzRPc2QyZnViOEJUWERnOFZvUzBSVlZBREVCdEloR1FxM1RzamU3UXcxcFBadkdoUTM1QkgwQmhVdWJoWjFqeENfQjhLQmRqUm5GdE9KMldKSl85cC1WdlIwLVE?oc=5",
-   "time": "2026-12-25T21:57:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
    "source": "Guardian",
    "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
    "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each…",
    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
    "time": "2026-12-25T21:54:32+00:00",
    "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ea8cbc8d4a7d6fefd8778c798c9d5efa"
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Latest news",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-   "time": "2026-12-25T21:53:03+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Charlie Sheen makes public plea to Jon Cryer after Two and a Half Men falling out",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1J6LWY2VVZVcnFLdjlLa282dDIxczRBeHk5a25aUW0yQXQ5Q05HR2JJZlZXOXZuVnh1ZjVDWVRFX1JxSTVLcHRmX19XWTBVMnJiQ1lYNXQxbmkyV1hvYk5HZkVBU3pubEhFNmI5TFdpTHNKNTc3czR0SUcxbUllQlU5NVlQVWIyWmMzNndaUEJYc2k1eTJCdlJVMVR2N3FXTW16UXFJaXVHdkI4WWNkQ3NpYw?oc=5",
-   "time": "2026-12-25T21:52:58+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "D’Andre Swift equals record as Bears deny Packers in thriller",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmktQndRQzhfVDVBYVZYMndzdDNlWXpNczR1Q183SW1MbGpEcXVCLTRyN0RJZEtRS19kcUFIX2xjNVVvSWo4TmxaUmRKNE5tX3ZhRzVFeF9uTE03MzhUVjJwb2h4UUt3STVSX1Eyc3lpWW5hRXkzSlRXbXV2QzV3dndoYlh2NGJjOVdfbGlRSmJoUXN6ZXBHUmhGSzlVekNqaW1NNEpEbkpXbHlndUVXV0hpVWxCQQ?oc=5",
-   "time": "2026-12-25T21:50:00+00:00",
-   "image": ""
   },
   {
    "topic": "kotimaa",
@@ -263,12 +415,12 @@
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "Wembanyama uses another huge game on Christmas to make sure the Spurs finish the Knicks this time",
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMy1FbEFVYWlzYjI3OGpQZDVPS0pfeGwyRkE4MjhUMjVDX2xyNElVUWZHV0l5SmJKSEgzdW9XXy03QTl6UzlOaHY2MWZuVFZSMGl2UW82NnE5aUE3bzdrbXN3dHRqTDI3WDdjZUVyd0lwSDBiVGwweW1OSDVCY3pUcndiek85Nm9vazhCMzlaZ2FYbXVBWVF2VQ?oc=5",
-   "time": "2026-12-25T21:38:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "time": "2026-12-25T21:40:21+00:00",
    "image": ""
   },
   {
@@ -281,15 +433,6 @@
    "image": "https://i.guim.co.uk/img/media/303456dc536a3ceb5f50a911f2536a6956a069ba/366_0_3876_3103/master/3876.jpg?width=460&quality=85&auto=format&fit=max&s=8ceec8f1b402f6614b8c94a639e5c5f1"
   },
   {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "time": "2026-12-25T21:34:02+00:00",
-   "image": ""
-  },
-  {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
    "title": "HS-analyysi | Venäjän testit Natolle ovat kiihtyneet, ja nyt Suomi on vakavassa tilanteessa",
@@ -297,24 +440,6 @@
    "url": "https://www.hs.fi/politiikka/art-2000012502553.html",
    "time": "2026-12-25T21:34:00+00:00",
    "image": "https://images.sanoma-sndp.fi/5c968e771535a6b48f2add382fdc0e39/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Burnham must reverse Brexit if he wants to remain as PM, top pollster warns",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNnhLSHE3UVRuOFVtVUZzT3pSMTZOTnNBSTFPdlV2MEduRjJodzJlaDItS3FFWi1XcEgxR1QzNGszUDFOTVZGeUhmTDVhYUV5WWdzQ01iNDBBRWFteEtHaGxyMVZGN2REYjA0QUFjdjdlR01RUWpES2Y1Z2VuUzFIeG10cjhkV1dfb2xXRmJDaVF3c082SUlGVGx1M1pOek9CSWlSUmhYc183dw?oc=5",
-   "time": "2026-12-25T21:33:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
-   "time": "2026-12-25T21:29:00+00:00",
-   "image": ""
   },
   {
    "topic": "kotimaa",
@@ -353,6 +478,15 @@
    "image": "https://images.sanoma-sndp.fi/149ea54e381aaaa944afb698f5ed2cd2/normal/1440.jpg"
   },
   {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Sudan's military and rival RSF battle near Ethiopian border",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+   "time": "2026-12-25T21:20:09+00:00",
+   "image": ""
+  },
+  {
    "topic": "talous",
    "source": "Reuters",
    "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
@@ -377,33 +511,6 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVBzSUFPekpub3pvREoyUG1NRUtHNjNfR0tEa284azl6RVdKeHUwX0o0YURNR2tkZE9zMHRsMnExMG5ldE5yVFoxR3MxU0I2a3dKLWRpOXZtRzc4cW9SR1lDa2luWXhUSkZMRmwxVVZ2dlJ4b1RFSlZJNElNRnkwZ3VBeTgwQUhXS3A4and0STVVcVdxTlh2Z1pB?oc=5",
    "time": "2026-12-25T21:14:20+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Lawsuits",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHMWVaNFI2Q29kM1V2bjJUMi1yc1BoOENEa1RoNmFWZzFJRDhLZ3J5WmlMbmhyZzRPRTRfU05feVlrb3ljcUE?oc=5",
-   "time": "2026-12-25T21:08:59+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "MUNIR AHMED",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jck51VldfOGd4amhTbkMwU2RaTDBjQ3F5S1J3RFV2dlo1cWFDLUQzMEJOemFrcUc3Vm9iOW1RQnEwQndTdmxSdEZiUlE0dw?oc=5",
-   "time": "2026-12-25T21:07:48+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
-   "time": "2026-12-25T21:06:00+00:00",
    "image": ""
   },
   {
@@ -470,21 +577,12 @@
    "image": ""
   },
   {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-   "time": "2026-12-25T20:32:24+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "Reuters",
-   "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
+   "title": "M&G PLC (MNG.L) | Stock Price & Latest News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-   "time": "2026-12-25T20:18:51+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4eXUtRy0wZmJialJZQ1F4bDFVUmJKTHhTRVpLdEdtMzhXZTZNS0E4ckxmeS1NczN6WEdrUkQ1emZRSUxLeG5HMDdoOFVPREZIbzFpLUc0Y1BXTGZC?oc=5",
+   "time": "2026-12-25T20:24:21+00:00",
    "image": ""
   },
   {
@@ -494,15 +592,6 @@
    "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
    "time": "2026-12-25T20:18:38+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "time": "2026-12-25T20:12:52+00:00",
    "image": ""
   },
   {
@@ -552,20 +641,20 @@
   },
   {
    "topic": "politiikka",
+   "source": "Reuters",
+   "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DRjBKNC1TR2t6SHpSS3VqWi1fVUF5dlFtVUJCRVdXcXVyMmdFWEE4bnJqRUd6NXZEMFNaVFdNM2ZPem5PR3k3RjBKaFJQNm42ajBqZlF6ZnhTZVRBamtDcEpCTDNYTVE?oc=5",
+   "time": "2026-12-25T19:56:15+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
    "source": "Independent",
    "title": "- The Independent",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSFFDMzBBYTQtZXVKQjBQbHp6SjdVTW12bUc2SlZOYjdMdmpOdHlsUnB3VGNCRndpUVZuWDJCSHk4MUVvQkx0NjZlTkpsa1dFajJnTmpmb0J2R2UwUjFyQnJFc2ZFUzNMVm41U2RCZnhHeC1VOFgxS2tFTktxcVlmam1jblk4R1hMRndFZEFqQjl5aS1aY056M0dhTGljUTViZHBKUkQxUld5X3V4X2N5R3Q5NXBCcnFaSkhzNGY2dHE1aU1zbkNFc1ZiMlpKbl9fS01UUzJ5UFgwRU9ud3dwbHEzekZxS2IxMXZhZEZIUlVqQQ?oc=5",
    "time": "2026-12-25T19:45:56+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DRjBKNC1TR2t6SHpSS3VqWi1fVUF5dlFtVUJCRVdXcXVyMmdFWEE4bnJqRUd6NXZEMFNaVFdNM2ZPem5PR3k3RjBKaFJQNm42ajBqZlF6ZnhTZVRBamtDcEpCTDNYTVE?oc=5",
-   "time": "2026-12-25T19:44:33+00:00",
    "image": ""
   },
   {
@@ -623,21 +712,21 @@
    "image": "https://images.sanoma-sndp.fi/f0e4e52a9d9722054f87eb55d44477ad/normal/1440.jpg"
   },
   {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "ceu.to",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84NGV5cWsyUENvZTVVRW9ZbXdOZ1BJdDQwQlU2bWhQQzgyZUMzUnVvM3R0SXc0NGZlSXhBcGFSZWZnaUpXOWZkY09XZXdBYWdwdnZhdEhEbVZIX21mLUJDZ1RMZmd6ZjBicVB0VWVfRmZXck5aX2xQcXJmQQ?oc=5",
-   "time": "2026-12-25T19:08:02+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "Independent",
    "title": "- The Independent",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVkFSbkNJWEZqSE9pWExQZWw2Q0pJTlVYM05aZGw1N0Qwb1I1UkFMTWN4bDdOcDh6M0VhVTVjXzBSUE5WWE9YME1VMUJKRHhONGFDNlJrMU9nbVJobDZVZXFic2R5bFJodE5jU0Itc1ZiSktlbHFhZmVHVnNpaU9Tb3RYeEFfTTFuZTcxcGl3NDBpLUJZRlUyVkI1QVYyWVNnTkEzdWZxTGJ2RUNNMVZqOV9WZmJNWVVRV2dDX2ljNTUtdk40U2JvMHlYYlBoemZpSlAwWE9tNFFoT1hJT2s4Z2lzd3BOTlhpWG10YTZDdw?oc=5",
    "time": "2026-12-25T19:06:43+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "ceu.to",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjVkdHFjNXpRbFVNZ3FwUjByZTJkVjRWNWl4aVBsT2E0NU1XcktKOGpkNHNTRjVuanhJa2o1ektPSWJpcmFQc1NiTUNsNmU4NkNMbWZSbW5tX3d6QUpDMDNCNHFWaHNXajJLMWNnNjlwRXB4aGN0YnBRejhLLWR5RWsycng?oc=5",
+   "time": "2026-12-25T19:05:13+00:00",
    "image": ""
   },
   {
@@ -731,12 +820,12 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "energia",
    "source": "Reuters",
-   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "title": "AMPY.C",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "time": "2026-12-25T18:11:14+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZTdGdGJYWFc3eHhqOWh6Q2N4bnBXY0ctWVlKWXR6b0JKT2RQU1NLTG0wUVh1VDY5d0JfbEJvQWdqeEdxeDFKR20tNVV6aVR1cmMzMERNcFZWNmREQUVNRnpheTFIYnRD?oc=5",
+   "time": "2026-12-25T18:09:33+00:00",
    "image": ""
   },
   {
@@ -785,15 +874,6 @@
    "image": "https://i.guim.co.uk/img/media/4f5cbb5ccfdfe0f491d4d4221679e98f5e813e5c/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=17d8755d8e447ef28d12291879b7b5be"
   },
   {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-   "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to b…",
-   "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-   "time": "2026-12-25T17:00:00+00:00",
-   "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=460&quality=85&auto=format&fit=max&s=f025845f6986cc0410495d8886558c90"
-  },
-  {
    "topic": "politiikka",
    "source": "Guardian",
    "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
@@ -812,21 +892,21 @@
    "image": "https://images.sanoma-sndp.fi/825b005e4f16efcd054524f508554822/normal/1440.jpg"
   },
   {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Xin Yuan Enterprises Group Ltd (1748.HK) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qNndXMzZObDk2WXdVTW53MWlIa3JZbkNDSlMyaEdfLUduSkVPYUpKU01UZ3AyWHpTWElZQVhLcm1KU2FwM3lIN3FoanFMRC1WcjVuVkR5TkJJUUZBdUtHa3VJOVBBT3E3cE83dnluNA?oc=5",
-   "time": "2026-12-25T16:46:20+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "Kauppalehti",
    "title": "Venäläisohjus räjäytettiin onnistuneesti",
    "summary": "Alue on edelleen eristettynä.",
    "url": "https://www.kauppalehti.fi/uutiset/a/662ce1e7-db4a-42bd-a63d-e2a14d850967?utm_source=rss",
    "time": "2026-12-25T16:39:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Flexible Solutions International Inc (FSI.A) | Stock Price & Latest News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51UkZ1R2xPTy1jNno0S0ZhNDVRVFF3bzYxSnd5TDVzUkUzVnVac2h2bF9jSzNPem41Znhial8wcnNIV1pwZWRJUDQ3OHdNSzF5RGJMR3BERFlJOXEzUDlaajJ0YTRSWGd1SzBqcg?oc=5",
+   "time": "2026-12-25T16:29:46+00:00",
    "image": ""
   },
   {
@@ -855,15 +935,6 @@
    "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-25T16:09:00+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
-   "summary": "Fast-moving storms and waves mean ripped sails, bent masts and new adherents seeking a unique challenge Offshore racing on the open ocean is deemed among the biggest challenges in the sailing world. But every year, Lake …",
-   "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
-   "time": "2026-12-25T16:00:56+00:00",
-   "image": "https://i.guim.co.uk/img/media/967303509458ceeca396d8c546a5b15193334d87/404_0_3226_2581/master/3226.jpg?width=460&quality=85&auto=format&fit=max&s=bd05c520949f556ceb282a24a32c7124"
   },
   {
    "topic": "kulttuuri",
@@ -920,15 +991,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-   "summary": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death Wham! have secured this year’s UK Christmas No 1 with their festive classic Last Christmas, coinciding with the 10th anniversary o…",
-   "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-   "time": "2026-12-25T15:30:56+00:00",
-   "image": "https://i.guim.co.uk/img/media/188b298e7c5b9059cee0867c204e5dc6f5a4c7d9/115_0_2391_1913/master/2391.jpg?width=460&quality=85&auto=format&fit=max&s=60cfcfe0d48f5c82e352912a25015cea"
-  },
-  {
    "topic": "kulttuuri",
    "source": "NYT",
    "title": "Hogarth and the Art of Embarrassment",
@@ -953,6 +1015,15 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWxCQnhSTXlNUmF4c2dRT0V3bHRwZjFwRDI0bHNmLWN3YUNUeGVab1JLd2dCeUI5aXdoNDlrTWhicG84X1pGV2N3Y0NJdFpFWS1EZ0VrX1hiOGRjU1NKYlkya05yOG9OeTN4SWdQM0k3TDlOWTVuN04tVEtIZ3dMYzN5cTU2Qnh2ZENhbHBkcGhZa0NJQjFLcTZ5dnhCdw?oc=5",
    "time": "2026-12-25T15:12:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "N4T.SG",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRjQtazZtM25yXzRXSFNDYzdISzJiaGRFSEkwOXdTZHVLbGloUzBfejdER29Nb0pQMTdIMUI1clRmVEl3MEcyZzE2U3gzd1k0T3R5ZnRPbGE5dTZ4bDZfSzlmNUxfSHp5UTdBQ3lIRXZNb2cwb29V?oc=5",
+   "time": "2026-12-25T15:11:06+00:00",
    "image": ""
   },
   {
@@ -981,15 +1052,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-25T14:55:53+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
-   "time": "2026-12-25T14:45:09+00:00",
-   "image": ""
   },
   {
    "topic": "talous",
@@ -1055,39 +1117,12 @@
    "image": ""
   },
   {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Capitalinc Investment Tbk PT (MTFN.JK) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uTnlzWVRiMEpQajg5S0VaN3Q3aHAwQ3dmdXVRLXpvS2htTTA1RTdheHNtYzRrNVhLeENEVHc1YlpydWhLZmVYTmZKQ19KMC1mOUZMbXprQnAzQlp4NUpmRzBpemVJNDZyb2NSNlBwRQ?oc=5",
-   "time": "2026-12-25T13:45:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Russian government says new equipment at oil plants will boost fuel supply",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
-   "time": "2026-12-25T13:41:43+00:00",
-   "image": ""
-  },
-  {
    "topic": "tekoaly",
    "source": "Independent",
    "title": "China threatens ‘resolute countermeasures’ and ‘chaos’ if Trump signs sweeping new US AI chip bill",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEJvOGUydlUzdm5FTGU5bllzTHV4cEo4RXhLWVF1b3FTQlJVdjlZOVo2Ulp1QzE0N09NaWJGT2lGSmV5LU5xaTlkMzJzUWhtRk96T3hPNFl6MmtGRTdIRmUtYm1XVXZSazhHZVNNd3Q5LXRDODdMdkNfaGIzV1R3UUpLSGVyZl9sbTV1NGh3VGE4cVFweWk2VWpDbXhuSDJzNThJdg?oc=5",
    "time": "2026-12-25T13:30:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "What Nepal’s Flood Survivors Need to Rebuild",
-   "summary": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
-   "url": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-   "time": "2026-12-25T13:23:44+00:00",
    "image": ""
   },
   {
@@ -1182,15 +1217,6 @@
   },
   {
    "topic": "energia",
-   "source": "Reuters",
-   "title": "Marocaine de l'Industrie du Raffinage SA (SAM.CS) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Pd3BXSGJsa05COFRDUWtkTmVlLUZ1N1AyYjhvZzdMckFkUVhUYU1zcFlXeFltazcyLV9aTUJOMkJwbUFRcmJYOWp6RTJ6cDU3UHhBSDJhOF9RRUlTRmhuZHNrRGNxcHY0VjlETnFR?oc=5",
-   "time": "2026-12-25T11:21:46+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
    "source": "Guardian",
    "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
    "summary": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffu…",
@@ -1260,15 +1286,6 @@
    "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
    "time": "2026-12-25T10:00:54+00:00",
    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "talous",
-   "source": "NYT",
-   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-   "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-   "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-   "time": "2026-12-25T10:00:50+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg"
   },
   {
    "topic": "tekoaly",
