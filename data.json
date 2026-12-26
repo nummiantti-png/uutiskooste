@@ -1,15 +1,28 @@
 {
- "updated": "2026-12-25T23:39:12.910428+00:00",
- "failed": [],
+ "updated": "2026-12-26T01:04:45.227265+00:00",
+ "failed": [
+  "Reuters/talous: HTTP Error 503: Service Unavailable",
+  "AP/talous: HTTP Error 503: Service Unavailable",
+  "Reuters/politiikka: HTTP Error 503: Service Unavailable",
+  "AP/politiikka: HTTP Error 503: Service Unavailable",
+  "Reuters/tekoaly: HTTP Error 503: Service Unavailable",
+  "Reuters/energia: HTTP Error 503: Service Unavailable",
+  "AP/urheilu: HTTP Error 503: Service Unavailable",
+  "Independent/politiikka: HTTP Error 503: Service Unavailable",
+  "Independent/talous: HTTP Error 503: Service Unavailable",
+  "Independent/tekoaly: HTTP Error 503: Service Unavailable",
+  "Independent/energia: HTTP Error 503: Service Unavailable",
+  "Independent/kulttuuri: HTTP Error 503: Service Unavailable",
+  "Independent/urheilu: HTTP Error 503: Service Unavailable"
+ ],
  "market": {
   "eurusd": {
    "v": 1.0704,
-   "prev": 1.067463755607605
+   "prev": 1.070297122001648
   },
   "euribor": {
-   "v": 3.3139048,
-   "prev": 3.2385909,
-   "note": "kuukauden keskiarvo"
+   "v": 3.369,
+   "prev": null
   },
   "brent": {
    "v": 88.22,
@@ -22,20 +35,47 @@
    "src": "Polttoaine.net"
   },
   "power": {
-   "v": 2.24,
+   "v": 1.68,
    "min": 0.61,
    "max": 2.76
   },
   "weather": {
-   "t": 4.0,
-   "feels": -0.9,
+   "t": 4.2,
+   "feels": -0.7,
    "code": 53,
-   "wind": 23.4,
+   "wind": 23.0,
    "min": 4.0,
    "max": 5.7
   }
  },
  "items": [
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Iran designates Australian navy as ‘terrorist organisation’ in reciprocal move",
+   "summary": "Australia listed the IRGC as a state sponsor of terrorism in November 2025.",
+   "url": "https://www.straitstimes.com/world/middle-east/iran-designates-australian-navy-as-terrorist-organisation-in-reciprocal-move",
+   "time": "2026-12-26T08:59:00+08:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+   "summary": "In some cases, card details, including security code (CVV), was also compromised, Nexi said.",
+   "url": "https://www.straitstimes.com/world/europe/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says",
+   "time": "2026-12-26T08:00:00+08:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+   "summary": "Dec 25 - Ukraine's capital, Kyiv, was attacked by missiles after a 48-hour Christmas ceasefire ended, Mayor Vitali Klitschko said on Saturday, urging residents to stay in shelters.",
+   "url": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
+   "time": "2026-12-26T07:45:55+08:00",
+   "image": ""
+  },
   {
    "topic": "politiikka",
    "source": "Straits Times",
@@ -64,57 +104,138 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
-   "summary": "Some 60 people remain missing, according to official reports.",
-   "url": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
-   "time": "2026-12-26T04:17:26+08:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Brazil swelters under intense Christmas Day heatwave",
-   "summary": "Temperatures reached 36.7 deg C at midday in Rio de Janeiro on Dec 25.",
-   "url": "https://www.straitstimes.com/world/brazil-swelters-under-intense-christmas-day-heatwave",
-   "time": "2026-12-26T04:06:34+08:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-   "summary": "The 48-hour ceasefire is the first of three that Russia and Ukraine have agreed to for the festive season.",
-   "url": "https://www.straitstimes.com/world/europe/us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
-   "time": "2026-12-26T03:35:26+08:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "Guardian",
    "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
    "summary": "Updates from the Boxing Day Test at the MCG Get our newsletter The Spin | Get in touch on email New Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve…",
    "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
-   "time": "2026-12-25T23:35:18+00:00",
-   "image": "https://i.guim.co.uk/img/media/ec379eda3548728736d6908cf1b36af066c99bc4/604_130_3925_3140/master/3925.jpg?width=460&quality=85&auto=format&fit=max&s=2e7a734acda60e8f4b529bc64eb76483"
+   "time": "2026-12-26T00:47:49+00:00",
+   "image": "https://i.guim.co.uk/img/media/e630b51d84c199eefdce5fb01df9c60041759ed2/948_0_4717_3776/master/4717.jpg?width=460&quality=85&auto=format&fit=max&s=24636878a6107100d785acfd1b6eec31"
   },
   {
-   "topic": "talous",
-   "source": "AP",
-   "title": "New Zealand wins the toss and bowls against Australia in the 3rd cricket test at the MCG",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbE9KV1B1aXpkNF81ZkVEUUptOVRVVV9hRDAyMWZFam9PVzN2RU1PbDZnQTc4OEZIYVNWQks2VE4teUlIZWFUZjNHbUFFVlp2MnpDOFRMY3EwelBBN3BTYmFSSkdONUotQXRGa0t0cTRSUG5ubnF6U1pseTVXbF92VHMyRGR3UV91dFo5VEw4b0MwZW54RUpKUw?oc=5",
-   "time": "2026-12-25T23:31:00+00:00",
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+   "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+   "time": "2026-12-26T00:28:49+00:00",
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5",
-   "time": "2026-12-25T23:24:54+00:00",
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "King Charles warns of technology’s potential for harm in Christmas message",
+   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "time": "2026-12-26T00:19:26+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+   "time": "2026-12-26T00:15:15+00:00",
+   "image": ""
+  },
+  {
+   "topic": "tekoaly",
+   "source": "BBC",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-26T00:15:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Top-10 | Tässä on SM-liigan kovimmat NHL-lupaukset",
+   "summary": "SM-liigaan on putkahdellut viime aikoina kovan tason nuoria lupauksia.",
+   "url": "https://www.hs.fi/urheilu/art-2000012494546.html",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/10df105cedff52e6840e4d0c19ac70ac/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "HS Kantonissa | Tässä kaupungissa sen näkee: Maailmassa valmistetaan liikaa vaatteita",
+   "summary": "Vaateteollisuus valmistaa koko ajan liikaa vaatteita. Ylijäämän ympärillä pyörii Kiinassa miljardibisnes, jossa Eurooppaankin tuotetut vaatteet päätyvät halpamarkkinoille kehittyviin maihin – välillä rikkinäisinä.",
+   "url": "https://www.hs.fi/kirjeenvaihtajat/art-2000012482447.html",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/cfaf838a8ccc7665fd7a7471beabb537/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Arvonimet | Tasa-arvoistuneessa Suomessa ei haluta luopua neuvoksista",
+   "summary": "Sääty-yhteiskunnan perintö elää suomalaisessa arvonimijärjestelmässä. Miksi neuvoksia ei voisi olla enemmän?",
+   "url": "https://www.hs.fi/visio/art-2000012469372.html",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/5933094ac049809b20d2d2c6a274cb04/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Henkilö | Lauri Nurkse on saanut HS:ltä kolme kertaa vain yhden tähden mutta nauraa vain",
+   "summary": "Lauri Nurkse on Suomen tehokkaimpia elokuvaohjaajia. Mukavan miehen maineessa olevan ohjaaja kestää senkin, että elokuvista on tullut kriitikoilta yhtä tähteä.",
+   "url": "https://www.hs.fi/popkulttuuri/art-2000012460471.html",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/4ede3617fba3cfa3a63215c2df438501/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Maahanmuutto | Miksi ulkomaalaistaustaiselta odotetaan muita enemmän kiitollisuutta?",
+   "summary": "Kiitollisuudessa ei ole vikaa, mutta se ei saa muuttua vaatimukseksi vaikenemisesta.",
+   "url": "https://www.hs.fi/mielipide/art-2000012433827.html",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Katso tai kuuntele | Miksi jotkut eivät usko, että sinulla on Tourette?",
+   "summary": "Katso, miten Emilia ”Emi” Nurmi kertoo Tyypittelemättä-podcastissa, miksi motocross on maailman paras laji.",
+   "url": "https://www.hs.fi/kuuntele/art-2000012408469.html",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/09faf5a4eadb97b2c95db2044c3c482b/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "time": "2026-12-26T00:00:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+   "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "time": "2026-12-25T23:55:27+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "time": "2026-12-25T23:50:58+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "AI Disaster Deadlines",
+   "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "time": "2026-12-25T23:31:32+00:00",
    "image": ""
   },
   {
@@ -133,15 +254,6 @@
    "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
    "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
    "time": "2026-12-25T23:08:46+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWlVZXFoazBSRmpmQXpXeG5jU0RRVzRfaHhYZmtKMjlnamxvcm9DdFNPaHJ4U3hqUTd4VzRMVzRnNkZxWi1BaEVDejRlNXE3dDE2dC1QYUViVF8yR1doclhxNkdyZU9NdkZ5cDJqYmFPRFhfSk1OaU9naHlUd1JLVWo3cU5sWUpIYkUtU09n?oc=5",
-   "time": "2026-12-25T22:57:00+00:00",
    "image": ""
   },
   {
@@ -172,33 +284,6 @@
    "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=460&quality=85&auto=format&fit=max&s=8b42a2fe462a22bdc86db7b4a29b7ea7"
   },
   {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-   "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
-   "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-   "time": "2026-12-25T22:45:40+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Latest news",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-   "time": "2026-12-25T22:42:09+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "time": "2026-12-25T22:40:16+00:00",
-   "image": ""
-  },
-  {
    "topic": "kotimaa",
    "source": "Ilta-Sanomat",
    "title": "Jarmo Lindberg: Alue­loukkauksella ei välttämättä yhteyttä ohjus­tapaukseen",
@@ -206,15 +291,6 @@
    "url": "https://www.is.fi/kotimaa/art-2000012503014.html",
    "time": "2026-12-25T22:33:00+00:00",
    "image": "https://images.sanoma-sndp.fi/f1f2c0608055d76258baaee9500b8634/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "EuroMillions results: Winning lottery and Thunderball numbers for Friday 25 December",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVUU2RjRWd1RQek5BM2kyQlhMX1g2YmtMRE9SMHdNS0wxSExUMHR2YVZ6ckZOcEtRNk9obVFSUEpVLU1GQWJTZEU3djRTZzZLS0RuTnNiTnl5Z0pjXzNJNUYzRVFicDRSaWlwVGVxM21Ka1luTmtTeXpsSks3VTJNQUR2Y0xpbkFoTkZ1aHJvVTFPaS1uRzY2M1FoRk4xaThsQlVOdXN3dFJnOXNQTm8xWDY1SQ?oc=5",
-   "time": "2026-12-25T22:32:00+00:00",
-   "image": ""
   },
   {
    "topic": "politiikka",
@@ -244,48 +320,12 @@
    "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=460&quality=85&auto=format&fit=max&s=b4fa114b7505ca962600116b035e5de5"
   },
   {
-   "topic": "talous",
-   "source": "AP",
-   "title": "SnoCountry Mountain Reports",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vai03aEM1N1VYTUYtekdHOWg4Nk1fbFhFd1VoeGRkS1BpcGpNdVpHcmVDOEt0a1VGWEl3MU1JNUJ6ZXpQeC02dklfVWhRSkhuNUNTZHJ1Q2tnMm9UN1NhVFEyRm1kdE9LUHNQalZ1VjN5dko4Q3J2WU5iczY?oc=5",
-   "time": "2026-12-25T22:26:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "kotimaa",
    "source": "Yle",
    "title": "Venäläiskoneen epäillään loukanneen Suomen ilmatilaa – Hornetit nousivat ilmaan",
    "summary": "Pääesikunta vahvistaa Ylelle, että perjantai-iltana Turussa ja Tampereella havaitut Hornetit liittyivät Porvoon epäiltyyn ilmatilaloukkaukseen.",
    "url": "https://yle.fi/a/74-20264022?origin=rss",
    "time": "2026-12-25T22:23:44+02:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnJIZEJnWGVyZ1RJWXpYY0dqWi1teUtzaFctV0VpS1hMWkxBbHIwM0RoemNPdEtPcUswaDRTd1k5QmNfcTBLLWN2WEo4VVllQUNiQXY3WHlRbmwxZnBZZHBHNmtaS0RyQ01kcHlVdHhaYTZocHAtTjVVQVlfdTc3R2Jwc2Y?oc=5",
-   "time": "2026-12-25T22:21:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
-   "time": "2026-12-25T22:18:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnNEa3g4T2NSenVBbmNoQXFqdnEzbUE2OGhpM0dsM2VmOGhQV3RjTXBDZjlqTWNNaG5DdXI0RzRfdkpEZEtYREt0cEotWTVHaWRhekNueE05OHp4S25tTTE4b3V4bXh6V1BVZEplbkN1M3FHc3hSc3B2NTNycmRONVliek1vN0lqTVpKbXhUOVBQMHVhSThNMzcwQzRpaGwtcG5IemVJUkdhTlZxOHExQzNfbkE1d0k?oc=5",
-   "time": "2026-12-25T22:15:55+00:00",
    "image": ""
   },
   {
@@ -296,96 +336,6 @@
    "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
    "time": "2026-12-25T22:14:02+00:00",
    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "time": "2026-12-25T22:13:39+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaWlMZjBfYXFGbkRpUWRlaXhmRjJocjB5RUdJMHlEdWFKMFFuOG5OSU9SSTF4ck5UX3VLemhicFBFYmZhRkFUZDRaZjdFSFY4ZlJnNUdreG5jdHVGTVFKZ1FrRmNXZ3diMTNidUpqZlE2UmlrM3MwZzZ1QV9hcHpyTVNIeXRxMFhzdGIyNElSSWVPUWhUQm0wN0REZE5HbjNHZ3VCdDNGWEZBeHE4TmJrNHU5OVlUUmxyY1BJVDdidDFoUFFweHc?oc=5",
-   "time": "2026-12-25T22:10:22+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTdscllfSE1BZFlkaFJCUU9hQzdWOThzQW9rMVc2aGk0bEFrUVdySjB2RmU4dzY0M2o5b25zTGFnYVE2eUZMQ3hUbjlOZkd0VEZ5T1phME41aE1OM3B5RFVxZEg5NXpqUDAza1BOUElxYmhiRmJOa19qSkY2UWQ0NGRoQmdVdlZSSjVnUW40UW91Q0NobWRDWkRxRUdjMjM0UkE2RlBYZGpnZ3NwVTQ2N0FmRHRwTVJ5R2RvbA?oc=5",
-   "time": "2026-12-25T22:10:22+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUjFlQkhCek1LTmlWdzVYb05YbGhJS3lHN0hnOXNVMHFEcG94V3Y3MmQtWkp1VjZlVkZWTmtZZmFZQk5UUTBIWElldDFiY0lvVFl3cFMwSVZTUU5Wa0lXZnQ2UXFTWXFxWW9nY19CVjczWlFwZUNyM2dPcVRZNXhoMGJ6bHlzS29aNnhlQVRoTVRTSG1oNnktT2pjbGRTSmxGcy0wTGkzRElhSm10VGxUTEpub1RDcmNBX0lETA?oc=5",
-   "time": "2026-12-25T22:10:22+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRGx2TG9sSndMYlJqcnFkdFd2Z2ZfVmJleWhxSTlVc2o3andrcmtOMEltSGRZS21PUlp5ODRsNUJVYkl6VF9kNGM3Nmt6YjdMb1NWNGZGTTczSEtwRlBXSVFWbEVxaEtnMUpOSFQxWU91RFNiZko4bnd0alFYem5Zdzc2X0M1UXZFZU81VVk4a2lNM3B3SVNjajZoeEcxSmRCMVhGR3ZlZzZtTlR5OG0wV0lfd19oOV9JeGc3MUlSUnJJN041cGc?oc=5",
-   "time": "2026-12-25T22:10:22+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "The Amandaland special is a Christmas gift for tired grown-ups – review",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDhpMUpOcVBMenVJc2FFcGlUcWFNV2pSbEZMN3Q0MEdORU96M1NIX244OW1XUGFMVTdJZW1NUHlodWRqWmxMRmctTWVIdG9BVE5idlJBdUV1NEo3aDNrSFpNLTVtNUJxSWx6bEdfaWN5U0hyekRBMnpTZ21aemh2U2I3ZG1sRXhGdFJmSVI2WTlwcG8za1Y1RVZESXg5bGtLeElITHNNWnBwUEw3VmVud1hXNA?oc=5",
-   "time": "2026-12-25T22:10:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Kansas City Chiefs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wZmxqQm9WQUJIZG90d2M0dVJtMWU5UDc4cnFZckVDWWEwMEstSFdSNndrVGUwcE9wa0pNMFZoYjlrLUR6OF9YQkNHWmVGbU9Qc05N?oc=5",
-   "time": "2026-12-25T22:07:45+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Rajavalvonta | Venäläisen sotilas­koneen epäillään loukanneen Suomen ilma­tilaa, Lindberg: Ei välttämättä yhteyttä ohjus­tapaukseen",
-   "summary": "Merivartioston johtokeskuksesta kerrotaan HS:lle, että tapauksen tutkinta on aloitettu ja asiasta on tarkoitus kertoa lisää lauantaina.",
-   "url": "https://www.hs.fi/suomi/art-2000012502984.html",
-   "time": "2026-12-25T22:06:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Chicago Bears",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TQXJ4TXBndldXTnVpTmdqWmpING5za3hxNEZkMWZ0RDZ5QVF0cko4djRUaEhvRmlYQzRkSl9CUVo2djNPMDQ5a0RPSjc?oc=5",
-   "time": "2026-12-25T22:00:24+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-   "time": "2026-12-25T21:58:09+00:00",
-   "image": ""
   },
   {
    "topic": "politiikka",
@@ -406,24 +356,6 @@
    "image": "https://images.sanoma-sndp.fi/99be0ac91442db09b954a45f69283eca/normal/1440.jpg"
   },
   {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "US artist puts Mary in keffiyeh on Bethlehem barrier for Christmas",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54RUlCdXduX1h5MWxfNW9BdEVTVkVLaENzQUFsUWZvVVNqTUpsbFRkMkdaUDEyeFhwUDJxaE9va25zYVRZeGJuc0hjUDN6ZThLbE1zem1ucXRkVWxwdkRXV3o1RGtsS1U?oc=5",
-   "time": "2026-12-25T21:46:22+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "time": "2026-12-25T21:40:21+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "Guardian",
    "title": "Swift’s second-half double lifts Bears past Packers to clinch playoff berth",
@@ -434,30 +366,12 @@
   },
   {
    "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "HS-analyysi | Venäjän testit Natolle ovat kiihtyneet, ja nyt Suomi on vakavassa tilanteessa",
-   "summary": "Viranomaisten puheyhteys Venäjään on hyvä asia, mutta olennaisempaa on se, ovatko Venäjän viestit Suomeen tulleesta ohjuksesta totta, kirjoittaa HS:n politiikan toimituksen esihenkilö Hanna Mahlamäki.",
-   "url": "https://www.hs.fi/politiikka/art-2000012502553.html",
-   "time": "2026-12-25T21:34:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/5c968e771535a6b48f2add382fdc0e39/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
    "source": "Ilta-Sanomat",
    "title": "Suomen urheilun todelinen superpari vauhdikkaissa joulupuuhissa – ”Varo!”",
    "summary": "Jasmi Joensuu vei Markus Granlundin jyrkkään mäkeen.",
    "url": "https://www.is.fi/maastohiihto/art-2000012502983.html",
    "time": "2026-12-25T21:24:00+00:00",
    "image": "https://images.sanoma-sndp.fi/9cadb6b5deaa5a64fc526cdd7492a695/normal/1440.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-   "time": "2026-12-25T21:23:14+00:00",
-   "image": ""
   },
   {
    "topic": "talous",
@@ -478,24 +392,6 @@
    "image": "https://images.sanoma-sndp.fi/149ea54e381aaaa944afb698f5ed2cd2/normal/1440.jpg"
   },
   {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Sudan's military and rival RSF battle near Ethiopian border",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-   "time": "2026-12-25T21:20:09+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-   "time": "2026-12-25T21:18:05+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "BBC",
    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -503,15 +399,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-25T21:15:05+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "I broke the news of Brexit to Britain – 10 years on, we still haven’t seen a single benefit",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVBzSUFPekpub3pvREoyUG1NRUtHNjNfR0tEa284azl6RVdKeHUwX0o0YURNR2tkZE9zMHRsMnExMG5ldE5yVFoxR3MxU0I2a3dKLWRpOXZtRzc4cW9SR1lDa2luWXhUSkZMRmwxVVZ2dlJ4b1RFSlZJNElNRnkwZ3VBeTgwQUhXS3A4and0STVVcVdxTlh2Z1pB?oc=5",
-   "time": "2026-12-25T21:14:20+00:00",
-   "image": ""
   },
   {
    "topic": "talous",
@@ -542,60 +429,6 @@
   },
   {
    "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "UK homeless remain on streets despite PM’s festive pledge",
-   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-   "time": "2026-12-25T20:56:10+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "time": "2026-12-25T20:56:06+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-   "time": "2026-12-25T20:51:52+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-   "time": "2026-12-25T20:49:29+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "M&G PLC (MNG.L) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4eXUtRy0wZmJialJZQ1F4bDFVUmJKTHhTRVpLdEdtMzhXZTZNS0E4ckxmeS1NczN6WEdrUkQ1emZRSUxLeG5HMDdoOFVPREZIbzFpLUc0Y1BXTGZC?oc=5",
-   "time": "2026-12-25T20:24:21+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "time": "2026-12-25T20:18:38+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
    "source": "Guardian",
    "title": "New York governor extends moratorium on datacenters until end of 2027",
    "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datac…",
@@ -613,15 +446,6 @@
    "image": "https://i.guim.co.uk/img/media/ed45a6bbefda65b54a39ab7af19e84f71c969039/632_0_4281_3427/master/4281.jpg?width=460&quality=85&auto=format&fit=max&s=81cece8e9994268fc5c84f83c8823abe"
   },
   {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc2xlZGNJMkNfRFVFQXFaektlRER6N25SeVZ2N3VKX1ZBcGxoZ0JvWHkyMkdfWENaak1oOUVlOFJ2Y0pJSHNRVGlzMk1ubkg4NGZvc19GZHRNekZ0eVZZaE9oMEY0NEEyVXVfSWpMYm1zWjllQlhOek4xcDhpM2E4emFSNThrSE1MeGE5S24zbV80emZDc2FEU3NZM1VYYmg5aW1Mb2NSWmFpOEgyblREamlSZUs1c3NnY3F6U0VscnVDZnM5R1J2UV83MTdDNHlzZVdGamsxRlBpdWNkT2EwUmhWbklWVms2bnc?oc=5",
-   "time": "2026-12-25T20:02:09+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "Ilta-Sanomat",
    "title": "Remi Lindholm ja Karla Könönen: Ihana jouluyllätys herkisti – ”Eeeei!”",
@@ -637,33 +461,6 @@
    "summary": "Ohjuksen tahallisuutta tulee olemaan vaikea selvittää, sanoo kolme Ylen kuulemaa sotilas- ja puolustuslähdettä.",
    "url": "https://yle.fi/a/74-20264002?origin=rss",
    "time": "2026-12-25T20:00:40+02:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DRjBKNC1TR2t6SHpSS3VqWi1fVUF5dlFtVUJCRVdXcXVyMmdFWEE4bnJqRUd6NXZEMFNaVFdNM2ZPem5PR3k3RjBKaFJQNm42ajBqZlF6ZnhTZVRBamtDcEpCTDNYTVE?oc=5",
-   "time": "2026-12-25T19:56:15+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSFFDMzBBYTQtZXVKQjBQbHp6SjdVTW12bUc2SlZOYjdMdmpOdHlsUnB3VGNCRndpUVZuWDJCSHk4MUVvQkx0NjZlTkpsa1dFajJnTmpmb0J2R2UwUjFyQnJFc2ZFUzNMVm41U2RCZnhHeC1VOFgxS2tFTktxcVlmam1jblk4R1hMRndFZEFqQjl5aS1aY056M0dhTGljUTViZHBKUkQxUld5X3V4X2N5R3Q5NXBCcnFaSkhzNGY2dHE1aU1zbkNFc1ZiMlpKbl9fS01UUzJ5UFgwRU9ud3dwbHEzekZxS2IxMXZhZEZIUlVqQQ?oc=5",
-   "time": "2026-12-25T19:45:56+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZnFGUFQ3cl9VMjFYTmFfeTVHa1FuR1N5UThqRVNSRk00dkt1YU92T3prSjZ2REV5VVMtYzF2c1M3S095V0Fnb2lpdHUyeFlxeHpMR29NX2t6RW80TmVDS29oVGJZU2FTWGg1NktlNlFLZXIxMkxyUDJfbVROV3NPcHh4MmZUUlhpZ1lwRkEwM1VaMDAyMEVpTnpSenNicU5PM2l6RHEyN0pyT0t1MHM1QVl0eDZvNVpILTdOY0FEdzZQbmIxaXZzUGwydzN4UDdFd3VyRWgzaVBjSGN0Xzg4R2l3?oc=5",
-   "time": "2026-12-25T19:44:10+00:00",
    "image": ""
   },
   {
@@ -712,78 +509,6 @@
    "image": "https://images.sanoma-sndp.fi/f0e4e52a9d9722054f87eb55d44477ad/normal/1440.jpg"
   },
   {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "- The Independent",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVkFSbkNJWEZqSE9pWExQZWw2Q0pJTlVYM05aZGw1N0Qwb1I1UkFMTWN4bDdOcDh6M0VhVTVjXzBSUE5WWE9YME1VMUJKRHhONGFDNlJrMU9nbVJobDZVZXFic2R5bFJodE5jU0Itc1ZiSktlbHFhZmVHVnNpaU9Tb3RYeEFfTTFuZTcxcGl3NDBpLUJZRlUyVkI1QVYyWVNnTkEzdWZxTGJ2RUNNMVZqOV9WZmJNWVVRV2dDX2ljNTUtdk40U2JvMHlYYlBoemZpSlAwWE9tNFFoT1hJT2s4Z2lzd3BOTlhpWG10YTZDdw?oc=5",
-   "time": "2026-12-25T19:06:43+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "ceu.to",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjVkdHFjNXpRbFVNZ3FwUjByZTJkVjRWNWl4aVBsT2E0NU1XcktKOGpkNHNTRjVuanhJa2o1ektPSWJpcmFQc1NiTUNsNmU4NkNMbWZSbW5tX3d6QUpDMDNCNHFWaHNXajJLMWNnNjlwRXB4aGN0YnBRejhLLWR5RWsycng?oc=5",
-   "time": "2026-12-25T19:05:13+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Georgialainen arkkitehtuuri | Erikoinen maamerkki saa lähteä, tilalle on tulossa Trump-torni",
-   "summary": "Georgian hallinto purkaa vanhan vallan maamerkkejä. Maassa on parhaillaan käynnissä oikeudenkäynti oppositiopuolueiden kieltämiseksi.",
-   "url": "https://www.hs.fi/maailma/art-2000012480769.html",
-   "time": "2026-12-25T19:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/f474235fc0bfe8833a2249e8d51f8b9e/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Seksi | Seksin tuttu kaava voi turruttaa aistit, ja seksuaali­terapeutin harjoitus herättää ne uudelleen",
-   "summary": "Jos kiihottuminen tuntuu vaikealta, aistillisuuden lisääminen voi auttaa. Psykologi ja erityistason seksuaaliterapeutti Ilona Parviainen neuvoo konkreettisen harjoituksen, joka auttaa nauttimaan seksistä kaikin aistein.",
-   "url": "https://www.hs.fi/elama/art-2000012393892.html",
-   "time": "2026-12-25T19:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/db63d02cab7d010274cbfd7fce718043/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Parasta juuri nyt | James Turrellin värikylpyä varten piti herätä 04.45, mutta se oli sen arvoista",
-   "summary": "Matkusta Aarhusiin, kehottaa kulttuuritoimituksen uutispäällikkö Aino Frilander. Tunti museossa auringonnousun aikaan oli taidevuoden 2026 ehdottomia kohokohtia.",
-   "url": "https://www.hs.fi/kulttuuri/art-2000012225872.html",
-   "time": "2026-12-25T19:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/da0f89369f84f256e58159a8926e6a57/normal/1440.jpg"
-  },
-  {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "Shopping news: From fashion and skincare to Shark’s latest hair tool and more",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdXQySFZER2NYMWlGYjBvLTdVcmVoZnNMUHVzODVYNHJyUFlISlE4RnVWUDRLVUY0bG55ZVNSQ2ttS1c4SkNmRmdyZEZ3SFRVSGRVdlRnSDJBbTgtQ000T1duX1FfNm9GbXl4VENENm8xdEdYMUxsbHkxRkVmN3FQY2VXSk9EZw?oc=5",
-   "time": "2026-12-25T19:00:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Reaktiot maailmalla | Moskovassa Suomeen päätyneestä ohjuksesta ei juurikaan puhuta",
-   "summary": "HS:n Moskovan kirjeenvaihtaja Maarit Uber kertoo, miten Suomen tuoreisiin tietoihin on reagoitu Venäjällä ja millaista reaktiota Moskovasta voi odottaa.",
-   "url": "https://www.hs.fi/maailma/art-2000012502644.html",
-   "time": "2026-12-25T18:54:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/30b68679708d6e9800b1b52d1da2591c/normal/1440.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "Trump posts rambling Christmas Day tirade at ‘crime-infested’ cities before claiming America’s in ‘rarefied territory’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2ZRRDVEZTR0aEtweUE5SGo4U0p2S19tTUFMVDQ1cXV5UmFsUFNFcGlwZ0FkcXpGQ2tLWDNieEJRblZ4OUdESWtzTjBZbmJBeDFRSUZjeWpvYTYzZXpQNUp1Ty1ReHBKMGZIR20zaU5QTzJjTlROYWNJaV9hdWtHR05SVlpiaklsMlM2X2xDQjZmclBJcTlwYXhRbTV0NXI5S0Q0RjVOVTNNdzcxU3c?oc=5",
-   "time": "2026-12-25T18:44:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "kulttuuri",
    "source": "BBC",
    "title": "Strictly Come Dancing crowns its Christmas champions",
@@ -817,15 +542,6 @@
    "summary": "Anneli Saaristo muistetaan ehkä parhaiten euroviisukappaleesta La dolce vita tai liikuttavasta Evakon laulusta. Laulajan pitkä ura kuitenkin alkoi hevi- ja tanssimusiikilla.",
    "url": "https://yle.fi/a/74-20264017?origin=rss",
    "time": "2026-12-25T18:16:20+02:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "AMPY.C",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZTdGdGJYWFc3eHhqOWh6Q2N4bnBXY0ctWVlKWXR6b0JKT2RQU1NLTG0wUVh1VDY5d0JfbEJvQWdqeEdxeDFKR20tNVV6aVR1cmMzMERNcFZWNmREQUVNRnpheTFIYnRD?oc=5",
-   "time": "2026-12-25T18:09:33+00:00",
    "image": ""
   },
   {
@@ -901,33 +617,6 @@
    "image": ""
   },
   {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Flexible Solutions International Inc (FSI.A) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51UkZ1R2xPTy1jNno0S0ZhNDVRVFF3bzYxSnd5TDVzUkUzVnVac2h2bF9jSzNPem41Znhial8wcnNIV1pwZWRJUDQ3OHdNSzF5RGJMR3BERFlJOXEzUDlaajJ0YTRSWGd1SzBqcg?oc=5",
-   "time": "2026-12-25T16:29:46+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Britain's royals attend Christmas service without flu-hit Queen Camilla",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qdUc5c2l4MjBQUWtaUW94TnpwaWwtR3JpZTZBZFMtdzZFTTZYTTFVeDBrTnVydmQ3bkJEUVJ3Z19VWHNJb2djczBhalQ5amNHSUpva0ljQVBJVnhDQldoSjAzUTFpRWFDblRpa2lyQXFNRzQyQjV6RkZn?oc=5",
-   "time": "2026-12-25T16:23:31+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Upskilling is key amid AI change, says Marriott Vacations Worldwide CHRO",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVEROSXpwUlNZaFJfZTBZSHBUdnF3Z3RmbXQ4QURidEs4M202UkJIanhjS2VDaWE4ZWdtVmFNUkFRZVpGeGVkZmpQSTRjRDY4LWdaODlrRUpzVC1hRXNEbnZVeDRCNkE?oc=5",
-   "time": "2026-12-25T16:11:38+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "BBC",
    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -946,24 +635,6 @@
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/death1-cphl/death1-cphl-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-   "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "time": "2026-12-25T15:50:06+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "Charles uses Christmas speech to warn AI could cause ‘great harm’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmxRT1RYbldpRWhkVjFQc24zZlFYajlxSzlZQWhPN0g0SHluejMxT1FSV2diX2NYTjU1QlRBS0Y3X1k3Uk5Ddy04WjRtUFVpeE5vN1pXdWZBdHpHcDZJYnNNTG5Fa2pRa3pJV3FkSFlkbDZ6NHJCZUIyd3FvSTRZc0ZjMUpnbEU5ejRYWjhsb2EzLVRHVWF3?oc=5",
-   "time": "2026-12-25T15:40:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "NYT",
    "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
@@ -971,24 +642,6 @@
    "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
    "time": "2026-12-25T15:34:32+00:00",
    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "The King’s Speech: Read Charles’s 2026 Christmas message in full",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmgxbEZGQkFaWEp6TXlPSVI0a0ttMzR5VjZ4TU5SVGVjQTh3cEVTNi1VaVluT1pqdkFDbXdsLUJrc05WMEpXMFRNY2gteVR1VFZVVHEzSUVKVzY2akZwNGhadjBJc05FU1FRejZkejdvcHZsZ3lTdnBOUXlnRlZQWkUxdllzQk9HdlpBY3ozMU0wVTQ?oc=5",
-   "time": "2026-12-25T15:34:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "King Charles warns AI must not eclipse ‘the light of humanity’ in Christmas speech",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUhSWHRmMkFvejk3dEJNRmNMZ3ZtcGgzc3NBeU9DYjdQMGMyRDUxUkdncXhoYXMybUp5ZFZ6LWNhRFNLWjFfLWNVV2VQWmxISlY4TGRsemhWdHo1bExZclpKMi1jLXZUQlF1SnV4M0ZEVWR3Q2hGSnBFQ2FoeXpVWXRwaUN1cXp1bEY5MFpDbHc0ZGhNYThV?oc=5",
-   "time": "2026-12-25T15:33:00+00:00",
-   "image": ""
   },
   {
    "topic": "kulttuuri",
@@ -1007,24 +660,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-25T15:19:36+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "King warns against AI eclipsing ‘light of humanity’ in Christmas address",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWxCQnhSTXlNUmF4c2dRT0V3bHRwZjFwRDI0bHNmLWN3YUNUeGVab1JLd2dCeUI5aXdoNDlrTWhicG84X1pGV2N3Y0NJdFpFWS1EZ0VrX1hiOGRjU1NKYlkya05yOG9OeTN4SWdQM0k3TDlOWTVuN04tVEtIZ3dMYzN5cTU2Qnh2ZENhbHBkcGhZa0NJQjFLcTZ5dnhCdw?oc=5",
-   "time": "2026-12-25T15:12:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "N4T.SG",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRjQtazZtM25yXzRXSFNDYzdISzJiaGRFSEkwOXdTZHVLbGloUzBfejdER29Nb0pQMTdIMUI1clRmVEl3MEcyZzE2U3gzd1k0T3R5ZnRPbGE5dTZ4bDZfSzlmNUxfSHp5UTdBQ3lIRXZNb2cwb29V?oc=5",
-   "time": "2026-12-25T15:11:06+00:00",
-   "image": ""
   },
   {
    "topic": "tekoaly",
@@ -1117,15 +752,6 @@
    "image": ""
   },
   {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "China threatens ‘resolute countermeasures’ and ‘chaos’ if Trump signs sweeping new US AI chip bill",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEJvOGUydlUzdm5FTGU5bllzTHV4cEo4RXhLWVF1b3FTQlJVdjlZOVo2Ulp1QzE0N09NaWJGT2lGSmV5LU5xaTlkMzJzUWhtRk96T3hPNFl6MmtGRTdIRmUtYm1XVXZSazhHZVNNd3Q5LXRDODdMdkNfaGIzV1R3UUpLSGVyZl9sbTV1NGh3VGE4cVFweWk2VWpDbXhuSDJzNThJdg?oc=5",
-   "time": "2026-12-25T13:30:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "Yle",
    "title": "Richarlison siirtyy Tottenhamista Turkkiin Mohammed Salahin seurakaveriksi",
@@ -1142,15 +768,6 @@
    "url": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
    "time": "2026-12-25T12:56:24+00:00",
    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/EASTWOOD-ROUNDTABLE-01-wvkc/EASTWOOD-ROUNDTABLE-01-wvkc-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "‘Strapped for cash’ Trump’s Truth Social may not survive his presidency, experts say",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdG5KNGRZcERJanFqNmFJVWgyMWwwV09CLUJ2Q2hGX2tfZUpaLTdoUnpWYmxFczIxdVNvVVRsZGMteFV6WVQtMFhTT3RSaFhHNHVWUGtVdFlaVXVsYlN5MVpsOW9JRjd2SnVoWU1yUmVKX1RLQ0Y1d2E3dnBfMG94OTJ2Vjdja3BwbjhxcWRYeFJBOXdXeW1qaTRybnQ1SUJjd0ttdXFUUnZnMFRERnRIUA?oc=5",
-   "time": "2026-12-25T12:54:00+00:00",
-   "image": ""
   },
   {
    "topic": "kotimaa",
@@ -1387,15 +1004,6 @@
    "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=460&quality=85&auto=format&fit=max&s=ae9123eccd5a7a5e4f71b0837be6beef"
   },
   {
-   "topic": "kulttuuri",
-   "source": "Independent",
-   "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQURRUjV0bUEtTnBwRUp4QzRCakxIS3VTdlY5blo5SDhPcDlzbmgzVjNaRXNTYWVtVXlRbE43R2xzSzJCSXRtT0E2RElnU01IejJsWFcwSWVEWHc3Y1gyZVFQU0FvWXpZSS0tc0dWUUxydVJiSmsxV1pNUE1pMHJMNXUwUnpPZFBpV01RS3UyeFJUc0k1YnJvNlJiVFR2TmNBU3VpV0Vab050bXQ3VFNOaUQzTnJXN1dWbTU1LQ?oc=5",
-   "time": "2026-12-25T05:45:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "energia",
    "source": "Guardian",
    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
@@ -1447,24 +1055,6 @@
    "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
    "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
    "time": "2026-12-25T05:00:09+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Independent",
-   "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPalNCcjVQUDM3dWtKaEtLU3p4Ump2T3JHVWRmNHZVemdSNVdvaTdxTEFUMG9aQnppSW81VklpLVVMcmRpOHVKbWpPczJya1BxRGFTM0VGTzJCMU91TmZGYU9BMEJBenVKNWh1M0ViclhBUnIxMVUtVURUZ0lTU2FhNFhiMFlCMUV6NkE?oc=5",
-   "time": "2026-12-25T04:34:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "Independent",
-   "title": "I visited the pretty Polish seaside towns nestled against Russia’s ‘dagger’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN3N6SlBlRG5YYmJ0cE5uaTVuT19XMFZsRjZFQnlWQWpZWS1Saml0bmxEWnRGY0VSb2JBUlZIVGpXM05kc01FMDZ4Yi1hMTl6NVNPc2VGcG9Wb3ZqUzBsVEtyY29iYXphODc2MjZMQ0toRk9URnRjT090bzh6cTJmQXhPSzY2V3VLTWhVemFna3F5T1Q2NHhWbEwwcDNkelNs?oc=5",
-   "time": "2026-12-25T02:05:02+00:00",
    "image": ""
   },
   {
@@ -1763,15 +1353,6 @@
    "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/23/julian-clary-lena-dunham-bez-sandra-oh-and-more-the-best-guardian-portraits-of-2026-in-pictures",
    "time": "2026-12-23T07:00:26+00:00",
    "image": "https://i.guim.co.uk/img/media/5a5b3cbc635812ff05eeb826f117b79cccc3350d/1256_138_6655_5326/master/6655.jpg?width=460&quality=85&auto=format&fit=max&s=1c42dff2c79e7eebc618b9bd5c59c2ee"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "BBC",
-   "title": "Why TV prices are beating inflation",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-23T00:01:37+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg"
   },
   {
    "topic": "talous",
