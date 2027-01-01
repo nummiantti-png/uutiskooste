@@ -1,6 +1,7 @@
 {
- "updated": "2027-01-01T09:53:38.840455+00:00",
+ "updated": "2027-01-01T10:52:16.764263+00:00",
  "failed": [
+  "Reuters/politiikka: HTTP Error 429: Too Many Requests",
   "market/brent: 'close'"
  ],
  "market": {
@@ -20,20 +21,56 @@
    "src": "Polttoaine.net"
   },
   "power": {
-   "v": 8.78,
+   "v": 8.76,
    "min": 4.06,
    "max": 12.19
   },
   "weather": {
-   "t": 4.7,
-   "feels": 1.2,
-   "code": 51,
-   "wind": 14.8,
+   "t": 4.5,
+   "feels": 0.6,
+   "code": 61,
+   "wind": 16.2,
    "min": 3.4,
    "max": 5.0
   }
  },
  "items": [
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Germany debates ban after fireworks kill two over New Year",
+   "summary": "The constant barrage of fireworks leads to recurrent calls for bans or restrictions each year.",
+   "url": "https://www.straitstimes.com/world/europe/germany-debates-ban-after-fireworks-kill-two-over-new-year",
+   "time": "2027-01-01T18:50:00+08:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Iran to host regional summit as US weighs new attacks",
+   "summary": "The exact date of the meeting was not specified.",
+   "url": "https://www.straitstimes.com/world/middle-east/iran-to-host-regional-summit-as-us-weighs-new-attacks",
+   "time": "2027-01-01T18:20:00+08:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "summary": "LONDON, Jan 1 - A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations …",
+   "url": "https://www.straitstimes.com/world/europe/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+   "time": "2027-01-01T18:04:06+08:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Pope warns against 'worship of power' in New Year homily",
+   "summary": "VATICAN CITY, Jan 1 - Pope Leo warned against the \\\"worship of power\\\" in his New Year's Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity's longing for…",
+   "url": "https://www.straitstimes.com/world/europe/pope-warns-against-worship-of-power-in-new-year-homily",
+   "time": "2027-01-01T17:53:14+08:00",
+   "image": ""
+  },
   {
    "topic": "politiikka",
    "source": "Straits Times",
@@ -53,46 +90,37 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Russia kills six in violation of ceasefire, Ukraine says",
-   "summary": "At least 4,681 drone attacks, 990 cases of shelling and 55 assault actions by Russia were registered over the truce period.",
-   "url": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
-   "time": "2027-01-01T15:50:13+08:00",
+   "topic": "kotimaa",
+   "source": "Yle",
+   "title": "Vantaan ratikan rakentaminen etenee suunniteltua nopeammin, mutta maanmyyntitulot laahaavat: koossa vasta 62 miljoonaa",
+   "summary": "Ratikkatyöt valtaavat seuraavaksi Jumbon kauppakeskuksen ympäristön. Alkava vuosi on myös siltojen rakentamisen vuosi.",
+   "url": "https://yle.fi/a/74-20264277?origin=rss",
+   "time": "2027-01-01T12:32:08+02:00",
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Law creating ‘smoke-free generation’ enters force in Britain",
-   "summary": "The law also bars the sale of herbal smoking products, rolling tobacco and cigarette papers.",
-   "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain",
-   "time": "2027-01-01T14:05:00+08:00",
+   "topic": "urheilu",
+   "source": "Yle",
+   "title": "Mikä oli viime vuoden sykähdyttävin urheiluhetki? Äänestä suosikkiasi kymmenen kärkiehdokkaan joukosta",
+   "summary": "Päättynyttä urheiluvuotta juhlitaan Urheilugaalassa 14.1.2027.",
+   "url": "https://yle.fi/a/74-20264623?origin=rss",
+   "time": "2027-01-01T12:01:35+02:00",
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Cubans celebrate New Year against backdrop of Trump warning",
-   "summary": "US President Donald Trump predicted that the ruling Castro family will have to leave.",
-   "url": "https://www.straitstimes.com/world/cubans-celebrate-new-year-against-backdrop-of-trump-warning",
-   "time": "2027-01-01T12:35:00+08:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Virginia joins four other US states in intensified cyberattack fight",
-   "summary": "Move will free up emergency funds to fight attacks, deploy the National Guard, among others.",
-   "url": "https://www.straitstimes.com/world/virginia-joins-four-other-us-states-in-intensified-cyberattack-fight",
-   "time": "2027-01-01T12:33:00+08:00",
+   "topic": "urheilu",
+   "source": "Yle",
+   "title": "Jääkiekkoliiton puheenjohtajalta tiukkaa kritiikkiä kapinaseurojen väitteille: ”Kaikki on hyvin epäselvää”",
+   "summary": "Heikki Hietasen mukaan kuuden seuran aloittama operaatio horjuttaa koko suomalaista jääkiekkojärjestelmää.",
+   "url": "https://yle.fi/a/74-20264763?origin=rss",
+   "time": "2027-01-01T11:54:14+02:00",
    "image": ""
   },
   {
    "topic": "kotimaa",
    "source": "Yle",
-   "title": "Ilotulitteita ammuttiin levottomasti, mutta Helsingissä ei ollut aamuun mennessä hoidettu yhtään silmävammaa",
-   "summary": "Yle kysyi sairaanhoitopiireistä eri puolilta Suomea, miten uusi vuosi on näkynyt silmävammojen osalta.",
+   "title": "Ilotulitteita ammuttiin levottomasti, mutta Helsingissä ei sattunut ainuttakaan silmävammaa",
+   "summary": "Yle kysyi HUSista sekä hyvinvointialueilta eri puolilta Suomea, miten uusi vuosi on näkynyt silmävammojen osalta.",
    "url": "https://yle.fi/a/74-20264758?origin=rss",
    "time": "2027-01-01T11:43:09+02:00",
    "image": ""
@@ -100,8 +128,8 @@
   {
    "topic": "kotimaa",
    "source": "Yle",
-   "title": "Katso tästä tasavallan presidentin uudenvuodenpuhe kello 12",
-   "summary": "Presidentti Alexander Stubb pitää kolmannen uudenvuodenpuheensa.",
+   "title": "Presidentin uudenvuodenpuhe: ”Diplomatiassa on parempi puhua pehmeästi ja pitää kovat piipussa kuin päinvastoin”",
+   "summary": "Tasavallan presidentti Alexander Stubb kuvasi uudenvuodenpuheessaan Suomen turvallisuusympäristöä myrskyisäksi – nuorille hän haluaa luoda toivoa.",
    "url": "https://yle.fi/a/74-20264685?origin=rss",
    "time": "2027-01-01T11:30:35+02:00",
    "image": ""
@@ -116,6 +144,69 @@
    "image": ""
   },
   {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Johannes Kläbolta murskaava näytös – suomalaiset ulos finaalista",
+   "summary": "Tour de Ski alkaa Ranskan Les Roussesissa. IS seuraa.",
+   "url": "https://www.is.fi/maastohiihto/art-2000012513358.html",
+   "time": "2027-01-01T10:50:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/01a7e5bd86c019f797a0074d85c2b52f/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Gadi Eisenkot",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
+   "time": "2027-01-01T10:49:14+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Cuba",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5nVndxMHU3SEdlUkRVZ2FkUFd0TndMczhpQ0FZR1hrWkY3ZXA2LXB5VGlEeHUtV3hHcXJlZEsxRkY?oc=5",
+   "time": "2027-01-01T10:49:11+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Stubb varoittaa vakavasta uhasta tänä vuonna – Lue uudenvuodenpuhe sanasta sanaan",
+   "summary": "Tasavallan presidentti Alexander Stubb peräänkuulutti uudenvuodenpuheessaan suomalaista sisua tekoälymurroksessa.",
+   "url": "https://www.kauppalehti.fi/uutiset/a/ab4dc9a0-8213-4a13-ab4b-523dc010ab0c?utm_source=rss",
+   "time": "2027-01-01T10:49:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Uudenvuoden ilotulitteet | Raketit aiheuttaneet poikkeuksellisen paljon silmä­vammoja",
+   "summary": "Kymmenestä silmävamman saaneesta kaksi on alaikäisiä. Neljä aikuista sai vammoja molempiin silmiinsä.",
+   "url": "https://www.hs.fi/helsinki/art-2000012513386.html",
+   "time": "2027-01-01T10:45:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/1ef177b951c8e2e976ac116d98295746/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Jasmi Joensuu: Rehellinen tunnustus",
+   "summary": "Tour de Skin avauspäivänä ei nähty suomalaisjuhlia.",
+   "url": "https://www.is.fi/maastohiihto/art-2000012513530.html",
+   "time": "2027-01-01T10:44:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/baaea3bdfe5fbd0f209c1c3797b2e7b0/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "BBC",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T10:43:50+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
+  },
+  {
    "topic": "urheilu",
    "source": "Yle",
    "title": "Emil Liekarilla oli kiire pois Ylen haastattelusta: ”Meikä lähtee nyt, moro”",
@@ -126,11 +217,488 @@
   },
   {
    "topic": "politiikka",
+   "source": "BBC",
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T10:41:37+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+   "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+   "time": "2027-01-01T10:41:08+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cambodia-scammer-kfqb/01int-cambodia-scammer-kfqb-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "politiikka",
    "source": "AP",
-   "title": "Cuba",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5nVndxMHU3SEdlUkRVZ2FkUFd0TndMczhpQ0FZR1hrWkY3ZXA2LXB5VGlEeHUtV3hHcXJlZEsxRkY?oc=5",
-   "time": "2027-01-01T09:52:15+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "time": "2027-01-01T10:38:43+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Crime",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nNV9HSjd2YV9uVDgwYmYzWUZES2p3SGFWeFBQNFlxVEViNHU0MndFbUp3cTR1REJCMS1DT21sVW9sUQ?oc=5",
+   "time": "2027-01-01T10:36:43+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "New York",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rcktUOGcwZkc4MnZkNHpWdFZsRzBQeDVSVXNiRzBqblc5eWdvTWV4bWxDaUN0aDZva3VtSzdxMjlmRVpCTUE?oc=5",
+   "time": "2027-01-01T10:36:42+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+   "time": "2027-01-01T10:36:42+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Keski-ikäinen mies löytyi kuolleena Turun keskustasta",
+   "summary": "Asiaan ei epäillä liittyvän rikosta.",
+   "url": "https://www.is.fi/turun-seutu/art-2000012513582.html",
+   "time": "2027-01-01T10:33:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "BBC",
+   "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+   "summary": "An Australian basketball coach is facing a potential year-long ban after \"threatening or putting a game official in fear of impending violence\" following an expletive-laden rant at a referee.",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T10:32:32+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efc2/live/e1ad6f50-05c6-11f2-a0fd-d55129ceb920.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Uudenvuodenpuhe | Stubb korosti tulevaisuuden olevan omissa käsissämme: ”Ei jäänyt vellomaan myrskyihin”",
+   "summary": "Pyysimme kahta tutkijaa arvioimaan Stubbin uudenvuodenpuhetta. Tutkija Jussi Lassilan mielestä presidentti kommentoi viisaasti Suomeen tunkeutunutta venäläistä risteilyohjusta.",
+   "url": "https://www.hs.fi/politiikka/art-2000012512736.html",
+   "time": "2027-01-01T10:32:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/48f02276e4c41b3f58d85af6ff6dc2d4/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+   "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+   "time": "2027-01-01T10:31:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Muut lehdet | Uusi vuosi panee miettimään, mitä voi tehdä toisin",
+   "summary": "Palstalle kootaan kiinnostavia näkemyksiä muusta mediasta.",
+   "url": "https://www.hs.fi/nakemys/art-2000012510324.html",
+   "time": "2027-01-01T10:30:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
+   "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can mail Michael Our Premier League preview of this weekend’s games is right here: Real Madrid have a history of paying big mone…",
+   "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+   "time": "2027-01-01T10:29:57+00:00",
+   "image": "https://i.guim.co.uk/img/media/a0e08addf676fd928c0bc3d518b4d03e305d12b0/1932_711_5679_4543/master/5679.jpg?width=460&quality=85&auto=format&fit=max&s=ec2e253fa84556063b84540e3a08de92"
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "College sports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSTVmVF9lbm9YLWNlRWlMU3hCTEYtNGg5X2xxZm5JLTlMSkkwS2JweXFTdDRzRnRLaVhtaG12OHhjR3hwdGVpTno2RzIwQQ?oc=5",
+   "time": "2027-01-01T10:29:41+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Nyt tömähti ratkaisu Trumpin kohugolfhankkeesta – taustalla melkoinen veivaus: ”Varkaus keskiyöllä”",
+   "summary": "Suunnitelma golfkentästä nuijittiin läpi taktisesti uudenvuodenaattona.",
+   "url": "https://www.is.fi/urheilu/art-2000012513445.html",
+   "time": "2027-01-01T10:26:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/42a1caf1eb88d4dd32ecc73ffae2c4f1/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Hurja tieto rakettien aiheuttamista silmävammoista",
+   "summary": "Silmävammoja on HUSin alueella tullut tietoon jo kymmenen.",
+   "url": "https://www.is.fi/kotimaa/art-2000012513378.html",
+   "time": "2027-01-01T10:26:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/cfb38773fc2ff1cb83cbfcaa9e8ccf05/normal/1440.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
+   "time": "2027-01-01T10:23:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Uudenvuodenpuhe | Stubb: Suurin uhkamme on Venäjä",
+   "summary": "Tasavallan presidentti painotti uudenvuodenpuheessaan, että Suomen menestyminen tulevaisuudessa on omissa käsissämme.",
+   "url": "https://www.hs.fi/politiikka/art-2000012494358.html",
+   "time": "2027-01-01T10:22:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/c9c52e072a003cbace0713d4145efbe3/normal/1440.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Independent",
+   "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0tRcXpjcEJjaDIxYTJHcnBQTnMxQzd4YkxvZTFXNDU2V0N2Ul94ZTdJZ2pvTGxoS2JRSDYtUC1SX2lLYXFiZVpjSE9QQ2Y1MlFILXIwQ0xYMFJsZnJ5ZlRBUlF6eXJxUU5qT0lJbm56NTB5Rk5WbnhVYkFnZUNfa3ZDaWNHXzZjaE80YUhlUTlOQ2d6UWF2eTlLLVc5QQ?oc=5",
+   "time": "2027-01-01T10:21:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "Kentucky Wildcats",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oaHFKT3FBUENvU2JRZDhCanNnOUxkd293eE1lbEpfTERaV0Ftb2tKaUJsdXk2QW42QkwwMUZJclZJZDZJU1FBOUV4c1lCWG1VYmc?oc=5",
+   "time": "2027-01-01T10:18:45+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "Men’s college basketball",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtNkNoaUZuSmkyb0o3VmM1UGJQbkRxS21KTmR3VWJnekJEUUpDWnk0VXQ1ZDVfY0VHYkdlZWl0UnJaRm5lNE1naG54TGVpTHZ0ejlWaXhqVWpmUQ?oc=5",
+   "time": "2027-01-01T10:18:44+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+   "summary": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers…",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+   "time": "2027-01-01T10:18:09+00:00",
+   "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=460&quality=85&auto=format&fit=max&s=15388a8b46fe1476f86ae9c2ca432dcc"
+  },
+  {
+   "topic": "kulttuuri",
+   "source": "Independent",
+   "title": "11 actors who regretted famous movie roles",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnBON3NNaWc3WGRYN0RTWWl6UUR1YW1aNEtpMHRTNmhYYjlnOG1yd2ZYbXk0YkxBUmJhWC1Gb0dldGZXLUlZNnBJVFdRRmxmaXczd2t2WnEzMl80Q1kzbE9CUzYzR1ZHb09IdDYzRjVwckhueGw2eUJPU1hiaVJLSWdINWpWZEV0WVFCVE5peGxkSWFhVEYtNDZma0hfb1h0UGdOSU9mMU1KQQ?oc=5",
+   "time": "2027-01-01T10:18:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "energia",
+   "source": "BBC",
+   "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+   "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T10:15:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1741/live/bf419110-05c8-11f2-a0fd-d55129ceb920.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Lue tästä Stubbin koko uudenvuodenpuhe",
+   "summary": "Presidentti Stubb sanoi puheessaan, ettei näe nopeaa ratkaisua Ukrainan sodalle, ja että maailma saattaa kohdata tekoälykatastrofin tänä vuonna.",
+   "url": "https://www.is.fi/politiikka/art-2000012512941.html",
+   "time": "2027-01-01T10:15:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/d97891e87060f5f10474114de8971327/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Unkari | Mies ampui 9-vuotiaan naapurin­tytön kuoliaaksi",
+   "summary": "56-vuotias mies ampui romanitytön Lounais-Unkarissa keskiviikkona. Pääministeri Péter Magyar on vaatinut selvitystä teon mahdollisesta rasistisesta motiivista.",
+   "url": "https://www.hs.fi/maailma/art-2000012513191.html",
+   "time": "2027-01-01T10:13:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+   "time": "2027-01-01T10:10:54+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Jalkapallo | Chelsea kielsi suositun fantasiapelin pelaamisen",
+   "summary": "Suomalaistenkin suosiman Valioliigan fantasiamanageripelin pelaamisen pelätään paljastavan liikaa.",
+   "url": "https://www.hs.fi/urheilu/art-2000012513477.html",
+   "time": "2027-01-01T10:09:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/0d92356ad7b479b4493aedbeb38337b9/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "time": "2027-01-01T10:08:46+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Trader Joe’s is opening new stores in 2027. Here are the locations",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbVdvQWFWM3FuV05MT0xESm80MGxQdzlNT0NSQkF5M2N6OTBOMWpDNjFIOE4wM05jV003V0ljVnRXem5aVVVQUlV1OTd0cEpmX3NkSHNxV2VtcHlEdk1GbU5yeXVDRjJ1UDNQdmJicUNZbjVpS3JFMldoWTV3UmFlUlloalNtU0JYeE1PN0sxc193dw?oc=5",
+   "time": "2027-01-01T10:07:13+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "BBC",
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T10:06:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+   "time": "2027-01-01T10:05:23+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+   "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+   "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+   "time": "2027-01-01T10:02:05+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "NYT",
+   "title": "Trump’s Ban on Payments to Somalia May Backfire",
+   "summary": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+   "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+   "time": "2027-01-01T10:02:01+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "NYT",
+   "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+   "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+   "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "time": "2027-01-01T10:01:46+00:00",
+   "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "kulttuuri",
+   "source": "NYT",
+   "title": "16 Off Broadway Shows to Savor This January",
+   "summary": "Patti LuPone portrays the Vogue editor Diana Vreeland, Aasif Mandvi returns to the stage with “A Work in Progress,” and reality television stars take on Neil Simon’s “Rumors.”",
+   "url": "https://www.nytimes.com/2027/01/01/arts/16-off-broadway-shows-to-savor-this-january.html",
+   "time": "2027-01-01T10:01:40+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kulttuuri",
+   "source": "NYT",
+   "title": "He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past",
+   "summary": "Friedrich Christian Flick built one of Europe’s great contemporary art collections, but his Nazi-era fortune overshadowed his legacy. He has died at 82.",
+   "url": "https://www.nytimes.com/2027/01/01/arts/friedrich-christian-flick-dead.html",
+   "time": "2027-01-01T10:01:33+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30obit-flick-fgkc/30obit-flick-fgkc-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+   "time": "2027-01-01T10:01:24+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kulttuuri",
+   "source": "NYT",
+   "title": "23 Fun Things to Do in N.Y.C. in January",
+   "summary": "Kick off the new year with festivals of lights, adorable dogs, “Dolly,” Candace Bushnell and Urban Bush Women.",
+   "url": "https://www.nytimes.com/2027/01/01/arts/fun-things-to-do-nyc-january.html",
+   "time": "2027-01-01T10:01:24+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01cul-nyc-to-do-january-lhbf/01cul-nyc-to-do-january-lhbf-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "kulttuuri",
+   "source": "NYT",
+   "title": "Geese on the Grammys, Psyop Accusations and the Perils of Being Cool",
+   "summary": "The breakout rock band",
+   "url": "https://www.nytimes.com/2027/01/01/arts/music/geese-popcast-interview-cameron-winter-grammys.html",
+   "time": "2027-01-01T10:01:08+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/geese-promo-hkfg/geese-promo-hkfg-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "kulttuuri",
+   "source": "NYT",
+   "title": "8 Things Our Critics Are Looking Forward to in 2027",
+   "summary": "Greta Gerwig takes on C.S. Lewis, the Brooklyn Museum opens a new permanent gallery and the Wooster Group plans a trip for the audience.",
+   "url": "https://www.nytimes.com/2027/01/01/arts/tv-movie-art-picks-2027.html",
+   "time": "2027-01-01T10:00:50+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
+   "summary": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every thre…",
+   "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+   "time": "2027-01-01T10:00:45+00:00",
+   "image": "https://i.guim.co.uk/img/media/9a1032f77799cc6ce031ba41b4d6dc0c4f2d9d8d/111_44_581_465/master/581.jpg?width=460&quality=85&auto=format&fit=max&s=6e48a0b77c8500f37752def14642fc41"
+  },
+  {
+   "topic": "talous",
+   "source": "NYT",
+   "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+   "summary": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+   "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+   "time": "2027-01-01T10:00:44+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "NYT",
+   "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+   "summary": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.",
+   "url": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+   "time": "2027-01-01T10:00:40+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+   "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+   "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+   "time": "2027-01-01T10:00:38+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "NYT",
+   "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+   "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+   "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+   "time": "2027-01-01T10:00:24+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+   "summary": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, …",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
+   "time": "2027-01-01T10:00:17+00:00",
+   "image": "https://i.guim.co.uk/img/media/be83d79b095051072e72deb9091ecb4fcd226736/333_0_3333_2668/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=078191bf29ede7678f5bc95bb352ec16"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+   "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshapi…",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "time": "2027-01-01T10:00:15+00:00",
+   "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=460&quality=85&auto=format&fit=max&s=76b138fe16ed0e7bb5fba021be55f635"
+  },
+  {
+   "topic": "urheilu",
+   "source": "BBC",
+   "title": "England face Ireland, France and Italy in World Cup warm-ups",
+   "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T10:00:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2c1/live/69c42740-05bc-11f2-86e8-45d32d4a2c92.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Jättiselvitys: Tässä 7 eri pientuulivoimalaa, jotka voi asentaa pihalle tai katolle – Asiantuntijat kertovat, mitä pitää ottaa huomioon",
+   "summary": "Selvitimme, mitä omaan kotiin hankittavista pienistä tuulivoimaloista tarvitsee tietää ja mitä kannattaa ottaa huomioon hankintaa suunnitellessa. Jutussa esittelemme myös seitsemän erilaista pientuotantoon tarkoitettua t…",
+   "url": "https://www.kauppalehti.fi/uutiset/a/b6832886-0702-455e-838b-d6d17b278bc3?utm_source=rss",
+   "time": "2027-01-01T10:00:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+   "summary": "Chart-topping band announce death of multi-instrumentalist and lyricist from a stroke, and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who …",
+   "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+   "time": "2027-01-01T09:59:43+00:00",
+   "image": "https://i.guim.co.uk/img/media/57426d982c6651b0a9e997652107da4e5cd1832a/207_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=b8d5375447b4e398e671381cb41559c8"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+   "summary": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+   "time": "2027-01-01T09:59:03+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00int-Israel-protests-01-bwfc/00int-Israel-protests-01-bwfc-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Independent",
+   "title": "MAGA cares more about guns and immigration than the cost of living: poll",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRklxODNFMGpKUUhDbjk1SzFTSUE1d053NVBPQTNHcUM0NXN3WHRmenF5Y2VJTEJEb1RrUUhHVG9sYklVYjN0TTI4SjJHOEpJZGFpLXYyWG1WNEowajZfaW9rMlZMUTRib1Rlako5eDQzakFacFdmSjVIQXQ3SzV3cU1NTFo5YzJjUFIwRUExdXRneWp4UXl3Zm9Fekh4NE9peHMyNlREU0w5WXViNnp3SmNMY1pqU09Pbm9B?oc=5",
+   "time": "2027-01-01T09:59:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Independent",
+   "title": "‘It’s only going to get worse’: Britain heading for a climate crisis in 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWNzRUFWenhWTHlKdjRWQVo4bXF6TzNOZHRibW9ubDNjVnZ4cTN1blcteHRNZENnekk4bmFYOERjZFdxWjRtTTVrMEJDc2l3V0FadzIxV2VMdGd3SzY1ZjJPOGZYeUF6b1doMFdxZWgtRlhBWWY2NmdIdEJiQklKTVJPcVdURW4wN05qVDRoajM4RnE4SDRkRy11LVFEaGFFVkp2dw?oc=5",
+   "time": "2027-01-01T09:58:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "New Year protests erupt in Berlin over house evictions",
+   "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "time": "2027-01-01T09:57:56+00:00",
    "image": ""
   },
   {
@@ -143,58 +711,67 @@
    "image": ""
   },
   {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Uusivuosi | Stubb pitää uuden­vuoden­puheensa, katso suoraa lähetystä kello 12",
-   "summary": "HS näyttää Ylen lähetystä tasavallan presidentin uudenvuodenpuheesta.",
-   "url": "https://www.hs.fi/politiikka/art-2000012494358.html",
-   "time": "2027-01-01T09:50:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/ffdf36d35b7f07f4bbff37cb08d30878/normal/1440.jpg"
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
+   "summary": "Deluge of rain followed by settling of snow on track Attendance of 46,000 had previously been announced The New Year’s Day meeting at Cheltenham has been abandoned due to waterlogging. In a cruel twist of fate – the cour…",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
+   "time": "2027-01-01T09:50:43+00:00",
+   "image": "https://i.guim.co.uk/img/media/f772d8114cd4bd16b18b8646e0fa4d40f5453561/613_0_4161_3330/master/4161.jpg?width=460&quality=85&auto=format&fit=max&s=de7b60a86a18dacd369daf211eac1564"
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Mies ampui 9-vuotiaan naapurintytön Unkarissa – poliisi tutkii rasistista motiivia",
-   "summary": "Tytön perhe oli ilmoittanut poliisille miehen epäillyistä rasistista julkaisuista.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012513427.html",
-   "time": "2027-01-01T09:45:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/0ccd67f28bb07ebea71cf2bc919ca941/normal/1440.jpg"
+   "topic": "urheilu",
+   "source": "BBC",
+   "title": "The surprise contenders in Europe's top leagues",
+   "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T09:50:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Hurja tieto rakettien aiheuttamista silmävammoista",
-   "summary": "Silmävammoja on HUSin alueella tullut tietoon jo kymmenen.",
-   "url": "https://www.is.fi/kotimaa/art-2000012513378.html",
-   "time": "2027-01-01T09:45:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/cfb38773fc2ff1cb83cbfcaa9e8ccf05/normal/1440.jpg"
+   "topic": "energia",
+   "source": "Guardian",
+   "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
+   "summary": "Dozens missing after Himalayan avalanche kills at least 30. Plus, a powerful storm batters California At least 30 people have died and dozens more remain missing after an avalanche struck Gund Gul Sheikh village in the r…",
+   "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+   "time": "2027-01-01T09:47:06+00:00",
+   "image": "https://i.guim.co.uk/img/media/31e61069c0144854720dbbcc582cf5667c13e79d/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=cebba4c11658a9c5f8d8245876dca9f8"
   },
   {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Teknologia | Tekoäly on Suomelle historiallinen mahdollisuus",
-   "summary": "Tekoälyyn liittyvät riskit on otettava vakavasti, mutta ne eivät saa estää uusien mahdollisuuksien hyödyntämistä.",
-   "url": "https://www.hs.fi/mielipide/art-2000012352952.html",
-   "time": "2027-01-01T09:45:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+   "topic": "talous",
+   "source": "Independent",
+   "title": "Revealed: Shareholder in Israeli oil firm drilling with UK in Falklands has financed West Bank settlements",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "time": "2027-01-01T09:44:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWW1JZkNlYkVCb0N6XzJqd1hmeWtzTWZRVFNteWpncml1RTZ5ajZzNnQxUkRTUWJ3ZmhZNzdiT3hqemhnb1E1VW0xZ09tdmh5YW9JTkE5eDJ5OENVSUN3ZzhUV1p5TVI0XzZFU3V2ZXJ3NmxsQVdnOS1OdzlTampJYXRWNzdueTEtcWg0ZjF6N294NXJnWDRRMF85UDBxdDd4T1ZvRjJnTkNiMXNnYWc?oc=5",
+   "time": "2027-01-01T09:47:00+00:00",
    "image": ""
   },
   {
-   "topic": "kotimaa",
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "time": "2027-01-01T09:44:11+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
    "source": "Ilta-Sanomat",
-   "title": "Kanadan MM-kisahotellin ”lihamössö” haukuttiin pystyyn – Nuorten Leijonien puolustajalta suorat sanat",
+   "title": "Nuorista Leijonista suorat sanat Ruotsin ”vauvasuista”",
    "summary": "Veeti Ruotsalainen ihmettelee, miten ruotsalaisille ei kelpaa ihan tavallinen ruoka.",
    "url": "https://www.is.fi/jaakiekko/art-2000012513267.html",
    "time": "2027-01-01T09:42:00+00:00",
    "image": "https://images.sanoma-sndp.fi/6bb420da070eaf6833398694eea537b7/normal/1440.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "BBC",
+   "title": "Is this really a 'weak ATP era'?",
+   "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-01T09:41:17+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c01/live/f2401e20-feb5-11f1-83aa-1be806eb3ef7.jpg"
   },
   {
    "topic": "politiikka",
@@ -206,24 +783,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "College sports",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSTVmVF9lbm9YLWNlRWlMU3hCTEYtNGg5X2xxZm5JLTlMSkkwS2JweXFTdDRzRnRLaVhtaG12OHhjR3hwdGVpTno2RzIwQQ?oc=5",
-   "time": "2027-01-01T09:40:13+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Hoitovirheet | Lääkäri teki vakavan hoito­virheen, josta hän on ikuisesti pahoillaan",
-   "summary": "Pieni inhimillinen virhe muutti potilaan loppuelämän. Voinko jatkaa enää työssäni, lääkäri mietti. Alanvaihto olisi kuitenkin ollut pakenemista.",
-   "url": "https://www.hs.fi/suomi/art-2000011829832.html",
-   "time": "2027-01-01T09:39:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/44d3b2eca1fae6f9a2261f9760ac31b4/normal/1440.jpg"
-  },
-  {
    "topic": "tekoaly",
    "source": "Independent",
    "title": "Trump is opening the door to a Chinese invasion of Taiwan",
@@ -233,39 +792,12 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Crime",
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Russia kills six in violation of ceasefire, Ukraine says",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nNV9HSjd2YV9uVDgwYmYzWUZES2p3SGFWeFBQNFlxVEViNHU0MndFbUp3cTR1REJCMS1DT21sVW9sUQ?oc=5",
-   "time": "2027-01-01T09:38:14+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "New York",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rcktUOGcwZkc4MnZkNHpWdFZsRzBQeDVSVXNiRzBqblc5eWdvTWV4bWxDaUN0aDZva3VtSzdxMjlmRVpCTUE?oc=5",
-   "time": "2027-01-01T09:38:13+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Texas",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10bnA2UDhzd2JCUU9oNUNpSDhhSlhZcmUwYko1ckxUeHA0NjZ5TE55Q0VVSURBc1NOVmd1YVJNRG5PQQ?oc=5",
-   "time": "2027-01-01T09:38:13+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "time": "2027-01-01T09:38:13+00:00",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+   "time": "2027-01-01T09:38:02+00:00",
    "image": ""
   },
   {
@@ -276,69 +808,6 @@
    "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss",
    "time": "2027-01-01T09:36:22+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3828/live/cffc6b80-05c1-11f2-a0fd-d55129ceb920.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "BBC",
-   "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
-   "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
-   "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T09:32:49+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a95/live/f7193230-05c0-11f2-a0fd-d55129ceb920.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Suora lähetys kello 12: Stubb pitää uudenvuodenpuheensa",
-   "summary": "Puheen voi odottaa sisältävän ainakin ulko- ja turvallisuuspolitiikkaan liittyviä huomioita.",
-   "url": "https://www.is.fi/politiikka/art-2000012512968.html",
-   "time": "2027-01-01T09:32:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/f83f642fb36d1760ed3288afc1f43ada/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "­Uudessa­kaupungissa kateissa ollut teinipoika on löytynyt",
-   "summary": "Poika löytyi hyväkuntoisena. Poliisi kiittää saamistaan vihjeistä.",
-   "url": "https://www.is.fi/kotimaa/art-2000012513270.html",
-   "time": "2027-01-01T09:30:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
-   "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can mail Michael Much like myself opening a full-size Toblerone , Dominic Calvert-Lewin has entered some sort of “flow state”, w…",
-   "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-   "time": "2027-01-01T09:29:35+00:00",
-   "image": "https://i.guim.co.uk/img/media/67be5dcae6a5e4aa4acec0d2a248377b671f175e/682_0_6055_4845/master/6055.jpg?width=460&quality=85&auto=format&fit=max&s=767398800a4e93e1b0497f3b0d7876aa"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Jasmi Joensuulta huippuveto! Myös Johanna Matintalo kovassa iskussa",
-   "summary": "Tour de Ski alkaa Ranskan Les Roussesissa. IS seuraa.",
-   "url": "https://www.is.fi/maastohiihto/art-2000012513358.html",
-   "time": "2027-01-01T09:29:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/44bc32968deb4034e5a56bcb9a4a0101/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Liikejuridiikka | Suomalaiseen huippu­asian­ajo­toimistoon tehtiin tieto­murto",
-   "summary": "Evershedsin asiakkaina on ollut muun muassa pörssiyhtiöitä. Suomessa on raportoitu viime viikkoina satoja tieto­turva­loukkauksia.",
-   "url": "https://www.hs.fi/visio/art-2000012512949.html",
-   "time": "2027-01-01T09:29:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "BBC",
-   "title": "Energy bills rise for millions as higher prices kick in",
-   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T09:24:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
   },
   {
    "topic": "kulttuuri",
@@ -377,7 +846,25 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg"
   },
   {
-   "topic": "energia",
+   "topic": "talous",
+   "source": "AP",
+   "title": "Senators take on the Capitals after Giroux’s 2-goal performance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWRmXzFfOGlJMjJieWtnVVh2NEdTT3FILWptWkpVaUd4ci1JTVVOZV9tWEMyY1FTWTJodnB2bjVvMmFKN1l4V2xIbWtScjlGQjlOUkZUbWhsejZBWkluZXJzcXU0MThLRlZrWmhCMEg1SFhhUHpENGh5d3lzbUk5UU9jMUtmOVhtZmtXMUp0NjQzbVRIb3I0TEl3QnBBdzJ4S3c4WmgzWFFCbXdsR1ZQN2dFRTMtMlc1ZW9RMlgxREtYMUVGQ2RCQQ?oc=5",
+   "time": "2027-01-01T09:10:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Red Wings and Oilers hit the ice for non-conference matchup",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0prVmFsZjZEYmJua3VOZFBGRk9XdENPdGhuSF9Cdm9wVnFvRGtjWnpQZlBMVjNFQzIyZEItbjgzQ1FFc0dzZWxObVFuX1JaLV80anJTb1ZmenZ0VWhJSWtfMkxnSXl6UGh3QU1TUlF2ZENTbjlTdHVxaERMOWEwWDFIR25lM280YXpvNWk5X2kwTDZNalJ2LQ?oc=5",
+   "time": "2027-01-01T09:10:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "tekoaly",
    "source": "Reuters",
    "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
    "summary": "",
@@ -387,20 +874,11 @@
   },
   {
    "topic": "urheilu",
-   "source": "AP",
-   "title": "College football | Latest News & Updates",
+   "source": "Independent",
+   "title": "Tadej Pogacar’s long absence paves the way for fascinating new era",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-   "time": "2027-01-01T09:08:01+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "Women’s college basketball",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzZ2ZYNFdBalV2VzdCaUhOS2Y1RXRzQjRmTmpRcmltVjJxOUdaVmtXUm5QSUx3ckJCcm11Z2NRdUljRVpvQmlRNF9QMUlRTHBBTDRFXzNvMDNGUEFZ?oc=5",
-   "time": "2027-01-01T09:08:01+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDdqTUJ2enFrQ0RpcHVLSzNpNXBhLWozTHVrTEltSVpab0pWcXQ0WVV1YVExcUp6VHlfUmJfcjJrMGtxSzRRRUJzeXJTazNXSmpzNGMwZXFWMURoVWkxZlJvMjIwRUZ0NUUyUk9OeFlNSzdaNE90TGxuUVU5aVkwbGtBTWRoN0c5b0xySUVBaUhESlEwdGVLaW1PaDhDNy1DMTlFdnVB?oc=5",
+   "time": "2027-01-01T09:06:00+00:00",
    "image": ""
   },
   {
@@ -458,15 +936,6 @@
    "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=460&quality=85&auto=format&fit=max&s=f113c3b817487389b1ec9a50acfbce20"
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
-   "summary": "Court disclosures made as part of long-running dispute between vet brand and payment processing startup it had acquired A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-po…",
-   "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
-   "time": "2027-01-01T09:00:15+00:00",
-   "image": "https://i.guim.co.uk/img/media/7db7725f9c1a6c9f138d4759c5ab69fcbcaaf14a/499_0_5018_4016/master/5018.jpg?width=460&quality=85&auto=format&fit=max&s=65d8b08e7fec8824c375d3d0a76dfd88"
-  },
-  {
    "topic": "urheilu",
    "source": "Guardian",
    "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
@@ -474,15 +943,6 @@
    "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
    "time": "2027-01-01T09:00:15+00:00",
    "image": "https://i.guim.co.uk/img/media/b37c4216a5da2ba5d2b0e16578b58d4cbd3a1285/0_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=eecb58c8482ff4d89f322dd63081288e"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Työmarkkinat | Vuonna 2027 kannattaa harjoitella, miten olla pidetty ihminen",
-   "summary": "Jos vain selviämme alkavasta vuodesta hengissä, saatamme pitää toisistamme enemmän.",
-   "url": "https://www.hs.fi/visio/art-2000012509385.html",
-   "time": "2027-01-01T09:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/205aea68d9c84beadbba76b2d1aafa2f/normal/1440.jpg"
   },
   {
    "topic": "talous",
@@ -503,6 +963,15 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg"
   },
   {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Storm Eric to bring heavy rain and snow on New Year’s Day amid weather warnings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemJRc09kVldscjk1dFFWcXBtakVMMnJCbDBFRUxHd0pXTWlka0w3UF84Q3ltY1l5a1hwRDBwYkpmQUY5aEs0N1FtTG1UTXdCaVRLWEVoOEtuUXFIQmRZU2Q2MkFMNlkyVjJkbHd5OHAxb0V2ZF90OTBCRFlTblBMVWFCTThoYWxUNng0Y1JvX01QblFzT3d1OEFJZ3RDVDhDMkZsaEFn?oc=5",
+   "time": "2027-01-01T08:58:00+00:00",
+   "image": ""
+  },
+  {
    "topic": "politiikka",
    "source": "NYT",
    "title": "New Year’s 2027: Celebrations Around the World",
@@ -510,15 +979,6 @@
    "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
    "time": "2027-01-01T08:55:18+00:00",
    "image": "https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "BBC",
-   "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-   "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T08:54:41+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6dbe/live/43618b70-fdff-11f1-b16b-6d56b4275ee4.jpg"
   },
   {
    "topic": "kotimaa",
@@ -530,42 +990,6 @@
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "BBC",
-   "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
-   "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T08:50:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Tour de Ski | Vain yksi suomalaismies jatkoon sprintissä, Emil Liekari antoi palaa suksista",
-   "summary": "Emil Liekarin Tour de Ski alkoi kauhealla tavalla, kun suksi ei toiminut alamäessä lainkaan.",
-   "url": "https://www.hs.fi/urheilu/art-2000012513443.html",
-   "time": "2027-01-01T08:48:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/208476595db0564a1430999ccadd01b0/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "BBC",
-   "title": "The rising cost of running - are marathons worth it?",
-   "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
-   "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T08:45:41+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8117/live/f2038b00-f3d8-11f1-a11e-7d1d67700488.png"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
-   "summary": "Snow expected in parts of Wales, Midlands and southern England, with ice warnings covering much of Scotland Weather warnings are in place across parts of the UK as Storm Eric is forecast to bring heavy rain, strong winds…",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-   "time": "2027-01-01T08:45:36+00:00",
-   "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=460&quality=85&auto=format&fit=max&s=15388a8b46fe1476f86ae9c2ca432dcc"
-  },
-  {
    "topic": "politiikka",
    "source": "Al Jazeera",
    "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
@@ -575,7 +999,7 @@
    "image": ""
   },
   {
-   "topic": "talous",
+   "topic": "tekoaly",
    "source": "Independent",
    "title": "Seven reasons Britain is in better shape for 2027 than you think",
    "summary": "",
@@ -640,37 +1064,10 @@
   {
    "topic": "urheilu",
    "source": "Yle",
-   "title": "Jasmi Joensuu ja Johanna Matintalo molemmat välieriin – seuraamme Tour de Skin sprinttikisaa",
+   "title": "Maja Dahlqvist ja Johannes Hösflot Kläbo voittoihin, Johanna Matintalo ja Jasmi Joensuu jäivät välieriin – seuraamme Tour de Skin sprinttikisaa",
    "summary": "Maastohiihdon perinteinen Tour de Ski alkaa ensimmäistä kertaa historiassa Ranskasta. Yle seuraa avausetapin tapahtumia tässä artikkelissa.",
    "url": "https://yle.fi/a/74-20264748?origin=rss",
    "time": "2027-01-01T08:29:03+02:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "BBC",
-   "title": "Can growing Dragons lose tag as Wales' bottom team?",
-   "summary": "Dragons aim to keep hitting milestones in their progress under Filo Tiatia in the United Rugby Championship (URC).",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cklyynjd2en6o?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T08:28:48+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00bf/live/0d6bf1a0-0466-11f2-bf77-69cfcc2b6d8b.jpg"
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "NYT",
-   "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
-   "summary": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
-   "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-   "time": "2027-01-01T08:26:16+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Yle",
-   "title": "Emma Nuutinen teki avausmaalin, kun Seattle voitti PWHL:ssä New York Sirensin",
-   "summary": "Seattle voitti New Yorkin maalein 6–2. Minnesota voitti Hamiltonin 2–1.",
-   "url": "https://yle.fi/a/74-20264746?origin=rss",
-   "time": "2027-01-01T08:25:06+02:00",
    "image": ""
   },
   {
@@ -683,6 +1080,15 @@
    "image": ""
   },
   {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Forget resolutions – here’s why you should make New Year’s intentions instead",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkFEN2t3Q3hmX25wbXk1TnZ1Z2MwWXo4OEZLVEJka1ZqNzFqZjVOUmhFbkY2OGZFWUh1U1hXbml1YzZjU0JrVU9WTTRMbDN1ZW9CQjRRZ2UwX1JmRmM3UzRlUUdCWjktaTg1WXB6dlRVd25xdG9lZ2p1c1E3SGZrZndyR1dsMHoyTzNISDhXNWFOeHF6MmNzV0hjWjBzRUZNdzVDbC1BV0VnQ1VEcm1OV2dkYno?oc=5",
+   "time": "2027-01-01T08:16:00+00:00",
+   "image": ""
+  },
+  {
    "topic": "politiikka",
    "source": "Al Jazeera",
    "title": "From Havana: Cuba on edge amid fears of another US attack",
@@ -692,48 +1098,12 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "South Africa and Nigeria usher in New Year with fireworks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tSW00NWQyUUJENWgxRl82cG9iX1RMV0FaeWNMa2lZa19IcTkxamRrN3JyaDkzeDd3ZUQ0MjJTQWozaFJKY055cDN1TWRabU5CbFd5QnhEWDdMZTNlSlJwZGZTLWdMMHM?oc=5",
-   "time": "2027-01-01T08:12:39+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "North Koreans mark New Year with dancing and fireworks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12anYzZFA5UUpiRjBQZlBYRy1JV1F2N0N0VjdvMm41bUM2SndldlNJd3NrNF9yYkNlQXA2UHMtbDhXcTh5eTZZb0Q1Yk9WX1pUWlBNU01xMmVoY2dDQ3ZZaW15dHhFdlE?oc=5",
-   "time": "2027-01-01T08:12:38+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "AP",
    "title": "Global markets are closed, set to reopen next week for the new year",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
    "time": "2027-01-01T08:11:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Iran to host foreign ministers of five nations for regional security talks",
-   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-   "time": "2027-01-01T08:07:19+00:00",
-   "image": ""
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
-   "time": "2027-01-01T08:06:14+00:00",
    "image": ""
   },
   {
@@ -755,13 +1125,13 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
-   "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as …",
-   "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
-   "time": "2027-01-01T08:00:14+00:00",
-   "image": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=460&quality=85&auto=format&fit=max&s=223b8d66230cbb8a02f38d6695896dfe"
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
+   "time": "2027-01-01T08:01:25+00:00",
+   "image": ""
   },
   {
    "topic": "energia",
@@ -773,15 +1143,6 @@
    "image": "https://i.guim.co.uk/img/media/19ef84218ab17a52208072f2d818b411ab492be9/210_0_4361_3489/master/4361.jpg?width=460&quality=85&auto=format&fit=max&s=29f011b7537878a062ef043e0d1a3eec"
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-   "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. H…",
-   "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-   "time": "2027-01-01T08:00:13+00:00",
-   "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=460&quality=85&auto=format&fit=max&s=aee3481bf3a9f0e4b9f412809a516f47"
-  },
-  {
    "topic": "talous",
    "source": "Reuters",
    "title": "World welcomes 2027 with fireworks and hopes for peace",
@@ -789,15 +1150,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
    "time": "2027-01-01T07:58:53+00:00",
    "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "BBC",
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T07:50:49+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
   },
   {
    "topic": "urheilu",
@@ -809,75 +1161,12 @@
    "image": "https://i.guim.co.uk/img/media/8578f90adb7b24d5c847d361c120b36acf87c3d6/327_0_1704_1363/master/1704.jpg?width=460&quality=85&auto=format&fit=max&s=32e9a6da554f6e831a1250c647b464e4"
   },
   {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "Suomen NHL-vahdin vati meni nurin – video leviää: ”Tällaista ei näe joka päivä”",
-   "summary": "Vuodenvaihteen NHL-kierroksella tunteet kuumenivat.",
-   "url": "https://www.is.fi/nhl/art-2000012513354.html",
-   "time": "2027-01-01T07:50:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/044289836aa09017b9dfeb74844d24d9/normal/1440.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
-   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth Get our breaking news email , free app or daily news podcast An urgent police operation is under way to find a…",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-   "time": "2027-01-01T07:48:50+00:00",
-   "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=460&quality=85&auto=format&fit=max&s=ab2f4e9b2127137402649a193b3e9aea"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Russia kills six in violation of ceasefire, Ukraine says",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-   "time": "2027-01-01T07:47:45+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Yle",
-   "title": "Miro Heiskanen nappasi kaksi syöttöpistettä, kun Dallas taipui kotonaan New York Rangersille",
-   "summary": "Montreal voitti Tampa Bay Lightningin. Tampa Bayn päävalmentaja kommentoi Nikita Kutšerovin tilannetta.",
-   "url": "https://yle.fi/a/74-20264742?origin=rss",
-   "time": "2027-01-01T07:46:18+02:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "Reuters",
    "title": "Reuters Misinformation Monitor",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQdFplSWJlekluVTV2dHFvMUhRUjlKTmNlTDhXMVA1NkQya1l0RkRfcTg2X3dvdk1BRXFYNmdSR2NMZVlBcVlUcU45ZnVKTTMwdnB6M2VwOWRWTnNqdHgtZTUxb051bmNXWXBMMmFrV2E1bU9JYVJGaUVFSkI5OWtyWmhoeE1IOTdoUFZpamg5QjJPTmxBN0w4dVB5RGVpaXdiYTJsRUVmZUk4QUUwNnI2N0ZTMzBUYzY3Um9MaWxSODhTdmN1YjlUa2wzaWotWTFCREJfNW9tVzhjSTBscjF1MjBSSXlvVDdSeXd6eXNEc1BlcmtVZkpKeV9xUGVlY05nbXhoMmFUZDVDaDFZTHhfS09KYktlOXRGdFB3Y3BaSkcxNThJUzRnVDdBWUg2RTVMd29MdVVsZ2lLWWRFY2JsbXh3?oc=5",
    "time": "2027-01-01T07:44:11+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "BBC",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-01T07:43:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
-   "time": "2027-01-01T07:41:43+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Havana residents hope for peace as New Year arrives in Cuba",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iME5fXzl0NERwOFdTWWx6MHpWWm5GS3gyRXBxR0ZBS1FnNjhBS2ZreFNPMEtHT3o5Sm9WTG9uZzA1NEhHOGg2a19STEFuYl84VWx3cm1SZHkzcUZHZUJhb3ljWjB4cVE?oc=5",
-   "time": "2027-01-01T07:41:15+00:00",
    "image": ""
   },
   {
@@ -917,15 +1206,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-   "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
-   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-   "time": "2027-01-01T07:19:03+00:00",
-   "image": ""
-  },
-  {
    "topic": "energia",
    "source": "BBC",
    "title": "Trust hopes to return wild beavers to county in 2027",
@@ -936,47 +1216,11 @@
   },
   {
    "topic": "talous",
-   "source": "Reuters",
-   "title": "Mitsui O.s.k. Lines, Ltd (9104.T) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00aUVCdnFOaXBFYWZ2dm1qTDBNbjhjOGlxQzZXU0tlT3dHMkhUYnVpZ2lxdF9haFdpMDJYU09LcFVvTVVaY283bnhsUE5pRXVOang4Yy1uRThSY1hwbnc?oc=5",
-   "time": "2027-01-01T07:10:51+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Yle",
-   "title": "Analyysi: Vihainen Trump, sodan laajeneminen Euroopassa – vuosi 2027 voi olla hirmuinen",
-   "summary": "Asiantuntijat arvioivat alkavaan vuoteen liittyvän paljon riskejä, toteaa ulkomaantoimittaja Esko Varho.",
-   "url": "https://yle.fi/a/74-20263641?origin=rss",
-   "time": "2027-01-01T07:06:59+02:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
    "source": "AP",
-   "title": "Golden State and Brooklyn square off for non-conference showdown",
+   "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUldOTW10UlJyS1k0SjFreUZ5TGlrREFPRU9CS0czYWhKSlROWUNHbkpLMm04OVZNY0l1WFZMa29nXzI4X1RTQlNIR1RKQ01JRTRaTlhVZTN0c2pEQ2dVaDM1NXJ6d09mS3o1empzN2hraDc3dk9RMWUydUVETVNGbElrM21CeEs5R3JKQ0VvSlBhZ3JnY3FpNk9VMnRXZjhVUFlvUUFFcHIxR0RiTk5TckxUZXVlQTFUdUlUb0FRTjR2dWd2TU9UTWQybWRJLVZOaTVkN2FVYw?oc=5",
-   "time": "2027-01-01T07:03:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Sacramento faces Phoenix, seeks to end 6-game skid",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeGF2dFZ1ZTltVHlJS2lhakdKclhFdkpHZ2YzMmJqUklJcHRSZGdnV2NmaWlOZnUtbGxLb1BhRmNndnZqRVNlYmpudThmcEtidngwMzk1NUF2dE5ZR3NLaE1tWlVFNksxdEcwdXR6c0RkSzhqcGlCbWlrejhuNXlZWDZxY2Z4cjFxaWNEZmVmVWlUSEV2cEZERHdXb1ZfenZfbEkyb29RMlVFVXRuZVVrXzFxWQ?oc=5",
-   "time": "2027-01-01T07:03:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Pistons play the Magic on 3-game win streak",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb1JWZjIwMDlRcDlUWm5TcmdDWGtpM2Fid1VpT3plTlBFRUFsd3htRDRvY09RTV95MGtkOXQ5VklSUDM1emJ4V3JiVE5hUzhET0dsdXFtc0VaRHo2dlN0aUVBN0V3X3lMMU5RZEV0VUFBSkh1MzQ4cmJ5TEcwVlQ0YTBxeG5mQWFmSmNuT2FnOWdleTF6QzdmWFFuX2dZQTdpS3Qzbw?oc=5",
-   "time": "2027-01-01T07:03:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+   "time": "2027-01-01T07:13:00+00:00",
    "image": ""
   },
   {
@@ -998,24 +1242,6 @@
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Alarming survey shows huge number of British drivers don’t use speedometers",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT3hmQzZRZW5yV1Q3QmFVRm1meVg2NXZuSEdYMWU4MjNKRU9nTXFQZHB3UkFxdC1qcko4UHNKVEhHd1FTQTdKOHNjdXQ5T05pd2doejQ1WW1wU0dqSzN1NXpyTWNHWjgxOTJTOC1HOFFNOHBYYllxTWhjV0JsMTg4djFWR3UxMWFXX3Y3RmRiNEs5c1dvVi1ZdFRZWWI?oc=5",
-   "time": "2027-01-01T07:03:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Survivors of Swiss New Year bar fire struggle to heal one year on",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
-   "time": "2027-01-01T07:01:39+00:00",
-   "image": ""
-  },
-  {
    "topic": "energia",
    "source": "Guardian",
    "title": "Could we fix the climate crisis by 2050? This is what it would take",
@@ -1025,48 +1251,12 @@
    "image": "https://i.guim.co.uk/img/media/bd35f9fa173c12e2f1397009de9cd342ddeb7049/1911_0_5670_4536/master/5670.jpg?width=460&quality=85&auto=format&fit=max&s=8cd6092b25476c6c3af130c759ca2e55"
   },
   {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Levillä keskihinta noussut vuodesta 2017 jopa 58% – Selvitimme Lapin-mökkien vuokratason",
-   "summary": "Lapin majoitusten hinnat ovat kallistuneet kasvavan kysynnän seurauksena. Monissa kohteissa keskimääräisten varausten arvot ovat nousseet kymmeniä prosentteja vuodesta 2017. Yhdessä suositussa kohteessa keskihinta on jop…",
-   "url": "https://www.kauppalehti.fi/uutiset/a/022bb9c0-bc9b-43ed-a3e6-3bdaa434c8e8?utm_source=rss",
-   "time": "2027-01-01T07:00:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "tekoaly",
    "source": "Independent",
    "title": "The year 1927 holds some important clues about what to expect in 2027 (and it’s not all bad)",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGtRWGVkeHppTEhCQWpMNjREcmpsdmxFREVyM0R6ZnlfREtoZTh2d1JGZjc3cmxkX1hrT25DMVFtQi1XLTBTZm5UOVI1UlhVd1MxaWJtLTlYWmhhaVdYUnJDTnZldnRhTkhfUm4yNTdUWE1UTnlFaGlidTk0X3dpMlc4S090b0lfUU9FZUxrTkI?oc=5",
    "time": "2027-01-01T06:58:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "TV host Andy Cohen announces engagement ahead of New Year’s Eve special",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQkRnZUc0di1PUjRtOHNCVmlKZ3NiZDdQYnFQTUFCSjlNWVdFWUZfY0F1MjNwNWpRUGQ2RlVwS3FMOFRKRWoxOVNXeHNtVDRYMW55MWJ5dnlXUVJ2bE9zMlBVMHhRc1Aybmd2U1lENWFWYWFuNU9WTFJtWnZJZDlHVmdVYmN1MURlM2hkLXBnTERMMkhTamZfSFpVU09LdVo1bzZKXzg3UHlsTWtEeDZLcllIcnpyeWNQOWQ1NW1fZw?oc=5",
-   "time": "2027-01-01T06:51:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Wildcats found thriving in English countryside for first time in a century",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLVVZUzFMc3NiZnNVV0FDSzdsem05OTlWNEpwaVZqNV85WWdSc3IzaURqVm5nc1J1S256dUEtaVEyZmVXTVB2Q0tpakhLZmhTQ2JFMUVwWW1fdjFsV01wUGlZTmFfc2pTYUFWM3JsU3ZBaVBSTFR4UW16NHA4NDZoNkNqVmZJNHQzaFJ0UUkxX0I0MVo2bGFTOG1wVWU0d3Z3OVVneg?oc=5",
-   "time": "2027-01-01T06:49:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Westgate Energy Inc (WGT.V) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Vb3lfMmRQMEFaVnBZTi1ydHRBSXhIQWV3MlpTNnEycWNWd2hvYzBqNnpKTnBqY1BsQ0VrRmVHYXJhNTdSWXlEM2c0bXoxcUpFaVMzbGJYYlRLTV9FRWZJQk9idGdxZw?oc=5",
-   "time": "2027-01-01T06:46:54+00:00",
    "image": ""
   },
   {
@@ -1097,33 +1287,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3351/live/c060e380-f7c1-11f1-8195-9b194497d3ab.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "Slovakian päävalmentaja latasi melkoista tekstiä Nuorista Leijonista",
-   "summary": "Slovakian päävalmentaja ylisti Suomea.",
-   "url": "https://www.is.fi/jaakiekko/art-2000012513202.html",
-   "time": "2027-01-01T06:23:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/894defeb328ce7c8c671da785a0227bc/normal/1440.jpg"
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-   "time": "2027-01-01T06:19:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-   "time": "2027-01-01T06:14:01+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "BBC",
    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -1151,15 +1314,6 @@
    "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=460&quality=85&auto=format&fit=max&s=ade4721b9066639d7684aaaad3e8c188"
   },
   {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Merja Mähkän 3 rahastovinkkiä vuodelle 2027",
-   "summary": "Miten salkkua kannattaa hajauttaa vuonna 2027, jos teknologiaosakkeiden veto yskii? Merja Mähkä kertoo, mihin rahastoihin hän nyt luottaa.",
-   "url": "https://www.kauppalehti.fi/uutiset/a/5c72e1a1-ce3a-455e-a4bf-ec02e816af1e?utm_source=rss",
-   "time": "2027-01-01T06:00:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "Independent",
    "title": "How football’s new era will bring chaos in 2027",
@@ -1180,29 +1334,11 @@
   {
    "topic": "energia",
    "source": "Independent",
-   "title": "New ‘tax’ set to add 20p to every soft drink in 2027",
+   "title": "New ‘stealth tax’ set to add 20p to every soft drink in 2027",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOal94WXhra2JXMWJyUktUbi0wb2l2amZFOVJJTkNsTFlIUXV4UUZDVFdFaUFWcTJKOXpINlVIM2lMSWlfemJOZ1ZVRG5lZlZ2RGdiMUNWcGNud0ZmQ0dRaUJoRWpYbDE1cEFOXzJpZ3B0U1d6Qm5VX3RqR3hBLVNVVDNzSmYtZDBNNUZyUE5EVlZsQ0ZZVmlTaDVDbTYxOXp0Y0tNQ0gybEM3Ym8?oc=5",
    "time": "2027-01-01T06:00:00+00:00",
    "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "GOOXF.PK",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15UGNBOUcxX0ltN3VYXy1USVRRRktiWG92QVljblc4WENPeENLdHhob25NVUZnWndyenhuMEVuTDVhZkJHMjFrTmJHSy10cmh5US1GNWpzU2NLN0NfYnVKY2I5OU9ITHFZSnBWV0x6RF9hdw?oc=5",
-   "time": "2027-01-01T05:16:46+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-   "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-   "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-   "time": "2027-01-01T05:01:05+00:00",
-   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg"
   },
   {
    "topic": "talous",
@@ -1216,8 +1352,8 @@
   {
    "topic": "talous",
    "source": "FT",
-   "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
-   "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
    "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
    "time": "2027-01-01T05:00:19+00:00",
    "image": ""
@@ -1259,24 +1395,6 @@
    "image": "https://i.guim.co.uk/img/media/b443a100505286c503721d8f7713447b8c9f3743/326_0_3249_2601/master/3249.jpg?width=460&quality=85&auto=format&fit=max&s=01f3fa020f71cca0b9ca5f1596fdd869"
   },
   {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "Taiwan’s Lai calls for peace with China and preservation of status quo",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT25rQlpnR2ZRRy03WWZISFRaSmlfZUdGUDZVOXNuVGJ2YktNS280QnNRMVBqbmNwOWNoZXBaX05sb1p6TmxXUHN6UWFKdHJHTWdhSVZBQWp3MnBmdDQtZElEOFctSE0zcC14Z3FSbWdRal9WYkNOLWdNbV9EYmRFcUdYZWFzaE44eVNRUW1tYXB6SGZ3OEZMS3Y2NXNiYU1iZXhLbg?oc=5",
-   "time": "2027-01-01T04:34:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "Tesla Inc (TSLA.O) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVlA5X1VtZkpsMHdqSUN2bm1IWm1lcmFLVjZqaWFMOEd1X2FpRVoxQ05WOUc2VWV0QVZONE5aazJuLWZSTHNNcHlDSHJKcnhtS3dmaUZhU2tGY29JNWc?oc=5",
-   "time": "2027-01-01T04:10:37+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "BBC",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -1292,33 +1410,6 @@
    "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
    "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
    "time": "2027-01-01T03:19:36+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Palestinians in Gaza hope for better living conditions in 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrNXpvQXozU2E3a28tX0ZlYTlDMDRGWFExSno3RGNxaGlhei1lNmRvQjdhQTJoeGQ2bzU4ZkMxbzBmeWJ4ZVZad2Z6MXQweHYxZlFMSHZIbE9TTHlrdEVtVXZoTnpVdXM?oc=5",
-   "time": "2027-01-01T03:08:23+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHlwYkJCNkkxZVVpVklMc193N3hCc2gyclhPd1A4T24yLTJQRkNYNVJVZFVLdzBhMTlWeFMwdjZJVEtHTHo0WldkV1czQ2JHeTh3Zk13Mk9LeTJEV1dnNm9rbWEyX3pRZ3JlUENDMHo1bTFVaG1nQUNYTmYyR2xrbjU3N2M5YlY2Q1poQUotTVRrWUxYUGlpWEc3aGJzMHlKRjUxMTZ0UjZYY2dWV3BRckpwMlVSSzl6?oc=5",
-   "time": "2027-01-01T03:03:44+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "time": "2027-01-01T02:59:49+00:00",
    "image": ""
   },
   {
@@ -1358,15 +1449,6 @@
    "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Mitchell Starc drops fitness hint before must-win Sydney Test against New Zealand",
-   "summary": "Bowler missed MCG Test after injuring his hamstring NZ can win Trans-Tasman trophy for first time in 33 years Mitchell Starc is on track to return for the SCG Test, with the quick hopeful of overcoming a hamstring injury…",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/mitchell-starc-drops-fitness-hint-ahead-of-must-win-sydney-test-against-new-zealand",
-   "time": "2027-01-01T02:27:02+00:00",
-   "image": "https://i.guim.co.uk/img/media/ad3c85982cd48fd032d56f5157ca6040b9c0df62/624_0_4299_3441/master/4299.jpg?width=460&quality=85&auto=format&fit=max&s=949f71ceffb5a7e5a4e81a7bf6c6d2a0"
-  },
-  {
    "topic": "kulttuuri",
    "source": "BBC",
    "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
@@ -1394,15 +1476,6 @@
    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "kulttuuri",
-   "source": "Independent",
-   "title": "Edinburgh crowds ring in new year with spectacular fireworks display",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXV6NFp3bFQzd0IwOGFFOEZ4V196Q2RtTGViZlY1YnJPV2VTMS1fZTY4N1NFbkpXTF9aZ3cwWURGaHUxbjVwRWhzZU1OWEYtM0t1RVI3dmNCbW5pSnhnNklPSmpTSjZBYi1pWUstTlRiRzFyempBTWl6Qi1aMEZoWVR0aThLWXB6dFFDb2pWNGczYUJkVjNCR2JtOXcxOFpzVXJaejFvOGJpaHliQXpncHhn?oc=5",
-   "time": "2027-01-01T01:20:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "Independent",
    "title": "- The Independent",
@@ -1419,15 +1492,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
    "time": "2027-01-01T01:08:55+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-   "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-   "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "time": "2027-01-01T00:21:34+00:00",
-   "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg"
   },
   {
    "topic": "politiikka",
@@ -1466,24 +1530,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "Trump-packed panel approves DC golf course overhaul despite overwhelming opposition",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeWxSVEdOX2F3UGpqWTQyVm1yNm5hOWJGVkVIVjhHaHpKSUhhZHBUV0FEVGtZcms3ZDR4WmFNblllTS15b3UwcjMxUkIzYk5pYXgtdXpGcFNtRjJxb3prankzV1I3dHNEby1QZzJKWUhyZDJ1dlBmU3pacElUTUxWdlZLZzBhVXZSb0Q3V2szbllnNEtSa2ZFUzJvTWppOGRBUzJ1YU1zbC1TR05DN3luZUw0RQ?oc=5",
-   "time": "2026-12-31T23:36:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
-   "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
-   "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-   "time": "2026-12-31T23:33:45+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg"
-  },
-  {
    "topic": "talous",
    "source": "Guardian",
    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
@@ -1520,33 +1566,6 @@
    "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=327c552f39fa9a3831bbb02fd495d7e2"
   },
   {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-   "summary": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
-   "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "time": "2026-12-31T21:10:22+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-mozambique-1-gbtz/31int-mozambique-1-gbtz-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "talous",
-   "source": "NYT",
-   "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-   "summary": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
-   "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-   "time": "2026-12-31T21:08:20+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-08-stock-market-yearend-index/2026-12-08-stock-market-yearend-index-mediumSquareAt3X-v15.png"
-  },
-  {
-   "topic": "talous",
-   "source": "NYT",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "time": "2026-12-31T21:06:10+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg"
-  },
-  {
    "topic": "talous",
    "source": "FT",
    "title": "US stocks post slim gains in worst year since 2022",
@@ -1556,24 +1575,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "time": "2026-12-31T20:51:03+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "NYT",
-   "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
-   "summary": "With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.",
-   "url": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
-   "time": "2026-12-31T20:34:16+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg"
-  },
-  {
    "topic": "talous",
    "source": "FT",
    "title": "Copper surges after Trump imposes new tariff",
@@ -1581,33 +1582,6 @@
    "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
    "time": "2026-12-31T20:31:21+00:00",
    "image": ""
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "NYT",
-   "title": "Meet Eldar Isgandarov, the Breakout Star of ‘The Debut' and ‘Club Kid’",
-   "summary": "In “The Debut” and “Club Kid,” Eldar Isgandarov surprised directors and audiences alike with his off-the-cuff comic sensibility.",
-   "url": "https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html",
-   "time": "2026-12-31T20:03:56+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/cul-eldar-isgandarov-08-wqcz/cul-eldar-isgandarov-08-wqcz-mediumSquareAt3X-v2.jpg"
-  },
-  {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "Deadly California storm fueled by El Niño breaks records and forces rare Los Angeles ‘high risk’ warning",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHdsbmQ1MTFkd0VaQ241MU1rMEJlY3NkTU9kQ01oS0NlZU5CX1MwSVFmaTU1S0dmQmIxamxFcGQzQ2o2SjhZRGJJQ2RjV0V1cHJob1BtN3luQzBxaU9HR1RocFhtSlg1VXhidVZzZjh4TUR3Qjd2LXZkaUtfcWRYRTNxZzF5eW4yblV5aHVJUi10NHFuNlBMMEZ4am1FTmQ0dWc?oc=5",
-   "time": "2026-12-31T20:02:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "NYT",
-   "title": "Tell Us About Your January Reading Challenge",
-   "summary": "Did you read along with us this month? We want to know how it went.",
-   "url": "https://www.nytimes.com/2026/12/31/books/january-reading-challenge-feedback.html",
-   "time": "2026-12-31T19:31:22+00:00",
-   "image": "https://static01.nyt.com/images/2027/01/01/books/01TBR-JanuaryReading-SUBMISSIONS/01TBR-JanuaryReading-SUBMISSIONS-mediumSquareAt3X.jpg"
   },
   {
    "topic": "kulttuuri",
@@ -1626,15 +1600,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
    "time": "2026-12-31T18:09:38+00:00",
    "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=460&quality=85&auto=format&fit=max&s=4a28ef3ca72b5ed4a623d1384c0f2a03"
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "NYT",
-   "title": "Jean Rondeau Is Mapping His Own Path on the Harpsichord",
-   "summary": "Instead of recording an album of works by Louis Couperin, Rondeau assembled an immense 10-disc collection of music by and related to the composer.",
-   "url": "https://www.nytimes.com/2026/12/29/arts/music/jean-rondeau-harpsichord-couperin.html",
-   "time": "2026-12-31T17:19:51+00:00",
-   "image": "https://static01.nyt.com/images/2026/01/03/multimedia/03cul-jean-rondeau-zbjg/03cul-jean-rondeau-zbjg-mediumSquareAt3X.jpg"
   },
   {
    "topic": "kulttuuri",
@@ -1664,24 +1629,6 @@
    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30biz-social-california-wvlf/30biz-social-california-wvlf-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "talous",
-   "source": "NYT",
-   "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-   "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-   "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-   "time": "2026-12-31T16:06:22+00:00",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "NYT",
-   "title": "Marianne Weems Has Died. Her Theater Company Explores Technology.",
-   "summary": "In her work with the Builders Association, she collaborated with designers, scientists and others to explore the effects of tech on human life. She was 66.",
-   "url": "https://www.nytimes.com/2026/12/31/theater/marianne-weems-dead.html",
-   "time": "2026-12-31T16:04:50+00:00",
-   "image": ""
-  },
-  {
    "topic": "tekoaly",
    "source": "Guardian",
    "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
@@ -1689,15 +1636,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
    "time": "2026-12-31T15:45:21+00:00",
    "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=460&quality=85&auto=format&fit=max&s=61176b8abebe878174f48b2cb0a985c0"
-  },
-  {
-   "topic": "energia",
-   "source": "Guardian",
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of…",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "time": "2026-12-31T15:38:06+00:00",
-   "image": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=460&quality=85&auto=format&fit=max&s=134327a2283c1831786aa6a287daaa97"
   },
   {
    "topic": "talous",
@@ -1716,15 +1654,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-31T14:57:33+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg"
-  },
-  {
-   "topic": "energia",
-   "source": "Guardian",
-   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-   "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a …",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-   "time": "2026-12-31T14:49:08+00:00",
-   "image": "https://i.guim.co.uk/img/media/fd474f7b567af7ddd669af253dffb91f8b0e225d/232_0_2560_2047/master/2560.jpg?width=460&quality=85&auto=format&fit=max&s=d5f88cf428fb796ec512afe36ce0c587"
   },
   {
    "topic": "talous",
@@ -1896,24 +1825,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
    "time": "2026-12-31T01:52:39+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "NYT",
-   "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-   "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-   "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-   "time": "2026-12-30T19:02:34+00:00",
-   "image": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "tekoaly",
-   "source": "NYT",
-   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "time": "2026-12-30T18:35:09+00:00",
-   "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg"
   },
   {
    "topic": "tekoaly",
