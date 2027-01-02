@@ -1,6 +1,7 @@
 {
- "updated": "2027-01-02T11:38:04.977708+00:00",
+ "updated": "2027-01-02T12:51:15.029976+00:00",
  "failed": [
+  "Independent/energia: HTTP Error 429: Too Many Requests",
   "market/brent: 'close'"
  ],
  "market": {
@@ -15,25 +16,34 @@
   },
   "diesel": {
    "min": 2.166,
-   "avg": 2.282,
+   "avg": 2.279,
    "n": 15,
    "src": "Polttoaine.net"
   },
   "power": {
-   "v": 12.51,
+   "v": 11.93,
    "min": 5.67,
    "max": 13.91
   },
   "weather": {
-   "t": 3.1,
-   "feels": -1.2,
+   "t": 2.8,
+   "feels": -0.8,
    "code": 3,
-   "wind": 15.5,
-   "min": 1.6,
+   "wind": 10.8,
+   "min": 1.7,
    "max": 3.9
   }
  },
  "items": [
+  {
+   "topic": "politiikka",
+   "source": "Straits Times",
+   "title": "Middle East ports order vessels to leave after Iran threats",
+   "summary": "US-Israeli strikes on Iran risk further disrupting oil and gas supplies from the Gulf.",
+   "url": "https://www.straitstimes.com/world/middle-east/middle-east-ports-order-vessels-to-leave-after-iran-threats",
+   "time": "2027-01-02T20:19:11+08:00",
+   "image": ""
+  },
   {
    "topic": "politiikka",
    "source": "Straits Times",
@@ -80,18 +90,18 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Straits Times",
-   "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
-   "summary": "The attacks targeted Israel, Saudi Arabia, the UAE, Qatar, Bahrain, Kuwait and Jordan.",
-   "url": "https://www.straitstimes.com/world/middle-east/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
-   "time": "2027-01-02T15:51:00+08:00",
+   "topic": "urheilu",
+   "source": "Yle",
+   "title": "Rafael Benitez on Valioliigaseura Ipswichin uusi päävalmentaja",
+   "summary": "Kokeneen päävalmentajan sopimus kestää kesään 2029. Ipswich kohtaa lauantaina Arsenalin.",
+   "url": "https://yle.fi/a/74-20264831?origin=rss",
+   "time": "2027-01-02T13:47:38+02:00",
    "image": ""
   },
   {
    "topic": "kotimaa",
    "source": "Yle",
-   "title": "Presidentti Stubb kehui vantaalaista Adama Bah'ta uudenvuodenpuheessaan: ”Tuntuu hyvältä”",
+   "title": "Vantaalainen abiturientti Adama Bah oli otettu, kun presidentti Stubb mainitsi hänet uudenvuodenpuheessaan",
    "summary": "Yle tavoitti abiturientti Adama Bah'n, jonka nimi nousi esiin tasavallan presidentin pitämässä uudenvuoden puheessa.",
    "url": "https://yle.fi/a/74-20264780?origin=rss",
    "time": "2027-01-02T13:15:15+02:00",
@@ -107,13 +117,121 @@
    "image": ""
   },
   {
+   "topic": "urheilu",
+   "source": "BBC",
+   "title": "Benitez appointed as Ipswich boss",
+   "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-02T12:48:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+   "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+   "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "time": "2027-01-02T12:47:23+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg"
+  },
+  {
    "topic": "kotimaa",
-   "source": "Yle",
-   "title": "Ulkoasiainvaliokunnan puheenjohtaja Koskinen iskuista Iraniin: Suomen esiinnyttävä yhtenäisenä EU:n kanssa",
-   "summary": "Sodan laajeneminen Persianlahdella pitäisi Johannes Koskisen mielestä väistää neuvotteluilla.",
-   "url": "https://yle.fi/a/74-20264828?origin=rss",
-   "time": "2027-01-02T13:12:25+02:00",
+   "source": "Helsingin Sanomat",
+   "title": "HS-analyysi | Trump on luopunut alku­peräisistä tavoitteistaan Iranissa",
+   "summary": "Yhdysvallat ja Israel yrittivät taas tappaa Iranin ylimmät johtajat, mutta onnistumisella ei taida olla kovin paljon väliä, kirjoittaa ulkomaan­toimittaja Tommi Hannula.",
+   "url": "https://www.hs.fi/maailma/art-2000012514571.html",
+   "time": "2027-01-02T12:47:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/bbfe820544a0e5e1d9d45ea706d04736/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Bussi onnettomuudessa Ranualla – kyydissä 57 matkustajaa",
+   "summary": "Pelastuslaitoksen mukaan tällä hetkellä ei ole tiedossa henkilövahinkoja.",
+   "url": "https://www.is.fi/kotimaa/art-2000012514854.html",
+   "time": "2027-01-02T12:44:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/c67c500d6fcffa835506b72e28eb5e2c/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Taksiyrittäjältä riipaiseva ilmoitus – ”Sydäntä särkee jättää nämä asiakkaat palvelematta”",
+   "summary": "”Älkää tappako itseänne työllä, josta ei jää edes elantoa. Maailmassa voi tehdä muutakin kuin pyörittää rattia”, julistaa pohjanmaalainen taksiyrittäjä.",
+   "url": "https://www.is.fi/taloussanomat/art-2000012510067.html",
+   "time": "2027-01-02T12:40:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/1ece2c8ddf000253388f219e2c2c1273/normal/1440.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+   "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Email Alex So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household dev…",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "time": "2027-01-02T12:39:32+00:00",
+   "image": "https://i.guim.co.uk/img/media/c176b7c4fb49fb673d3de1ad659f1a4dca8d0060/14_84_3032_2424/master/3032.jpg?width=460&quality=85&auto=format&fit=max&s=9b1c47ea06162a2e6c5c001cb288223d"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "What sites have been targeted by the U.S., Israel and Iran?",
+   "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "time": "2027-01-02T12:38:57+00:00",
+   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-targets-ghwv/01iran-blog-targets-ghwv-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "Guardian",
+   "title": "Brighton v Manchester United: Premier League – live",
+   "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Mauricio Pochettino: As the latest ringmaster of the Premier League’s most dysfunctional circus, Mauricio…",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+   "time": "2027-01-02T12:38:08+00:00",
+   "image": "https://i.guim.co.uk/img/media/8188022f081d176d012d20f434d033fd05a5cdd4/440_52_2676_2141/master/2676.jpg?width=460&quality=85&auto=format&fit=max&s=1fd602b8342a963d40ae2fe1865c01a6"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Sami Jauhojärvellä veti pahasti huuruun Viaplaylla – näky kuin Titanicista",
+   "summary": "Hiihtokeli oli mieleenpainuva myös selostamossa.",
+   "url": "https://www.is.fi/maastohiihto/art-2000012514814.html",
+   "time": "2027-01-02T12:37:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/e62a049e1eab82be18fd10b5e60ea63d/normal/1440.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+   "time": "2027-01-02T12:34:25+00:00",
    "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Sotkuprotesti | Trumpia ja Israelia vastustava mielen­osoittaja teki maali-iskun Van Goghin maalaukseen",
+   "summary": "Maailman tunnetuimpiin kuuluva maalaus säästyi vaurioilta suojalasin ansiosta.",
+   "url": "https://www.hs.fi/popkulttuuri/art-2000012514563.html",
+   "time": "2027-01-02T12:34:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/0bb6e976a4ae2884c708d91d6713af42/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "time": "2027-01-02T12:32:39+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "BBC",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-02T12:31:31+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
   },
   {
    "topic": "kotimaa",
@@ -126,21 +244,273 @@
   },
   {
    "topic": "politiikka",
-   "source": "AP",
-   "title": "Cuba",
+   "source": "Guardian",
+   "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+   "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far a…",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "time": "2027-01-02T12:29:08+00:00",
+   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=460&quality=85&auto=format&fit=max&s=9e827a6d9ea40200698179cdf832a1b2"
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Here’s the latest.",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5nVndxMHU3SEdlUkRVZ2FkUFd0TndMczhpQ0FZR1hrWkY3ZXA2LXB5VGlEeHUtV3hHcXJlZEsxRkY?oc=5",
-   "time": "2027-01-02T11:36:16+00:00",
+   "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
+   "time": "2027-01-02T12:28:51+00:00",
    "image": ""
   },
   {
    "topic": "kotimaa",
    "source": "Helsingin Sanomat",
-   "title": "Tämä tiedetään | Yhdysvaltain suur­lähetystöihin Riadissa ja Bagdadissa on isketty",
-   "summary": "Iranin lähetystöiskut ovat vastaus Israelin ja Yhdysvaltain varhaisaamun hyökkäykseen, jonka kohteena oli tiettävästi Iranin ylin johtaja Mojtaba Khamenei.",
+   "title": "Televisioarvio | Dickensin klassikko­romaanissa olisi kaikki ainekset loistavaan tv-sarjaan",
+   "summary": "Kaksi kaupunkia -draamasarja on kömpelö ja yksioikoinen.",
+   "url": "https://www.hs.fi/popkulttuuri/art-2000012511052.html",
+   "time": "2027-01-02T12:28:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/c1d07ff02fa4058a3e3ecc8b0c9f3a4b/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "People injured in Jerusalem after missile is intercepeted",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkQ5UlA3aWdyQXlxWnZCU3ZuVUZNeEFrVk5OaHZiZk9VX0pKMXFyYTFDcXB2eWF4cS04ZXF0VmVXRlV4dklGaS1fSWxoQWE2YnJ2eE9RWEJSenJZcVB5T1VNTmNnVGhxTjFvcUlxVnU1d1Rsb1ByQzNJQTF0c1AzMFdkdzBKUTRld20wUUM4dm51QzFKdDUyVlRfcFo2SFU5Z3ZpR0ZSdkRkVHRuZVRoXy1SN1d6QQ?oc=5",
+   "time": "2027-01-02T12:26:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Vihreiden Tynkkynen ryöpyttää Trumpia: ”Yllyttää diktaattoreita ympäri maailmaa”",
+   "summary": "Vihreän eduskuntaryhmän puheenjohtaja Oras Tynkkynen vaatii Suomea ja Eurooppaa torjumaan Donald Trumpin sotaa ruokkivia päätöksiä yhteistyössä Yhdysvaltain kongressin kanssa.",
+   "url": "https://www.is.fi/politiikka/art-2000012514810.html",
+   "time": "2027-01-02T12:25:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/69c346eea9bd3d60242cfd1ef312c5b9/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Tämä tiedetään | Ulko­ministeri Valtonen: Kaikki merkit viittaavat siihen, että konflikti jatkuu entistä pahempana",
+   "summary": "Yhdysvallat ja Israel iskivät viime yönä Iraniin. Iran tehnyt vastaiskuja useisiin maihin Lähi-idässä.",
    "url": "https://www.hs.fi/maailma/art-2000012514310.html",
-   "time": "2027-01-02T11:36:00+00:00",
+   "time": "2027-01-02T12:24:00+00:00",
    "image": "https://images.sanoma-sndp.fi/3dc51a16d2a57b6e740bc7a9e903d18c/normal/1440.jpg"
+  },
+  {
+   "topic": "energia",
+   "source": "Reuters",
+   "title": "Middle East ports order vessels to leave after Iran threats",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+   "time": "2027-01-02T12:19:43+00:00",
+   "image": ""
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Smoke rises from US embassy compound in Iraq after reported strikes",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmbXdfREdiWk1hZXBWTGpiLTBDb0VGeDlrN3B1YVFqYmk4TldLRWVWZnRibTM3em9JYjFJaGR5dzFBbG4yLThpOFplaC1CZXFoelIwbVZ0Q0pvYVN5R3dVcGF5Y2MzVk0?oc=5",
+   "time": "2027-01-02T12:19:16+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Stashing weapons and learning to fly drones – how Estonians are preparing for war",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1NFX2FRVWZXd1l1MC15WE8yM0FzZFVyV043LU1PdnhQOGxqZlJqTkpKRm5jeVRmaWtjRU44dEJxUGN1blV1RHdFVXNnQ3JFRWVZTnlQM0ZBV29pQ1FuZTBuc2hKRkdiUmxHeUlISEx4VE5oeTB3LUlyc2Q3bXJpeWtxRUwyRFBCQXoyZE1rbDA3dHNvNVJSREU0Tzc0aWxl?oc=5",
+   "time": "2027-01-02T12:19:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Huhut Khamenein kuolemasta leviävät – Iran kiistää",
+   "summary": "Trump vahvisti iskun kohdistuneen Iranin johtoa vastaan.",
+   "url": "https://www.is.fi/ulkomaat/art-2000012514307.html",
+   "time": "2027-01-02T12:17:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/01d64c2aad30b30ac61d5f90eb6ab46e/normal/1440.jpg"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Reuters",
+   "title": "Airlines cancel flights after US-Israeli strikes on Iran",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+   "time": "2027-01-02T12:16:52+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "What to know about some of Iran’s nuclear sites.",
+   "summary": "",
+   "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+   "time": "2027-01-02T12:15:47+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00iran-blog-nuclear-wtk-tkbz/00iran-blog-nuclear-wtk-tkbz-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "Reaction to renewed US and Israeli strikes on Iran",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+   "time": "2027-01-02T12:13:03+00:00",
+   "image": ""
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Ilta-Sanomat",
+   "title": "Saako kuulokkeet päässä ajaa autoa? Vastaus voi yllättää",
+   "summary": "Poliisitarkastaja Heikki Kallio kertoo, mitä kuulokkeiden käytöstä ratissa pitäisi tietää.",
+   "url": "https://www.is.fi/autot/art-2000012511029.html",
+   "time": "2027-01-02T12:11:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/c00e3d66a20650a469882c789352679b/normal/1440.jpg"
+  },
+  {
+   "topic": "kotimaa",
+   "source": "Helsingin Sanomat",
+   "title": "Jalkapallo | Valmentajalegenda Rafa Benítez palaa Valioliigaan",
+   "summary": "Rafa Benítez on Ipswich Townin uusi päävalmentaja.",
+   "url": "https://www.hs.fi/urheilu/art-2000012514829.html",
+   "time": "2027-01-02T12:10:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/c531d3ec9a4a307de679af28de88808e/normal/1440.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+   "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+   "time": "2027-01-02T12:08:01+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Ilta-Sanomat",
+   "title": "Valioliigassa iso valmentajauutinen",
+   "summary": "Rafa Benítez on Ipswich Townin uusi päävalmentaja.",
+   "url": "https://www.is.fi/valioliiga/art-2000012514792.html",
+   "time": "2027-01-02T12:08:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/c531d3ec9a4a307de679af28de88808e/normal/1440.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "BBC",
+   "title": "Stratford on Sale move, motherhood & Lions hopes",
+   "summary": "England's 2025 Women's Rugby World Cup winning captain Zoe Stratford tells BBC Sport about joining Sale Sharks, adapting to motherhood and her British & Irish Lions tour hopes.",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c804459vneneo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-02T12:03:54+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3941/live/26116a70-045a-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+   "summary": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US and Israel launch airstrikes against Iran…",
+   "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+   "time": "2027-01-02T12:00:49+00:00",
+   "image": "https://i.guim.co.uk/img/media/3d5cad9ef67ce0abd5959fdf3a0f06d90fa637c0/455_0_4291_3433/master/4291.jpg?width=460&quality=85&auto=format&fit=max&s=fd113b89414ab3a1fca1acc3d045e37d"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Guardian",
+   "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+   "summary": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in N…",
+   "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+   "time": "2027-01-02T12:00:48+00:00",
+   "image": "https://i.guim.co.uk/img/media/32caa3624e92ab5d08de58c1ed116cc2dbada642/499_0_5001_4000/master/5001.jpg?width=460&quality=85&auto=format&fit=max&s=d130f40d8d1de308539d3d43a130b547"
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Teslan läpimurto, kiinalaisten maihinnousu ja 25 000 euron sähköautot – Tältä näyttää autovuosi 2027",
+   "summary": "Epävakaana pysyttelevä polttoainemarkkina ja entistä edullisemmat valtavirran mallit kasvattavat täyssähköautojen menekkiä alkavana vuonna.",
+   "url": "https://www.kauppalehti.fi/uutiset/a/a55863b9-a031-47bf-b885-8d7a4336cd79?utm_source=rss",
+   "time": "2027-01-02T12:00:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+   "summary": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+   "time": "2027-01-02T11:54:55+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Iconic darts commentator announces Sky Sports exit",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSnl6Y254eEFyZWxucy1nZEptVmY0T1BkalhZYWduQ1BYbXRiZHlCM0hhbmF0YW5LRURlTXlHRkZaZ2dvbmowbFVpenFQcnVNNUZuR2QtR0tiOHZUUU5wTWlncTN6SVpGdDY3bGpobEh6ZGhXVVdmY3lmZTI4SmFMOVBkZ0xZZEpnbHRObnpOLWVXd0Z1SGoyMUlXYk1kYmNUOWkzSFVoMTlwTTFKaXBWUkFWSWdORGdLLVl3aA?oc=5",
+   "time": "2027-01-02T11:52:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Ilta-Sanomat",
+   "title": "Käsittämätön tilanne keskellä kilpalatua – suomalaishiihtäjä aivan raivona kilpasiskonsa touhusta Tour de Skillä",
+   "summary": "Vilma Nissisellä oli aivan karmea kisa Les Roussesissa.",
+   "url": "https://www.is.fi/maastohiihto/art-2000012514601.html",
+   "time": "2027-01-02T11:50:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/44742319ff34ca8e945adcbbe50a3386/normal/1440.jpg"
+  },
+  {
+   "topic": "talous",
+   "source": "Kauppalehti",
+   "title": "Hoiva voi viedä valtaosan ikääntyneen tuloista – Näin asunto, puolison tulot ja metsäomaisuus vaikuttavat",
+   "summary": "Ympärivuorokautisen hoivan asiakasmaksu voi nousta tuhansiin euroihin kuukaudessa. Kauppalehti selvitti, miten maksut määräytyvät. Varman Risto Murto sanoo Kauppalehdelle, että yksi hyvinvointivaltion ydinlupauksista on,…",
+   "url": "https://www.kauppalehti.fi/uutiset/a/cae424a6-19e0-483a-9b6f-a1765eb13e2a?utm_source=rss",
+   "time": "2027-01-02T11:49:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "PODCAST: US and Israel reignite war on Iran",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5",
+   "time": "2027-01-02T11:46:52+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+   "summary": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
+   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "time": "2027-01-02T11:39:05+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "politiikka",
+   "source": "Al Jazeera",
+   "title": "Iran’s top security official vows retaliation",
+   "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "time": "2027-01-02T11:38:43+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "NYT",
+   "title": "Return to War",
+   "summary": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
+   "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+   "time": "2027-01-02T11:38:20+00:00",
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/02themorning-iran/02themorning-iran-mediumSquareAt3X.jpg"
+  },
+  {
+   "topic": "urheilu",
+   "source": "Ilta-Sanomat",
+   "title": "Kova sisäpiiripaljastus: Alisa Vainio käyttäytyy tavalla, joka on pysynyt pitkään piilossa",
+   "summary": "Alisa Vainio voitti maratonin EM-kultaa elokuussa. Suurvoiton jälkeen hänet tuntevat kertoivat, millainen Vainio on.",
+   "url": "https://www.is.fi/yleisurheilu/art-2000012506146.html",
+   "time": "2027-01-02T11:37:00+00:00",
+   "image": "https://images.sanoma-sndp.fi/2ee88084378df6c35e360247799b267b/normal/1440.jpg"
   },
   {
    "topic": "urheilu",
@@ -152,6 +522,33 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a5/live/e4b775c0-069c-11f2-857b-116d6e26972c.jpg"
   },
   {
+   "topic": "talous",
+   "source": "AP",
+   "title": "South Carolina",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CbW84eHNuSXFMa3MxX2Y3eUx5TzVubHA3MUVaOUJDVjdnMGdBQUtiNDRUT05pOWt6cEQyd3IzV0NSRjBwd0EzZzJ3anVRUQ?oc=5",
+   "time": "2027-01-02T11:34:13+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Is it safe to travel to Dubai? Latest Middle East advice after Trump strikes Iran",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjlDZ3htWFFOWjd5S1prYWp6VkU5VGVZQkdDMW84amJsWkt2ZDNSUFV3STFRVC16WTlYbnVQdEpLRjhUTHgwQ282SWE4YThZN1VGM3pyS253TVVVSEptbVNuNzdVd05WSE1pMGwtdUU4ZlZjQUd3RDNPM1lSVGFxYUNfeDJVdmZGX2ZSbko4bWJYU1ZubHpIRlZ5VTA3a3dKR2g4c2NzVklWZ3ZF?oc=5",
+   "time": "2027-01-02T11:34:00+00:00",
+   "image": ""
+  },
+  {
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Nearly 100 people killed in US and Israeli strikes on Iran Saturday, health ministry says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+   "time": "2027-01-02T11:31:00+00:00",
+   "image": ""
+  },
+  {
    "topic": "politiikka",
    "source": "Independent",
    "title": "Clint Eastwood’s death certificate reveals surprising decision over his ashes",
@@ -161,115 +558,25 @@
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Wisconsin",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kNWVXNWR0Yzdoay1BdVRkLXFNcktSU0RyWU9xR1pFWlJCc1V5bGpBUG1aWXMwTE1ERzlzZ0FBNlJGRjBwbGVN?oc=5",
-   "time": "2027-01-02T11:28:14+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "AP",
-   "title": "Texas",
+   "title": "Connecticut",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10bnA2UDhzd2JCUU9oNUNpSDhhSlhZcmUwYko1ckxUeHA0NjZ5TE55Q0VVSURBc1NOVmd1YVJNRG5PQQ?oc=5",
-   "time": "2027-01-02T11:28:14+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "NHL Scores, News & Stats | Latest NHL News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
-   "time": "2027-01-02T11:28:13+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Florida",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VR1BZZDhWRnBHb3hncWNPQ2VyMUx0QU9XU0dEbTdtOTdicnJTbEZyTUNkV3NTMlZ0TVJKMWc4QjFMaFRB?oc=5",
-   "time": "2027-01-02T11:28:12+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "New York",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rcktUOGcwZkc4MnZkNHpWdFZsRzBQeDVSVXNiRzBqblc5eWdvTWV4bWxDaUN0aDZva3VtSzdxMjlmRVpCTUE?oc=5",
-   "time": "2027-01-02T11:28:12+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "time": "2027-01-02T11:28:12+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "AP",
-   "title": "Utah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA4bzl4MHhMTlhCa2t3SFVPQi1pZVBSTUhIMXFUSjRvUzNvU0NBNXJteXhRQndaVDk3YUszMWhxT1o?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tR3FYUmlJRlpMaURWbi1lV1NrTEY2TjNUalBBRmphOTFfQVlCU1ZhUEJNMFVkcEdscVoxRzlaMlplQWtvQ3dJZUt3?oc=5",
    "time": "2027-01-02T11:28:12+00:00",
    "image": ""
   },
   {
    "topic": "urheilu",
-   "source": "AP",
-   "title": "Basketball",
+   "source": "Independent",
+   "title": "The Traitors 2027: Full episode schedule",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDNWRRb1FwY3VXUFZKUV8tTFZsR0Z5R0pZMFNINnc2dGhCcEJSSGxlaHh1MnA4MUV3Vzdra09CWmJ5ZlQ1ODVpOQ?oc=5",
-   "time": "2027-01-02T11:28:12+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGtFWFVxSTFRMExoVGVoVVZNYl9hTzVUaUFvcnF6VUFuWnV4cGVjamJ4NjZsbmJ6SkJnZWhOUEt1MnlUdnc2OEZrNHRQT1RFbjBaZGlBLTNwNUlJbjR5V0NZZ2RjQ3hOMjRhZTR5eHNwYm9EN2RkWHNZc203WlpQcXFYNlNsYVQ4ZjFVeHZfOXVSUGo2NWVidVBhdmZsRUdfVGl2b3RVUGQzQ0hwX0paYi1XaHlKV1MtZkE?oc=5",
+   "time": "2027-01-02T11:28:00+00:00",
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Tennessee",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oTF9ybnpkOUF1YjVDdnBKbGoxdFBtSHNUejlCLU5YeE9ZY1c2UUs2eFd6NXNZN2FYWVZ1UzlPQWVsNS1UVDZN?oc=5",
-   "time": "2027-01-02T11:28:11+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "AP",
-   "title": "Virginia",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZNE91SFYwcWcwVDY0TE1rckpKNXZPX09IX3pjOExGQnNwX21CNG1Nd3JxWnV4VWREZzNUSWtHaTdNdjAyQnc?oc=5",
-   "time": "2027-01-02T11:28:11+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "College sports",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSTVmVF9lbm9YLWNlRWlMU3hCTEYtNGg5X2xxZm5JLTlMSkkwS2JweXFTdDRzRnRLaVhtaG12OHhjR3hwdGVpTno2RzIwQQ?oc=5",
-   "time": "2027-01-02T11:28:11+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-   "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
-   "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-   "time": "2027-01-02T11:27:39+00:00",
-   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-promo-0210-zmgq/01iran-blog-promo-0210-zmgq-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "energia",
+   "topic": "tekoaly",
    "source": "Reuters",
    "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
    "summary": "",
@@ -278,12 +585,12 @@
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "topic": "urheilu",
+   "source": "Independent",
+   "title": "Trump is setting fire to the Middle East with the sweaty delight of an arsonist",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "time": "2027-01-02T11:26:54+00:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRk92VTlJVk5yX0JoS0pabTc3dkEwZEd4Ymd4MngtazdQd0N5UEg2YUU2QTZpQllBbkk3eTNHNnUwa0ViRl9aVnFPWjN1SVRkRWtPRFVJajVlamVMOS1jZGxxNUlWUktjQXdSdnkwYTR0U2h2M3VaU2pVZXh0UXRfbTNLZFNmcjFOdG5FM2tmX25wa2RFR2xPQU83eVEyUlJvQ1hVdVpHRQ?oc=5",
+   "time": "2027-01-02T11:27:00+00:00",
    "image": ""
   },
   {
@@ -294,15 +601,6 @@
    "url": "https://www.hs.fi/urheilu/art-2000012514768.html",
    "time": "2027-01-02T11:25:00+00:00",
    "image": "https://images.sanoma-sndp.fi/60b1fa95402a469eaa61e1e144e06b27/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
-   "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household d…",
-   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
-   "time": "2027-01-02T11:23:23+00:00",
-   "image": "https://i.guim.co.uk/img/media/c176b7c4fb49fb673d3de1ad659f1a4dca8d0060/14_84_3032_2424/master/3032.jpg?width=460&quality=85&auto=format&fit=max&s=9b1c47ea06162a2e6c5c001cb288223d"
   },
   {
    "topic": "energia",
@@ -323,61 +621,25 @@
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "BBC",
-   "title": "Benitez appointed new Ipswich boss",
-   "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-02T11:19:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d68/live/bfda3ed0-069d-11f2-b95c-3b742ce37f43.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Guardian",
-   "title": "Brighton v Manchester United: Premier League – live",
-   "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Big news: In a turn of events I think it’s fair to say nobody saw coming, Ipswich TOwn have appointed Raf…",
-   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
-   "time": "2027-01-02T11:19:28+00:00",
-   "image": "https://i.guim.co.uk/img/media/f8b9b639ded6e2d96a5ed71a499e31aa921d048a/1194_1434_2629_2103/master/2629.jpg?width=460&quality=85&auto=format&fit=max&s=a46418f4cd14eb85f0f32897242613b9"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Iran: Khamenei elää – Elina Valtonen kommentoi iskua",
-   "summary": "Trump vahvisti iskun kohdistuneen Iranin johtoa vastaan.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012514307.html",
-   "time": "2027-01-02T11:19:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/01d64c2aad30b30ac61d5f90eb6ab46e/normal/1440.jpg"
-  },
-  {
    "topic": "politiikka",
-   "source": "NYT",
-   "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
-   "summary": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
-   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
-   "time": "2027-01-02T11:17:52+00:00",
-   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "What sites have been targeted by the U.S., Israel and Iran?",
-   "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
-   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "time": "2027-01-02T11:16:41+00:00",
-   "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-targets-ghwv/01iran-blog-targets-ghwv-mediumSquareAt3X.jpg"
+   "source": "AP",
+   "title": "War and unrest",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94eVJmcTBnSmc5NTlBQzFob1I2a1lOS0RNWU1lbmo5UllLMUh5eFBxdEJ1Z1ltbnFHdEtjLVNEUjNZazllTTFIeUdWcDlxZw?oc=5",
+   "time": "2027-01-02T11:18:09+00:00",
+   "image": ""
   },
   {
    "topic": "urheilu",
    "source": "Guardian",
    "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
-   "summary": "Spaniard takes over from O’Neil with Ipswich bottom Benítez agrees Portman Road deal until 2029 Ipswich Town have confirmed the appointment of Rafael Benítez as their manager. The former Liverpool, Chelsea and Newcastle …",
+   "summary": "Spaniard takes over from O’Neil with team bottom 66-year-old agrees deal at Portman Road until 2029 Ipswich Town have confirmed the appointment of Rafael Benítez as their manager. The former Liverpool, Chelsea and Newcas…",
    "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
    "time": "2027-01-02T11:16:33+00:00",
    "image": "https://i.guim.co.uk/img/media/56dcaf76f55001359ef5a0ebff8b3928c2ae9610/203_17_3164_2532/master/3164.jpg?width=460&quality=85&auto=format&fit=max&s=c949007b1cd7bd91b77fb4e2a40aae03"
   },
   {
-   "topic": "tekoaly",
+   "topic": "energia",
    "source": "Reuters",
    "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
    "summary": "",
@@ -386,9 +648,9 @@
    "image": ""
   },
   {
-   "topic": "kotimaa",
+   "topic": "urheilu",
    "source": "Ilta-Sanomat",
-   "title": "Ei voi olla totta! Suomalais­katastrofi Tour de Skillä",
+   "title": "Täysi fiasko! Suomen naisilta raakaa tekstiä Tour de Skillä",
    "summary": "Suomalaiset tippuivat kauas Tour de Skin kokonaistilanteessa.",
    "url": "https://www.is.fi/maastohiihto/art-2000012514624.html",
    "time": "2027-01-02T11:16:00+00:00",
@@ -406,47 +668,20 @@
   {
    "topic": "politiikka",
    "source": "BBC",
-   "title": "Why have the US and Israel launched fresh strikes on Iran?",
+   "title": "How fresh attacks on Iran by US and Israel have unfolded",
    "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
    "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
    "time": "2027-01-02T11:15:04+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png"
   },
   {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Avaruus | Avaruuspeilit uhkaavat viedä meiltä pimeät yöt",
-   "summary": "Suunnitteilla olevat kymmenettuhannet peilisatelliitit voisivat kirkastaa yötaivasta rajusti.",
-   "url": "https://www.hs.fi/mielipide/art-2000012468705.html",
-   "time": "2027-01-02T11:15:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
-   "source": "BBC",
-   "title": "What we know about US and Israel's latest strikes on Iran",
-   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-02T11:13:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
-  },
-  {
-   "topic": "talous",
    "source": "AP",
    "title": "Massachusetts",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWX1ZrQUZITW9zMkhMaFJ0YV9QTmFhYTFwTmQ2cXF1ZDMwWFNvTTlpd3d3TmZQc094bnA1OW9Ra2ZzMkhvMW1hU0IwZzY?oc=5",
    "time": "2027-01-02T11:13:10+00:00",
    "image": ""
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Presidentin puhe | ”Tuli hyvä ja arvostettu fiilis”, sanoo 18-vuotias Adama Bah, jota Stubb siteerasi",
-   "summary": "18-vuotias lukiolainen Adama Bah oli tehnyt presidenttiin vaikutuksen Helsingin Oulunkylässä järjestetyssä veteraanien joulujuhlassa.",
-   "url": "https://www.hs.fi/helsinki/art-2000012514449.html",
-   "time": "2027-01-02T11:13:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/0315aa23053b96315a00f29f18df7922/normal/1440.jpg"
   },
   {
    "topic": "urheilu",
@@ -458,48 +693,30 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e68/live/b15d6e80-0699-11f2-b95c-3b742ce37f43.jpg"
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
-   "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about …",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "time": "2027-01-02T11:09:38+00:00",
-   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=460&quality=85&auto=format&fit=max&s=9e827a6d9ea40200698179cdf832a1b2"
-  },
-  {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
-   "summary": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
-   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
-   "time": "2027-01-02T11:09:06+00:00",
-   "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-gulf-reaction-zchb/02iran-blog-gulf-reaction-zchb-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "AP",
-   "title": "Football",
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "US and Israel reignite war on Iran - Reuters",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqM1RVV09LRGlzYXByb181eVVTcnpRVmNYamtVX3BMVVFlUGJ6X3hsRXFpMG9BZXNrXzduOTUxNEdiWnRkcnc?oc=5",
-   "time": "2027-01-02T11:07:03+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2VOMFRHZktteUZnV2FCODE3QmItcXZBRW5EUXItaXA4VjR3eXk2cmpvcG9HaUZqSjU0cTZKTFRiQ3hYSTlDSW1QclotNTA4MFNsQWw1Z2tZR1lia3FYZTY5bGtqY0ZHN282MUJ4b1lKU0c2LUJjMmlrTlBkWTJMei05LWlCWEFrdzRN?oc=5",
+   "time": "2027-01-02T11:11:00+00:00",
    "image": ""
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Elina Valtonen tuomitsee Iranin iskut",
-   "summary": "Ulkoministeriön tiedossa ei ole, että suomalaisia olisi loukkaantunut.",
-   "url": "https://www.is.fi/politiikka/art-2000012514742.html",
-   "time": "2027-01-02T11:06:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/ffbd84642baab48d6e06cbc993d80b8b/normal/1440.jpg"
+   "topic": "politiikka",
+   "source": "Independent",
+   "title": "Trump’s excuse for bombing Cuba is nonsense – so what is he really up to?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkpWRHAwZDkyNG9URlExMFVxS1RJak1iWENWWFd4OVJyVkpPaGZUMUp5RTItRU5UVHZmdW1waGlRSlUyT1BOaGw1M0hSWUo3cld6M3lqTnlJODkyMVpMWHZmOVZyS21MbjlzWmNYYzEzd3pvaUlpbThGZXpNd3NDQnNMaUNUM3U1cnFHNHktOHdKN253M1hWOEFCaWMxUGxpMGRfUWNR?oc=5",
+   "time": "2027-01-02T11:11:00+00:00",
+   "image": ""
   },
   {
-   "topic": "tekoaly",
-   "source": "Reuters",
-   "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+   "topic": "politiikka",
+   "source": "AP",
+   "title": "Domestic News",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
-   "time": "2027-01-02T11:04:59+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkbTJuVG9sUVRuSjB1SWFfWTVGODE3OXFabWxIZXV2SUNKZ3hKQnZ3OWt6V1RKSDFhbDhVNmNTRHJLM2F6ZGY0d3IwVjk?oc=5",
+   "time": "2027-01-02T11:03:02+00:00",
    "image": ""
   },
   {
@@ -513,11 +730,29 @@
   },
   {
    "topic": "talous",
-   "source": "Reuters",
-   "title": "Reaction to renewed US and Israeli strikes on Iran",
+   "source": "AP",
+   "title": "Illinois",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
-   "time": "2027-01-02T11:01:43+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51N1ZxZXlfd1NxZlZtRGI1LXBtd2dOUmQwY29icXRoVjZiWDNqdHFxcDRGcTd1SDh1VTlRaFZhZ2N5cnI1RkE?oc=5",
+   "time": "2027-01-02T11:01:14+00:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "College football | Latest News & Updates",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+   "time": "2027-01-02T11:01:13+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Nevada",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5wVVFia2pKcU15MFRWOGR2ZXgyVko2WWxDUTUxaTI4aVlNWWFjdDBjdGhDaGhjSUJCXzFfdkkwdmhuNlE?oc=5",
+   "time": "2027-01-02T11:01:11+00:00",
    "image": ""
   },
   {
@@ -548,33 +783,6 @@
    "image": "https://i.guim.co.uk/img/media/ff7fb4c4b516085b0cf3e3d07a8d0eb937cb372f/590_0_4320_3456/master/4320.jpg?width=460&quality=85&auto=format&fit=max&s=e9f3e8900a896dacb77eb868c1ceb716"
   },
   {
-   "topic": "politiikka",
-   "source": "NYT",
-   "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
-   "summary": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
-   "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
-   "time": "2027-01-02T11:00:10+00:00",
-   "image": "https://static01.nyt.com/images/2027/01/02/world/02canadaletter-cash-02/02canadaletter-cash-02-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Ennenäkemätön kuumuus iski Maapallolle – ”Tämä on ikään kuin ikkuna tulevaisuuteen”",
-   "summary": "Ilmastonmuutoksen lisäksi maapalloa kuumentaa El Niño. Juuri päättynyt vuosi antaa esimakua tulevasta.",
-   "url": "https://www.is.fi/ulkomaat/art-2000012513246.html",
-   "time": "2027-01-02T11:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/f3ea19a37ee8611dc08ccb963521773d/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Tunnistatko kuvista taka­vuosien hitti­esineet? Testaa – 12/12 on todella kova suoritus",
-   "summary": "Takavuosien hittilelut ja arjen käyttöesineet saattavat herättää lämpimiä muistoja. Tunnistatko ne pelkän siluetin perusteella?",
-   "url": "https://www.is.fi/asuminen/art-2000012485627.html",
-   "time": "2027-01-02T11:00:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/100c2332ebbc2fcf3e5e8de650adc5f2/normal/1440.jpg"
-  },
-  {
    "topic": "talous",
    "source": "Kauppalehti",
    "title": "Yksi yhtiö it-markkinalla onnistuu kasvamaan kymmeniä prosentteja vuodessa – Pörssistä kuitenkin otetaan aikalisä",
@@ -584,47 +792,29 @@
    "image": ""
   },
   {
-   "topic": "kotimaa",
-   "source": "Ilta-Sanomat",
-   "title": "Miksi Trump iski juuri nyt? Suomessa huomio kiinnittyy yhteen asiaan",
-   "summary": "Trumpin iskuista voi koitua Suomelle muutakin harmia kuin poltto­aineiden kallistuminen, arvioivat eduskunnan valio­kuntien puheen­johtajat.",
-   "url": "https://www.is.fi/politiikka/art-2000012514653.html",
-   "time": "2027-01-02T10:56:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/da8f5fbd1e0cdda43ae450ae9f826358/normal/1440.jpg"
+   "topic": "talous",
+   "source": "AP",
+   "title": "Secretary of Supreme National Security Council say Iran has identified 'all the enemy’s weaknesses'",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSTRlcG1yOWdCc2dXSHhWN3J6VGJ6UEZrSmdQYUhNdzNaczdEYlhlcGdTdGxpcG8zMlRhWWdsWDRteXFuN2xsQ2NTajduQktPeVN4WHFBLTZIYklKa2ZOb0ZfRFI3S0pFZldVQ2FIQzJHcFI2eTJ5MmxYQVM1Y1EwMC1FOEpraXBoWUUyRlhnQVFYRDFvWGJmZ0xjRjY2V3BHLUgxZXd5VThWb2doN09icjVySUFudENVQWJiT2FtNksybWZBelJIQktaOW5rdldteGkxQ1FlcFRfRmQzQnZITk90Z0hCT1dIemc?oc=5",
+   "time": "2027-01-02T10:54:00+00:00",
+   "image": ""
   },
   {
    "topic": "talous",
    "source": "BBC",
    "title": "Middle East conflict could tip world closer to recession, economist warns",
-   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
    "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
    "time": "2027-01-02T10:51:56+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg"
   },
   {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Yö(tön)elämä | Espanjalaisten pitkät illat ulkona ovat mennyttä maailmaa",
-   "summary": "Ajankäyttövertailu kertoo myös, miten erilainen käsitys espanjalaisilla ja suomalaisilla on sopivasta lounasajasta.",
-   "url": "https://www.hs.fi/maailma/art-2000012503937.html",
-   "time": "2027-01-02T10:48:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/9b36504b52f05ac4d7fa8f03c4ce2ab1/normal/1440.jpg"
-  },
-  {
-   "topic": "kotimaa",
-   "source": "Helsingin Sanomat",
-   "title": "Politiikka | Tätä paikkaa minä rakastan, sanoo luopuva kansan­edustaja",
-   "summary": "Hissi, sauna ja ovi, joka näyttää kaapilta. Kuusi tehtävänsä jättävää kansanedustajaa kertoo, minkä paikan eduskunnasta he muistavat lopun elämänsä.",
-   "url": "https://www.hs.fi/politiikka/art-2000012330806.html",
-   "time": "2027-01-02T10:47:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/2acc9a29d8bc9579b0646cfa0993b766/normal/1440.jpg"
-  },
-  {
    "topic": "urheilu",
-   "source": "Independent",
-   "title": "Doctor Foster is back to remind you that your own family’s not so bad – review",
+   "source": "AP",
+   "title": "Kashmir avalanches death toll rises to 72, several still missing",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWndOTWMwYlNxZnFYVXgxUDBHUWJYU3JnalB5MTVrRFJBVHhqdUNKaVZFcGlneV9iMVBxQ3dTMHRUbkJzcC1pS0ZaUXNDczdSeGtBdzlxYlBHVTRuQmMzV0xwWkJwRWFTcDVLc0Z1OXBQT3g4Q3R0bHpHVWlVemtaNktYS3A1ZEUwcHhOOEh2a085WHlUaG5rNWVoQ3NwVmt3ekRXM0cyS08yVk1RZ0FpYWdB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUQyN3MwOFJvODRzR1UwajE1QVVseGhRZnRkQnVlZVB2VWdMUE91RnBFdEUwQ1NKZzhfVDBIdEZmbzB2dnlab0ZTeXAtQlI2eTI2aERCeDB6SVRERmtfYWhWMUFYcUNNZFZHY202RjU4d0swdUFkTlhyMTRJMHNYUlJyMW9PUkcySDlB?oc=5",
    "time": "2027-01-02T10:46:00+00:00",
    "image": ""
   },
@@ -647,21 +837,21 @@
    "image": "https://images.sanoma-sndp.fi/d77149ff48d0b32237801503f43a39b9/normal/1440.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "Hurja kisa! Suomalaiset romahtivat Tour de Skillä",
-   "summary": "Lauantai on kiihkeä talviurheilupäivä. IS seuraa tapahtumia hetki hetkeltä.",
-   "url": "https://www.is.fi/hiihtolajit/art-2000012514567.html",
-   "time": "2027-01-02T10:42:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/259666e7abffb2150685270482bb4c43/normal/1440.jpg"
-  },
-  {
-   "topic": "tekoaly",
+   "topic": "energia",
    "source": "Reuters",
    "title": "Air France halts Middle East flights following new Iran strikes",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5",
    "time": "2027-01-02T10:40:49+00:00",
+   "image": ""
+  },
+  {
+   "topic": "talous",
+   "source": "AP",
+   "title": "Strikes hit the holy city of Karbala in Iraq",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnhKOGJGbXNMcWZOUWg4dXl1U0ZrWm1iSHRIc1pEMG5kZW12b3hZcy1qRzFERGdtMWd3LUt6bTVfQnhxNnFPdk41ZE5jMDFycGx3LXRGTW1JemJ1djgxd2dsaTdwbFMyaWNiSEE2RTI2M3ZsN0dlNG5PbUhrdHp3T1hRSGNrTjE5TnQycFV6cUhudk1GUUctVjNoNDcyYldDcUl4Mg?oc=5",
+   "time": "2027-01-02T10:39:00+00:00",
    "image": ""
   },
   {
@@ -683,30 +873,21 @@
    "image": ""
   },
   {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "Bus fares slashed across England as Andy Burnham brings back £2 cap",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSjRCTW9aalRrZ2l0eURXeE10QjBOLUVWZWJHcEpzRXFwYnFzYXQ5bF8wWWVvQi1neEpHSEo2Zk9zdVdVSUZGdElsbGt4bVMwOTRJYWx0V1IyazBmUXc0RE5hNGxBSTZCZWpxV19qcmxVOEl5bzZ2ODVsaThCRkd5Rl9IQXdOS3hfenVObUY1cmNaUi1jX2tDeA?oc=5",
-   "time": "2027-01-02T10:38:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Use of ‘mother of all bombs’ marks turning point in Iran war",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmswbjhBQUxFczlBX3dXNUR3cng1ZTFTbTYyU1FEZVFLWWp5ZFNERVlBQ2pYSjNZMzBWSzhNVWpXakxaV0ZrRjY2SVZEb1NBM1g2djhDRnlGV3ZWaXpLTW5QQVVLc0c5QzE5M1RPMlBaVmJIVXRyUGpIUGxTNnBKR3dJbHlydmxjSHVfWm10NA?oc=5",
-   "time": "2027-01-02T10:33:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
    "source": "Yle",
-   "title": "Linn Svahn kiri voittoon, suomalaisnaiset pettyivät – seuraa ampumahiihdon miesten viestiä suorana",
+   "title": "Tšekki yllätti miesten ampumahiihtoviestissä – naisten viesti käyntiin kello 15.10, miehet Tour de Skille 15.15",
    "summary": "Tour de Skin toisena päivänä hiihdetään 20 kilometrin perinteisen hiihtotavan yhteislähtökilpailut. Yle seuraa talvipäivää tässä artikkelissa.",
    "url": "https://yle.fi/a/74-20264819?origin=rss",
    "time": "2027-01-02T10:22:36+02:00",
+   "image": ""
+  },
+  {
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "NHL Scores, News & Stats | Latest NHL News",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95bFRBdmVKUk5rWWVXSkN6WVgzRzA2S3RDQ1o3eDYxWFBISC1MSXdadkNXMy1LdU5yTEYtbDZ4SQ?oc=5",
+   "time": "2027-01-02T10:20:41+00:00",
    "image": ""
   },
   {
@@ -719,30 +900,21 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ed/live/8ff83810-02fc-11f2-996e-cb8d17a9da07.png"
   },
   {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "Erling Haaland teki tylyn tempun David Beckhamille",
-   "summary": "Erling Haaland sai David Beckhamilta mieluisan joululahjan. Sen sijaan hänen omansa ei ilahduttanut jalkapallolegendaa.",
-   "url": "https://www.is.fi/valioliiga/art-2000012513178.html",
-   "time": "2027-01-02T10:07:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/85c7992a4cf1a9b006ecb19a0e4ee961/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Middle East flights cancelled amid renewed conflict",
+   "topic": "talous",
+   "source": "Reuters",
+   "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVRjLWhVVE1VVU4wajBfb1BBZHNWUEhSN29qNEtjOHUwdjhsLXZlWmRzbGExU0ZXMUZCeGk0Q1RGQy1UTkVITldzZWUtOTU0OGFsb21yVTRsdXZTdzVxVXYwY0s4N1JYQ04yZjViSVVkSFkyQ0N6dHBMX3BpcFlSZV9nMW40VEk3b29uZmJR?oc=5",
-   "time": "2027-01-02T10:05:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+   "time": "2027-01-02T10:03:08+00:00",
    "image": ""
   },
   {
-   "topic": "energia",
-   "source": "Reuters",
-   "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy",
+   "topic": "urheilu",
+   "source": "AP",
+   "title": "Hockey",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
-   "time": "2027-01-02T10:01:09+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBiT190OG1mbGtQWWpfZnlSSl81THVndl94bW5hMUVrTDJrVll2RWRXTVBwcTFTV3hDb2t5bzlmMnh5S0U?oc=5",
+   "time": "2027-01-02T10:02:30+00:00",
    "image": ""
   },
   {
@@ -782,15 +954,6 @@
    "image": "https://i.guim.co.uk/img/media/35d838c6fc7b5e20dfc85f5e6a202029ff0451e3/0_0_2883_2307/master/2883.jpg?width=460&quality=85&auto=format&fit=max&s=37647963779b79bd70c474fbf63c9673"
   },
   {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "As US, Israel resume strikes on Iran, what happens next?",
-   "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
-   "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-   "time": "2027-01-02T10:00:45+00:00",
-   "image": ""
-  },
-  {
    "topic": "kulttuuri",
    "source": "NYT",
    "title": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
@@ -827,57 +990,12 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-   "summary": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump…",
-   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-   "time": "2027-01-02T09:56:52+00:00",
-   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=460&quality=85&auto=format&fit=max&s=3d2396d86ee48547c44c59a13071fa7a"
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Colombia’s president says strike on drug trafficking group kills 31",
-   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-   "time": "2027-01-02T09:48:13+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Al Jazeera",
-   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
-   "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
-   "time": "2027-01-02T09:43:48+00:00",
-   "image": ""
-  },
-  {
    "topic": "urheilu",
-   "source": "Independent",
-   "title": "Is it safe to travel to Dubai? Latest Middle East advice after Trump strikes Iran",
+   "source": "AP",
+   "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjlDZ3htWFFOWjd5S1prYWp6VkU5VGVZQkdDMW84amJsWkt2ZDNSUFV3STFRVC16WTlYbnVQdEpLRjhUTHgwQ282SWE4YThZN1VGM3pyS253TVVVSEptbVNuNzdVd05WSE1pMGwtdUU4ZlZjQUd3RDNPM1lSVGFxYUNfeDJVdmZGX2ZSbko4bWJYU1ZubHpIRlZ5VTA3a3dKR2g4c2NzVklWZ3ZF?oc=5",
-   "time": "2027-01-02T09:41:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "Nyt on erikoista – kanadalaiselta tv-kanavalta melkoinen lahja Suomen tähtiketjulle",
-   "summary": "Nuorten Leijonien huippuketju ihastuttaa maailmalla.",
-   "url": "https://www.is.fi/jaakiekko/art-2000012514536.html",
-   "time": "2027-01-02T09:33:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/c463b24327c4f808f6e400f292dcda70/normal/1440.jpg"
-  },
-  {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "What is the ‘mother of all bombs’? The weapon US used on Iran",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0tPaW83ajZFSWtzeDRlZGJxZVlwdjhTVEtHemdjdWNpTFdPSWZ2M2NwaVdBaEdQY0hMUFJVUm5lRndHYTNKclNqUmNrZjR3UWJYZTNMdWtKeW1wOC1ONWNjbUV3bDZNbFRkc0NCN3ktbGkxRllFdlhTc0J1UjNYaUdXNVA1bmZWcXhGSC1B?oc=5",
-   "time": "2027-01-02T09:32:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2Q2X3ZFS2p0MGtnbHBVWUd6RkRoY3VEX3JDb0g2bVVFUUw2T0o5SldLUHNINFhHUWFFeE5YUkdZa2xKRVVMU3ZSTzFhYUhDSFRvcGRScnZOaUd5UUsxc0hOZXRJUjF1Z21nV2FpX1NsOEx3RnUxak1VZlVnamdaYVhCdERkSGl6b1RacWJmdzBiQlkyQ1Q2TlFlSEZ0emNoUmJUbVNpRlNDbW8?oc=5",
+   "time": "2027-01-02T10:00:00+00:00",
    "image": ""
   },
   {
@@ -890,30 +1008,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg"
   },
   {
-   "topic": "urheilu",
-   "source": "Independent",
-   "title": "Iran targets Israel and Gulf countries after US-Israeli strikes kill senior leaders",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ1Uzam1zVkhhMFkyNWI5YnpkaWdIa0lrTmFsTHoyMmdYQnRXYko0NjZXZ0RienpCSGpuYVpkal9ybXhHenQwT0k5cS03NWEwTFVGZzFxUjNsT0NtV19md3dtSWNvTEJPN25TbncwOXMtWFhxMGtnZS1YazVRNDRLaG5mb1JsaWNVT2djTFNEZFRRVkMwNmR0SGR5b2xDd0F0Rk1ZV1VXaEFObm1YMmwxQlVFTmxvSUQ3TjQwWHVYTENpYl9RZlU4?oc=5",
-   "time": "2027-01-02T09:25:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "kulttuuri",
    "source": "Independent",
    "title": "In Pictures: We meet at last, Mr Bond – new 007 tops year of showbiz highlights",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcWF0c1NUX3IwV1FtRl80YzZtS0R6VVhROVR1LVRlTTZFcnFQaUNHQWlPMjRHT3dKc1dGT1ZVWVRMc2pXdHc1UTVBbnI4TDBobjJCTjFhVUZMdkhYcV96SXJlOGhacExmT0ttMTJTbFFPSjBzay1BMlphLVNYVkplcjlCbTFWR3B2b0s4V1JCRW9YUVFoX08xeTRfZVUzbk44TFd2ajRzWEpBcHN2QXNHazJVckZCb3hCQjFOMjF4STQ2Rk5SaVB3Yg?oc=5",
    "time": "2027-01-02T09:20:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
-   "time": "2027-01-02T09:16:02+00:00",
    "image": ""
   },
   {
@@ -944,15 +1044,6 @@
    "image": ""
   },
   {
-   "topic": "politiikka",
-   "source": "Guardian",
-   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
-   "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck …",
-   "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
-   "time": "2027-01-02T09:01:35+00:00",
-   "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=460&quality=85&auto=format&fit=max&s=907fc52b63ed42e195223dda45153c57"
-  },
-  {
    "topic": "urheilu",
    "source": "Guardian",
    "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
@@ -971,33 +1062,6 @@
    "image": ""
   },
   {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "Glastonbury cows take centre stage as waste turned into graphene",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYW16YTlzRVZ6aXVTeWE5d1FrOG1CY01rY042MDRYRnlPOVd5S085VmZGR2o5Y3ZBdWVUcDZ3WjdFMUtUeTNWMHJDZjlVT3dCSHFNNmowZHJFWEhxbVZ4UzlyMGFYcFc3UUVXSVk3N2VmZm9lUXFuanhPQlNobU9oaXE2UVFoa2NNMHI2bWFEZ29fM2hhdVJoS0RLVkY?oc=5",
-   "time": "2027-01-02T08:58:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "urheilu",
-   "source": "Ilta-Sanomat",
-   "title": "Dopingista tuomittu hiihtäjä teki odottamattoman eleen Tour de Skillä – kamerat tallensivat kaiken",
-   "summary": "Maja Dahlqvist oli arvostellut joulukuussa kovin sanoin dopingpannasta palannutta Victoria Carlia.",
-   "url": "https://www.is.fi/maastohiihto/art-2000012514518.html",
-   "time": "2027-01-02T08:52:00+00:00",
-   "image": "https://images.sanoma-sndp.fi/3a9386f73df9bf1e997c3a6f98e80917/normal/1440.jpg"
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "M&G PLC (MNG.L) | Stock Price & Latest News",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4eXUtRy0wZmJialJZQ1F4bDFVUmJKTHhTRVpLdEdtMzhXZTZNS0E4ckxmeS1NczN6WEdrUkQ1emZRSUxLeG5HMDdoOFVPREZIbzFpLUc0Y1BXTGZC?oc=5",
-   "time": "2027-01-02T08:48:25+00:00",
-   "image": ""
-  },
-  {
    "topic": "politiikka",
    "source": "BBC",
    "title": "Smokejumping and other unusual career paths to new US Congress",
@@ -1013,15 +1077,6 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQi1XOTZCQkVQTFIyZ2ZZSUpYTkJTTU82Zk9kTDF6U3JFUnROTnNpLXJpMEFPejFqblBRT1d3dk96VnlzbGk2dVcxenRYRFVYejJKckhEaVdYQVVydVFiLVRQUHNHektSckdDaFFRRzBrM2FWcXR4Y0hlRVJFQnJnd2RGZTNfeE9NQWFtTGlNTGR3UkFsN1NtYnN6ZTRMWWkyTl8zM0pQX3E0ekR3SWx5RlQ4TDJvUQ?oc=5",
    "time": "2027-01-02T08:43:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Reuters",
-   "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
-   "time": "2027-01-02T08:24:32+00:00",
    "image": ""
   },
   {
@@ -1089,15 +1144,6 @@
   },
   {
    "topic": "urheilu",
-   "source": "BBC",
-   "title": "Littler 'might not' play in 2027 Premier League",
-   "summary": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
-   "time": "2027-01-02T07:59:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e442/live/1c426a60-067d-11f2-8230-fbd81835ad29.jpg"
-  },
-  {
-   "topic": "urheilu",
    "source": "Yle",
    "title": "Utah Jazz taipui kotonaan Bostonille – Lauri Markkanen tehtaili 12 pistettä ensimmäisellä neljänneksellä",
    "summary": "Tappio oli Utahille toinen peräkkäinen. Bostonin voittoputki sen sijaan jatkuu.",
@@ -1133,15 +1179,6 @@
    "image": ""
   },
   {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Näihin osakkeisiin konkarisijoittajat luottavat tänä vuonna – ”Nyt on kohtuukelit vähän lapioida”",
-   "summary": "Kokeneet sijoittajat Tomi Lahti ja Peter Friis käyvät läpi sijoitusvuotta 2026 sekä kertovat, mistä yhtiöistä he hakevat tuottoa vuonna 2027.",
-   "url": "https://www.kauppalehti.fi/uutiset/a/83485f93-05ce-4e30-8dfe-59bcf56618c6?utm_source=rss",
-   "time": "2027-01-02T07:30:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "energia",
    "source": "BBC",
    "title": "Four new year wildlife walks in Lincolnshire",
@@ -1153,19 +1190,19 @@
   {
    "topic": "politiikka",
    "source": "Reuters",
-   "title": "Israeli PM Eisenkot announces joint US-Israel attack on Iran",
+   "title": "US military drops 'mother of all bombs' on IRGC-held Iranian island",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcEdWM0JUV3B2anZYcHM1WGptREVwaXpKOWZYSlZWd3ZsS1IybW1ld1hOWHRLUHZOcEs5X2J3dzBSNVJUVTZzSEJxZ0s4NG1Dc1RJMU5SejdvRGpCVE1Dd3V2NjJvUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5",
    "time": "2027-01-02T07:13:07+00:00",
    "image": ""
   },
   {
-   "topic": "urheilu",
-   "source": "Yle",
-   "title": "Mikael Granlund nappasi kaksi syöttöpistettä, kun Anaheim voitti New Jerseyn",
-   "summary": "Anaheim voitti ottelun maalein 3–1. Chicago Blackhawks voitti kotonaan Boston Bruinsin maalein 3–2.",
-   "url": "https://yle.fi/a/74-20264810?origin=rss",
-   "time": "2027-01-02T07:08:17+02:00",
+   "topic": "politiikka",
+   "source": "Reuters",
+   "title": "Israeli PM Eisenkot announces joint US-Israel attack on Iran",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcEdWM0JUV3B2anZYcHM1WGptREVwaXpKOWZYSlZWd3ZsS1IybW1ld1hOWHRLUHZOcEs5X2J3dzBSNVJUVTZzSEJxZ0s4NG1Dc1RJMU5SejdvRGpCVE1Dd3V2NjJvUQ?oc=5",
+   "time": "2027-01-02T07:13:07+00:00",
    "image": ""
   },
   {
@@ -1205,12 +1242,12 @@
    "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X.jpg"
   },
   {
-   "topic": "talous",
-   "source": "Kauppalehti",
-   "title": "Moni saa nyt yllättäen palkankorotuksen",
-   "summary": "Selvitimme, millaisia naisten ja miesten välisiä palkkaeroja isot työnantajat ovat löytäneet.",
-   "url": "https://www.kauppalehti.fi/uutiset/a/52dff632-d53e-426d-9198-e483788a29bf?utm_source=rss",
-   "time": "2027-01-02T06:30:00+00:00",
+   "topic": "kotimaa",
+   "source": "Yle",
+   "title": "Sää jatkuu pilvisenä ja epävakaisena: huonosta ajokelistä varoituksia pohjoiseen",
+   "summary": "Pohjoisessa on alimmillaan seitsemän astetta pakkasta.",
+   "url": "https://yle.fi/a/74-20264808?origin=rss",
+   "time": "2027-01-02T06:15:29+02:00",
    "image": ""
   },
   {
@@ -1237,24 +1274,6 @@
    "title": "Guy Pearce: ‘There’s a lot of demonisation that goes on with Rupert Murdoch’",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0tsdktxRVpNVWljclF1UkZzTXJ1b0tXeVpVUzBMdmZvbzVrVURkVzlfTU8yYkVIZEdwN3JMaWxjTTZzQV9Cd2syenlFcm9NZTVzOWk3dTVva3lxblAxd0Z3eGZjelBPbVVUY1V4Y004U0hKUzlKQ3JPX190VGs2WVpBS2l4RTZ5YVA0MXZmNGg4U3NTNUc3R19IWmhMeTg0SHl3X2l1UTVFbWZDdDd6S3doSlNSNzBy?oc=5",
-   "time": "2027-01-02T06:00:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "politiikka",
-   "source": "Independent",
-   "title": "Trump’s excuse for bombing Cuba is nonsense – so what is he really up to?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkpWRHAwZDkyNG9URlExMFVxS1RJak1iWENWWFd4OVJyVkpPaGZUMUp5RTItRU5UVHZmdW1waGlRSlUyT1BOaGw1M0hSWUo3cld6M3lqTnlJODkyMVpMWHZmOVZyS21MbjlzWmNYYzEzd3pvaUlpbThGZXpNd3NDQnNMaUNUM3U1cnFHNHktOHdKN253M1hWOEFCaWMxUGxpMGRfUWNR?oc=5",
-   "time": "2027-01-02T06:00:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "I’ve seen five psychics – and I’m still none the wiser about my future",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOXlmNDFkMWJvME5qbmY0Vk5xN2x1dXlDdHNaa2NvY1NINFBtcmk1VEN0TnFEaHJTcGRIOU45NlVtY3NPcTkxbWRrbjNzeUJEOERPbTJ2QUtKRkxhV21HZC1TaW5YUGxNTHlFdTlUb3ZSMnNURVpzWWZFMzFJQ3RObnZaMFd5S0otRDJadGRkRmlUcWdLa2ZzYm5PSW5rTHFPbXhMYk1ZRk5RUEdudDBDQU80T282NC1OajN3VTFMdGlTcXpSd0E?oc=5",
    "time": "2027-01-02T06:00:00+00:00",
    "image": ""
   },
@@ -1367,15 +1386,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg"
   },
   {
-   "topic": "politiikka",
-   "source": "Reuters",
-   "title": "At least 31 members of Colombian armed group killed in bombing, president says",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
-   "time": "2027-01-01T23:12:08+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "FT",
    "title": "Explosions rock Tehran and other Iranian cities",
@@ -1403,15 +1413,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ead6/live/a381fb50-04f5-11f2-b114-f7f97bf34b2c.jpg"
   },
   {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "Human composting is coming to California",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDJQVzNEZnFXWXZGdzRHSTZJSFQwd1pQUncwTjVxTThqd3VkbEo2UHhTV0w2R0Njb1VCbXJLZ2t4YVoybnpnX3h2SUQwZXRoU0kxREVkNGVnV1pJWmt3TDQ5dDVmR1VYN2d4dHo1RmtWc1hmWVpQd3VidVl5UzBlSUdaZi1aMi0wOTRnS1VrWnBlTFZmN3pMSGxFMWtxaHV1dm8wanVxLUQ5SFVC?oc=5",
-   "time": "2027-01-01T22:04:00+00:00",
-   "image": ""
-  },
-  {
    "topic": "talous",
    "source": "NYT",
    "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
@@ -1419,15 +1420,6 @@
    "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
    "time": "2027-01-01T21:45:26+00:00",
    "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg"
-  },
-  {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGd5a2s4MVQxYzZJVWx1NWY5UWNwOFZheUZieVIwem5xaTlVcGVfcm1Sa2xXMDJtVWhUTEkxWUl0UnJjbXFGN0x5SF85R3ltSWdST29ITng5aklscVFrUVhYbTRsZFBYRzJNQWhEbDQ2QWdlQndJRFIyNGQtY1RmaFI0cUt1cUp0WWg5NWl4SlNoOGFGUnFpX1lCVUsyaC1JdWRwMUhWdzVfY01IRnowcHpVVXZXTmQyUVBDbmpRaldxQQ?oc=5",
-   "time": "2027-01-01T21:20:00+00:00",
-   "image": ""
   },
   {
    "topic": "kulttuuri",
@@ -1445,15 +1437,6 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWW5kVWNsVmYzV0dZZkFoX0pqTHpXN3k4YlNDSjd4YzhidU9YSTIxS0ZLR3VaTVZnZHhlRDJiS0RkOVNObFdOS0JianNyQmN5TlAtNXgtYW5sdHRJM2NhYW1ybFNlS0FzUmlWWTNzemJqclRWaUFKbnZsN1YtaC02V09fdk9rUFI0Q000LUhPekVkY1RNaUhNd3phSU42QjRJcXdRdmJURzIydUxUMXc?oc=5",
    "time": "2027-01-01T20:36:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "energia",
-   "source": "Independent",
-   "title": "For Gaza’s children, the new year doesn’t bring new hope",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONG9IellyUFVJcTFfS0lNRUhBRXk2OUlWQS1INEQxSi02dHBnRDQ5cklfbW85d3VWUDNjY0xETnA5c3otRlNlSEIwZUhoTDY0UlFXc1lsNTRiSWdic2lYU1M4U0dKX0h6ckcwZFVLQW9qOW1PYkdid2RZYWozSVJaZ0pndktCMnF4U1pjU2tDcFFOZmhUN1REXzhDVFZLNkMxRjJ4cXZZdEdlUm1ZXzhXNw?oc=5",
-   "time": "2027-01-01T18:31:00+00:00",
    "image": ""
   },
   {
@@ -1571,33 +1554,6 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFVSeEc0T1BfVjE4QmZCa1FKWVprTXVjS1Y5TUVwcFpXRXhkR3gwaVl5bU9QZWZTeDBYRXpiU0VaZ0dVeXpEUnhDVHZjel8zaWViWnRfeXkxTzFqUTlUeDhpc2xJcEFvSms5MC1hQmt2bUxJeHk5SjFldVJtMmNoSjU5UHRwclJZRFZnbVZn?oc=5",
    "time": "2027-01-01T12:56:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "tekoaly",
-   "source": "Independent",
-   "title": "Trump is opening the door to a Chinese invasion of Taiwan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTk1TE5aSFB6d1l5MDhnSHNVSV84MUE3cFJ4VnBaREhFSlJYaVh0YnRtNEJodzQzcTZOZmNUSl9aLThQeFNxX2JZYVl1THdXSEY0bXFOdE9wcTBsT2NxS3RmbncyNU4tMjA4VmQ1WERBQUpub2Z1eWg2LWo2N01fY201WXRicWZYUTFuSlNVR2VMQ04wRy1kbDg0Y2g5d0g4ZGdZQlU1OS1vOTA?oc=5",
-   "time": "2027-01-01T12:29:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "talous",
-   "source": "Independent",
-   "title": "Seven reasons Britain is in better shape for 2027 than you think",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR05rN0RVc0JDb2dOTUswbVA4VHNyd0tWcHVlcHBQUG5GNE1EVGM5eURSRWs0SEtNeC1BQUh0ZFlvQllXS0JTM3VhbG1IZE9JNGdPekJnYjdLVVNDSS1fNmJYOTNtWUUxLVYyWm1sSnE2NmgtM3FlVFFHV3c0WmZMLV9oQVpVWndOTGUwSzNIZUNoZUR0MzI5OFNXaw?oc=5",
-   "time": "2027-01-01T12:21:00+00:00",
-   "image": ""
-  },
-  {
-   "topic": "kulttuuri",
-   "source": "Independent",
-   "title": "Jack Black is convinced Kate Winslet won’t work with him again",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1FYZ3dsQnZzSmpFRWV4bXRTSkZpald6V3o2WUhDSGtPVnptU1drb2p3S19IT0s5X21PbEIxWVUxVGp2SmRuOFZxZktVN1lpdTJISWxIWnQ0SmNMVTY0Ti1MMElfZlNVUm9lVXpDT1FvdVA0QUlZYkJlQUdCeVdoSnpkTVpocjNabHk4Q25xOTRHR1J6a1lQc0J0Qmtncm5Gb1BTUXN4aW1ERXFDMmc?oc=5",
-   "time": "2027-01-01T12:21:00+00:00",
    "image": ""
   },
   {
@@ -1824,6 +1780,15 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
    "time": "2026-12-31T11:00:48+00:00",
    "image": "https://i.guim.co.uk/img/media/d6634a2330941253261eb901a8615011fa710a39/400_0_4000_3200/master/4000.jpg?width=460&quality=85&auto=format&fit=max&s=4a8df2951133d667837e5b1aa0e1c01f"
+  },
+  {
+   "topic": "tekoaly",
+   "source": "Independent",
+   "title": "January sales 2027 tracker: All the dates and deals to know",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVm9ta1lzYnI4Y2VHYW9uMmN0UmhDX1NxOWFrM0dieGVjamVoOWRGZ2JWck5qV3FtQ1BGcmVRVl8tV19GdjN3aldvQzJvYlJDdERpelJScUxFR0NTUVRKSTVUMHl6dmhzZ2NiVjJqVUJVX0Ftc1JIbURWT2tDZ0JfTVlLd05ZdXFMdTBSVGJJN2UyUFN6SXZNdExaekxsSXRITGo2VVpfR0M?oc=5",
+   "time": "2026-12-31T10:55:45+00:00",
+   "image": ""
   },
   {
    "topic": "talous",
